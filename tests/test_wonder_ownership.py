@@ -10,6 +10,7 @@ from wonder_mechanics.naming import all_final_buildings, ownership_gain_event_id
 WONDERS, _ = load_all_wonder_mechanics()
 EVENTS = source_blocks("events/tv_wonder_ownership_events.txt")
 EFFECTS = source_blocks("common/scripted_effects/tv_wonder_ownership_effects.txt")
+SALE_EFFECTS = {f"tv_sell_wonder_materials_{amount}_effect" for amount in (200, 400, 600)}
 
 
 def test_generated_ownership_outputs_are_current():
@@ -44,15 +45,13 @@ def test_each_wonder_has_its_own_rewards_level_interface_and_result_notices(wond
     assert [child(child(o, "ai_chance").children, "factor").value for o in (preserve, plunder)] == ["80", "20"]
     assert contains(preserve, "add_prestige", "5")
     assert not contains(preserve, "add_gold")
-    assert not contains(preserve, "tv_sell_goods_with_temporary_supply_effect")
+    assert not any(contains(preserve, key) for key in SALE_EFFECTS)
     assert not contains(plunder, "add_gold")
     # The sale must run in country scope, inside the stale-choice guard, using the site's market.
-    sale = child(child(plunder, "if").children, "tv_sell_goods_with_temporary_supply_effect").children
+    amount = {"small": 200, "medium": 400, "large": 600}[wonder["size"]]
+    sale = child(child(plunder, "if").children, f"tv_sell_wonder_materials_{amount}_effect").children
     assert {n.key: n.value for n in sale} == {
         "market": "scope:tv_wonder_ownership_site.market",
-        "goods": "goods:tv_wonder_materials",
-        "amount": "20",
-        "scale": str({"small": 1, "medium": 2, "large": 3}[wonder["size"]]),
     }
     effect = "tv_wonder_lower_unique_level_effect" if wonder.get("is_unique") else "tv_wonder_lower_generic_level_effect"
     lowering = [n for n in walk(plunder) if n.key == effect]
@@ -122,7 +121,7 @@ def choice_branch(wonder, *, choice, owner="new", level=1, revision=1, former_ow
                     run(n.children)
             elif n.key == "save_scope_value_as":
                 calls.append(("result", child(n.children, "value").value))
-            elif n.key in {"tv_sell_goods_with_temporary_supply_effect", "add_prestige", "trigger_event_non_silently"} or n.key.startswith("tv_wonder_lower_"):
+            elif n.key in SALE_EFFECTS | {"add_prestige", "trigger_event_non_silently"} or n.key.startswith("tv_wonder_lower_"):
                 calls.append((n.key, n.value))
             elif n.key not in {"name", "ai_chance"}:
                 raise AssertionError(f"Unhandled ownership effect: {n}")
@@ -139,7 +138,7 @@ def choice_branch(wonder, *, choice, owner="new", level=1, revision=1, former_ow
 ))
 def test_open_event_revalidates_before_rewards_and_always_notifies(choice, level, owner, revision, valid):
     calls = choice_branch(WONDERS[0], choice=choice, level=level, owner=owner, revision=revision)
-    rewards = [key for key, _ in calls if key in {"tv_sell_goods_with_temporary_supply_effect", "add_prestige"}]
+    rewards = [key for key, _ in calls if key in SALE_EFFECTS | {"add_prestige"}]
     lowerings = [key for key, _ in calls if key.startswith("tv_wonder_lower_")]
     assert len(rewards) == int(valid)
     assert len(lowerings) == int(valid and choice == 1)
@@ -149,5 +148,5 @@ def test_open_event_revalidates_before_rewards_and_always_notifies(choice, level
 
 def test_an_ownerless_origin_does_not_require_a_notification_target():
     calls = choice_branch(WONDERS[0], choice=1, former_owner=False)
-    assert any(key == "tv_sell_goods_with_temporary_supply_effect" for key, _ in calls)
+    assert any(key in SALE_EFFECTS for key, _ in calls)
     assert not any(key == "trigger_event_non_silently" for key, _ in calls)

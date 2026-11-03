@@ -25,7 +25,7 @@ OUT_FILE = REPO_ROOT / "src" / "in_game" / "events" / "tv_wonder_ownership_event
 SCRIPT_REL = "scripts_engineering_department/in_game/events/gen_tv_wonder_ownership_events.py"
 T = "\t"
 WONDER_IMAGE_DIR = "gfx/interface/icons/towards_victory/wonders"
-PLUNDER_SUPPLY_SCALE = {"small": 1, "medium": 2, "large": 3}
+PLUNDER_GOODS_AMOUNT = {"small": 200, "medium": 400, "large": 600}
 
 
 def wonder_event_image(wonder: dict) -> str:
@@ -73,11 +73,8 @@ def append_ownership_gain_event(lines: list[str], wonder: dict) -> None:
         if result == 0:
             lines.append(f"{T}{T}{T}add_prestige = 5")
         else:
-            lines.append(f"{T}{T}{T}tv_sell_goods_with_temporary_supply_effect = {{")
+            lines.append(f"{T}{T}{T}tv_sell_wonder_materials_{PLUNDER_GOODS_AMOUNT[wonder['size']]}_effect = {{")
             lines.append(f"{T}{T}{T}{T}market = scope:tv_wonder_ownership_site.market")
-            lines.append(f"{T}{T}{T}{T}goods = goods:tv_wonder_materials")
-            lines.append(f"{T}{T}{T}{T}amount = 20")
-            lines.append(f"{T}{T}{T}{T}scale = {PLUNDER_SUPPLY_SCALE[wonder['size']]}")
             lines.append(f"{T}{T}{T}}}")
             effect = (EXTERNAL_LOWER_UNIQUE_LEVEL_PUBLIC_EFFECT if wonder.get("is_unique")
                       else EXTERNAL_LOWER_GENERIC_LEVEL_PUBLIC_EFFECT)
