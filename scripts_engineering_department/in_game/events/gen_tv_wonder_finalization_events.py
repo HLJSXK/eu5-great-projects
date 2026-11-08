@@ -160,6 +160,10 @@ def append_world_news_event(
     lines.append(f"{T}option = {{")
     lines.append(f"{T}{T}name = tv_engineering_department.600.a")
     lines.append(f"{T}}}")
+    lines.append(f"{T}option = {{")
+    lines.append(f"{T}{T}name = tv_engineering_department.600.b")
+    lines.append(f"{T}{T}tv_engineering_department_disable_world_news_effect = yes")
+    lines.append(f"{T}}}")
     lines.append("}")
     lines.append("")
 

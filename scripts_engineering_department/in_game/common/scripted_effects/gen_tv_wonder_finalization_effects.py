@@ -246,6 +246,12 @@ def append_broadcast_effect(lines: list[str], wonder: dict) -> None:
     lines.append(f"{T}{T}{T}exists = scope:tv_wonder_builder_country")
     lines.append(f"{T}{T}{T}exists = scope:tv_wonder_completed_site")
     lines.append(f"{T}{T}{T}NOT = {{ this = scope:tv_wonder_builder_country }}")
+    # CMF registers personal preferences only for participating player countries.
+    # An absent preference therefore keeps the default broadcast behavior.
+    lines.append(f"{T}{T}{T}trigger_if = {{")
+    lines.append(f"{T}{T}{T}{T}limit = {{ is_key_in_variable_map = {{ name = cmm target = flag:tv_ed__broadcast_news }} }}")
+    lines.append(f'{T}{T}{T}{T}"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1')
+    lines.append(f"{T}{T}{T}}}")
     lines.append(f"{T}{T}}}")
     lines.append(f"{T}{T}if = {{ limit = {{ scope:tv_wonder_builder_country = {{ var:tv_wonder_project_mode ?= 2 }} }}")
     lines.append(f"{T}{T}{T}trigger_event_non_silently = {{ id = tv_engineering_department.{finalization_world_expansion_event_id(wonder)} }}")

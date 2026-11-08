@@ -1169,6 +1169,10 @@ tv_wonder_sacred_mountain_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6501 }
@@ -1387,6 +1391,10 @@ tv_wonder_triumphal_axis_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6502 }
@@ -1605,6 +1613,10 @@ tv_wonder_great_port_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6503 }
@@ -1823,6 +1835,10 @@ tv_wonder_giant_necropolis_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6504 }
@@ -2041,6 +2057,10 @@ tv_wonder_great_lighthouse_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6505 }
@@ -2259,6 +2279,10 @@ tv_wonder_hydraulic_workshop_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6506 }
@@ -2477,6 +2501,10 @@ tv_wonder_mining_city_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6507 }
@@ -2695,6 +2723,10 @@ tv_wonder_giant_observatory_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6508 }
@@ -2913,6 +2945,10 @@ tv_wonder_palace_of_nations_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6509 }
@@ -3131,6 +3167,10 @@ tv_wonder_university_city_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6510 }
@@ -3349,6 +3389,10 @@ tv_wonder_sky_dome_grand_temple_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6511 }
@@ -3567,6 +3611,10 @@ tv_wonder_giant_tower_temple_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6512 }
@@ -3785,6 +3833,10 @@ tv_wonder_river_extension_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6513 }
@@ -4003,6 +4055,10 @@ tv_wonder_national_shipyard_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6514 }
@@ -4221,6 +4277,10 @@ tv_wonder_star_fortress_city_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6515 }
@@ -4439,6 +4499,10 @@ tv_wonder_great_wall_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6516 }
@@ -4657,6 +4721,10 @@ tv_wonder_giant_armory_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6517 }
@@ -4875,6 +4943,10 @@ tv_wonder_library_of_nation_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6518 }
@@ -5093,6 +5165,10 @@ tv_wonder_large_canal_system_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6519 }
@@ -5311,6 +5387,10 @@ tv_wonder_mountain_terrace_network_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6520 }
@@ -5529,6 +5609,10 @@ tv_wonder_giant_dam_project_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6521 }
@@ -5747,6 +5831,10 @@ tv_wonder_royal_granary_system_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6522 }
@@ -5965,6 +6053,10 @@ tv_wonder_imperial_post_road_network_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6523 }
@@ -6183,6 +6275,10 @@ tv_wonder_canal_hub_city_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6524 }
@@ -6401,6 +6497,10 @@ tv_wonder_frontier_colonization_belt_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6525 }
@@ -6619,6 +6719,10 @@ tv_wonder_coastal_beacon_network_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6526 }
@@ -6837,6 +6941,10 @@ tv_wonder_knightly_fortress_order_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6527 }
@@ -7055,6 +7163,10 @@ tv_wonder_war_college_system_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6528 }
@@ -7273,6 +7385,10 @@ tv_wonder_great_clock_bell_system_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6529 }
@@ -7491,6 +7607,10 @@ tv_wonder_royal_art_district_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6530 }
@@ -7709,6 +7829,10 @@ tv_wonder_grand_theater_festival_district_broadcast_finalization_completion_even
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6531 }
@@ -7927,6 +8051,10 @@ tv_wonder_world_embassy_quarter_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6532 }
@@ -8145,6 +8273,10 @@ tv_wonder_law_code_stele_project_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6533 }
@@ -8363,6 +8495,10 @@ tv_wonder_world_market_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6534 }
@@ -8581,6 +8717,10 @@ tv_wonder_royal_mint_system_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6535 }
@@ -8799,6 +8939,10 @@ tv_wonder_guild_alliance_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6536 }
@@ -9017,6 +9161,10 @@ tv_wonder_maritime_trade_station_network_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6537 }
@@ -9235,6 +9383,10 @@ tv_wonder_giant_workshop_complex_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6538 }
@@ -9453,6 +9605,10 @@ tv_wonder_world_monument_group_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6539 }
@@ -9671,6 +9827,10 @@ tv_wonder_city_expansion_project_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6540 }
@@ -9889,6 +10049,10 @@ tv_wonder_megalithic_circle_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6541 }
@@ -10107,6 +10271,10 @@ tv_wonder_grand_cathedral_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6542 }
@@ -10325,6 +10493,10 @@ tv_wonder_great_monastery_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6543 }
@@ -10543,6 +10715,10 @@ tv_wonder_city_great_tower_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6544 }
@@ -10761,6 +10937,10 @@ tv_wonder_great_sculpture_group_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6545 }
@@ -10979,6 +11159,10 @@ tv_wonder_coastal_defense_cannon_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6546 }
@@ -11197,6 +11381,10 @@ tv_wonder_naval_school_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6547 }
@@ -11415,6 +11603,10 @@ tv_wonder_colonial_trade_company_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6548 }
@@ -11633,6 +11825,10 @@ tv_wonder_great_assembly_hall_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6549 }
@@ -11851,6 +12047,10 @@ tv_wonder_mobile_fortress_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6550 }
@@ -12069,6 +12269,10 @@ tv_wonder_ancient_city_ruins_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6551 }
@@ -12287,6 +12491,10 @@ tv_wonder_summer_palace_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6552 }
@@ -12505,6 +12713,10 @@ tv_wonder_national_bank_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6553 }
@@ -12723,6 +12935,10 @@ tv_wonder_pirate_port_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6554 }
@@ -12941,6 +13157,10 @@ tv_wonder_grand_garden_complex_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6555 }
@@ -13159,6 +13379,10 @@ tv_wonder_state_examination_complex_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6556 }
@@ -13377,6 +13601,10 @@ tv_wonder_unique_pharos_lighthouse_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6601 }
@@ -13595,6 +13823,10 @@ tv_wonder_unique_hagia_sophia_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6602 }
@@ -13813,6 +14045,10 @@ tv_wonder_unique_dome_of_the_rock_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6603 }
@@ -14031,6 +14267,10 @@ tv_wonder_unique_angkor_wat_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6604 }
@@ -14249,6 +14489,10 @@ tv_wonder_unique_potala_palace_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6605 }
@@ -14467,6 +14711,10 @@ tv_wonder_unique_alhambra_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6606 }
@@ -14685,6 +14933,10 @@ tv_wonder_unique_machu_picchu_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6607 }
@@ -14903,6 +15155,10 @@ tv_wonder_unique_himeji_castle_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6608 }
@@ -15121,6 +15377,10 @@ tv_wonder_unique_taj_mahal_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6609 }
@@ -15339,6 +15599,10 @@ tv_wonder_unique_forbidden_city_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6610 }
@@ -15557,6 +15821,10 @@ tv_wonder_unique_topkapi_palace_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6611 }
@@ -15775,6 +16043,10 @@ tv_wonder_unique_st_peters_basilica_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6612 }
@@ -15993,6 +16265,10 @@ tv_wonder_unique_lalibela_churches_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6613 }
@@ -16211,6 +16487,10 @@ tv_wonder_unique_venetian_arsenal_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6614 }
@@ -16429,6 +16709,10 @@ tv_wonder_unique_malacca_port_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6615 }
@@ -16647,6 +16931,10 @@ tv_wonder_unique_red_fort_delhi_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6616 }
@@ -16865,6 +17153,10 @@ tv_wonder_unique_versailles_palace_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6617 }
@@ -17083,6 +17375,10 @@ tv_wonder_unique_tenochtitlan_causeways_broadcast_finalization_completion_event_
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6618 }
@@ -17301,6 +17597,10 @@ tv_wonder_unique_amsterdam_canal_ring_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6619 }
@@ -17519,6 +17819,10 @@ tv_wonder_unique_mecca_haram_expansion_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6620 }
@@ -17737,6 +18041,10 @@ tv_wonder_unique_ming_great_wall_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6621 }
@@ -17955,6 +18263,10 @@ tv_wonder_unique_bank_of_saint_george_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6622 }
@@ -18173,6 +18485,10 @@ tv_wonder_unique_cahokia_mounds_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6623 }
@@ -18391,6 +18707,10 @@ tv_wonder_unique_great_zimbabwe_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6624 }
@@ -18609,6 +18929,10 @@ tv_wonder_unique_isfahan_square_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6625 }
@@ -18827,6 +19151,10 @@ tv_wonder_unique_grand_canal_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6626 }
@@ -19045,6 +19373,10 @@ tv_wonder_unique_inca_royal_road_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6627 }
@@ -19263,6 +19595,10 @@ tv_wonder_unique_roman_aqueducts_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6628 }
@@ -19481,6 +19817,10 @@ tv_wonder_unique_suez_ancient_canal_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6629 }
@@ -19699,6 +20039,10 @@ tv_wonder_unique_kremlin_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6630 }
@@ -19917,6 +20261,10 @@ tv_wonder_unique_teotihuacan_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6631 }
@@ -20135,6 +20483,10 @@ tv_wonder_unique_angkor_hydraulic_system_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6632 }
@@ -20353,6 +20705,10 @@ tv_wonder_unique_dutch_polders_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6633 }
@@ -20571,6 +20927,10 @@ tv_wonder_unique_machu_picchu_terraces_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6634 }
@@ -20789,6 +21149,10 @@ tv_wonder_unique_british_navy_dockyards_broadcast_finalization_completion_event_
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6635 }
@@ -21007,6 +21371,10 @@ tv_wonder_unique_spanish_silver_fleet_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6636 }
@@ -21225,6 +21593,10 @@ tv_wonder_unique_ottoman_hajj_road_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6637 }
@@ -21443,6 +21815,10 @@ tv_wonder_unique_persian_qanat_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6638 }
@@ -21661,6 +22037,10 @@ tv_wonder_unique_longjiang_shipyard_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6639 }
@@ -21879,6 +22259,10 @@ tv_wonder_unique_jerusalem_holy_city_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6640 }
@@ -22097,6 +22481,10 @@ tv_wonder_unique_stonehenge_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6641 }
@@ -22315,6 +22703,10 @@ tv_wonder_unique_tower_of_london_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6642 }
@@ -22533,6 +22925,10 @@ tv_wonder_unique_notre_dame_de_paris_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6643 }
@@ -22751,6 +23147,10 @@ tv_wonder_unique_st_basils_cathedral_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6644 }
@@ -22969,6 +23369,10 @@ tv_wonder_unique_trinity_lavra_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6645 }
@@ -23187,6 +23591,10 @@ tv_wonder_unique_winter_palace_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6646 }
@@ -23405,6 +23813,10 @@ tv_wonder_unique_gyeongbokgung_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6647 }
@@ -23623,6 +24035,10 @@ tv_wonder_unique_changbai_mountain_altar_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6648 }
@@ -23841,6 +24257,10 @@ tv_wonder_unique_belgrade_fortress_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6649 }
@@ -24059,6 +24479,10 @@ tv_wonder_unique_meteora_monasteries_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6650 }
@@ -24277,6 +24701,10 @@ tv_wonder_unique_belem_tower_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6651 }
@@ -24495,6 +24923,10 @@ tv_wonder_unique_iberian_inquisition_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6652 }
@@ -24713,6 +25145,10 @@ tv_wonder_unique_santa_maria_del_fiore_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6653 }
@@ -24931,6 +25367,10 @@ tv_wonder_unique_leaning_tower_of_pisa_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6654 }
@@ -25149,6 +25589,10 @@ tv_wonder_unique_milan_cathedral_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6655 }
@@ -25367,6 +25811,10 @@ tv_wonder_unique_vatican_archives_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6656 }
@@ -25585,6 +26033,10 @@ tv_wonder_unique_temple_of_heaven_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6657 }
@@ -25803,6 +26255,10 @@ tv_wonder_unique_dujiangyan_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6658 }
@@ -26021,6 +26477,10 @@ tv_wonder_unique_porcelain_tower_of_nanjing_broadcast_finalization_completion_ev
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6659 }
@@ -26239,6 +26699,10 @@ tv_wonder_unique_jingdezhen_imperial_kilns_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6660 }
@@ -26457,6 +26921,10 @@ tv_wonder_unique_mogao_caves_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6661 }
@@ -26675,6 +27143,10 @@ tv_wonder_unique_canton_thirteen_factories_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6662 }
@@ -26893,6 +27365,10 @@ tv_wonder_unique_dardanelles_fortress_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6663 }
@@ -27111,6 +27587,10 @@ tv_wonder_unique_escorial_monastery_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6664 }
@@ -27329,6 +27809,10 @@ tv_wonder_unique_toledo_armory_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6665 }
@@ -27547,6 +28031,10 @@ tv_wonder_unique_camino_de_santiago_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6666 }
@@ -27765,6 +28253,10 @@ tv_wonder_unique_sagres_navigation_school_broadcast_finalization_completion_even
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6667 }
@@ -27983,6 +28475,10 @@ tv_wonder_unique_milan_arsenal_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6668 }
@@ -28201,6 +28697,10 @@ tv_wonder_unique_university_of_bologna_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6669 }
@@ -28419,6 +28919,10 @@ tv_wonder_unique_carrara_marble_quarries_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6670 }
@@ -28637,6 +29141,10 @@ tv_wonder_unique_east_india_company_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6671 }
@@ -28855,6 +29363,10 @@ tv_wonder_unique_peacock_throne_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6672 }
@@ -29073,6 +29585,10 @@ tv_wonder_unique_varanasi_ghats_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6673 }
@@ -29291,6 +29807,10 @@ tv_wonder_unique_brihadishvara_temple_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6674 }
@@ -29509,6 +30029,10 @@ tv_wonder_unique_konark_sun_temple_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6675 }
@@ -29727,6 +30251,10 @@ tv_wonder_unique_fatehpur_sikri_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6676 }
@@ -29945,6 +30473,10 @@ tv_wonder_unique_calicut_port_city_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6677 }
@@ -30163,6 +30695,10 @@ tv_wonder_unique_wieliczka_salt_mine_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6678 }
@@ -30381,6 +30917,10 @@ tv_wonder_unique_wawel_castle_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6679 }
@@ -30599,6 +31139,10 @@ tv_wonder_unique_zamosc_ideal_city_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6680 }
@@ -30817,6 +31361,10 @@ tv_wonder_unique_gdansk_port_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6681 }
@@ -31035,6 +31583,10 @@ tv_wonder_unique_malbork_castle_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6682 }
@@ -31253,6 +31805,10 @@ tv_wonder_unique_brest_synagogue_quarter_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6683 }
@@ -31471,6 +32027,10 @@ tv_wonder_unique_vilnius_university_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6684 }
@@ -31689,6 +32249,10 @@ tv_wonder_unique_cave_monastery_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6685 }
@@ -31907,6 +32471,10 @@ tv_wonder_unique_zaporizhian_sich_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6686 }
@@ -32125,6 +32693,10 @@ tv_wonder_unique_registan_square_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6687 }
@@ -32343,6 +32915,10 @@ tv_wonder_unique_khiva_old_city_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6688 }
@@ -32561,6 +33137,10 @@ tv_wonder_unique_bukhara_kalyan_minaret_broadcast_finalization_completion_event_
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6689 }
@@ -32779,6 +33359,10 @@ tv_wonder_unique_ferghana_palace_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6690 }
@@ -32997,6 +33581,10 @@ tv_wonder_unique_tashkent_old_bazaar_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6691 }
@@ -33215,6 +33803,10 @@ tv_wonder_unique_louvre_palace_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6692 }
@@ -33433,6 +34025,10 @@ tv_wonder_unique_fontainebleau_palace_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6693 }
@@ -33651,6 +34247,10 @@ tv_wonder_unique_bordeaux_port_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6694 }
@@ -33869,6 +34469,10 @@ tv_wonder_unique_marseille_old_port_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6695 }
@@ -34087,6 +34691,10 @@ tv_wonder_unique_lyon_silk_workshops_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6696 }
@@ -34305,6 +34913,10 @@ tv_wonder_unique_mont_saint_michel_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6697 }
@@ -34523,6 +35135,10 @@ tv_wonder_unique_carcassonne_castle_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6699 }
@@ -34741,6 +35357,10 @@ tv_wonder_unique_brest_naval_port_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6700 }
@@ -34959,6 +35579,10 @@ tv_wonder_unique_colmar_old_town_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6701 }
@@ -35177,6 +35801,10 @@ tv_wonder_unique_house_of_wisdom_broadcast_finalization_completion_event_effect 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6702 }
@@ -35395,6 +36023,10 @@ tv_wonder_unique_echmiadzin_cathedral_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6703 }
@@ -35613,6 +36245,10 @@ tv_wonder_unique_narikala_fortress_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6704 }
@@ -35831,6 +36467,10 @@ tv_wonder_unique_baku_ateshgah_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6705 }
@@ -36049,6 +36689,10 @@ tv_wonder_unique_sanaa_old_city_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6706 }
@@ -36267,6 +36911,10 @@ tv_wonder_unique_schoenbrunn_palace_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6707 }
@@ -36485,6 +37133,10 @@ tv_wonder_unique_electoral_conference_hall_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6708 }
@@ -36703,6 +37355,10 @@ tv_wonder_unique_aachen_cathedral_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6709 }
@@ -36921,6 +37577,10 @@ tv_wonder_unique_nuremberg_imperial_castle_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6710 }
@@ -37139,6 +37799,10 @@ tv_wonder_unique_augsburg_bank_broadcast_finalization_completion_event_effect = 
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6711 }
@@ -37357,6 +38021,10 @@ tv_wonder_unique_cologne_cathedral_broadcast_finalization_completion_event_effec
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6712 }
@@ -37575,6 +38243,10 @@ tv_wonder_unique_hanseatic_kontor_broadcast_finalization_completion_event_effect
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6713 }
@@ -37793,6 +38465,10 @@ tv_wonder_unique_hanseatic_town_hall_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6714 }
@@ -38011,6 +38687,10 @@ tv_wonder_unique_dresden_art_gallery_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6715 }
@@ -38229,6 +38909,10 @@ tv_wonder_unique_munich_royal_brewery_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6716 }
@@ -38447,6 +39131,10 @@ tv_wonder_unique_heidelberg_university_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6717 }
@@ -38665,6 +39353,10 @@ tv_wonder_unique_fez_old_city_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6718 }
@@ -38883,6 +39575,10 @@ tv_wonder_unique_kairouan_holy_city_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6719 }
@@ -39101,6 +39797,10 @@ tv_wonder_unique_algiers_pirate_port_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6720 }
@@ -39319,6 +40019,10 @@ tv_wonder_unique_sankore_university_broadcast_finalization_completion_event_effe
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6721 }
@@ -39537,6 +40241,10 @@ tv_wonder_unique_great_mosque_of_djenne_broadcast_finalization_completion_event_
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6722 }
@@ -39755,6 +40463,10 @@ tv_wonder_unique_walls_of_benin_broadcast_finalization_completion_event_effect =
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6723 }
@@ -39973,6 +40685,10 @@ tv_wonder_unique_suzhou_classical_gardens_broadcast_finalization_completion_even
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6724 }
@@ -40191,6 +40907,10 @@ tv_wonder_unique_fin_garden_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6725 }
@@ -40409,6 +41129,10 @@ tv_wonder_unique_jiangnan_examination_hall_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6726 }
@@ -40627,6 +41351,10 @@ tv_wonder_unique_thang_long_temple_of_literature_broadcast_finalization_completi
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6727 }
@@ -40845,6 +41573,10 @@ tv_wonder_unique_maragheh_observatory_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6728 }
@@ -41063,6 +41795,10 @@ tv_wonder_unique_xian_bell_and_drum_towers_broadcast_finalization_completion_eve
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6729 }
@@ -41281,6 +42017,10 @@ tv_wonder_unique_behistun_inscription_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6730 }
@@ -41499,6 +42239,10 @@ tv_wonder_unique_beijing_imperial_granaries_broadcast_finalization_completion_ev
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6731 }
@@ -41717,6 +42461,10 @@ tv_wonder_unique_bursa_imperial_mint_broadcast_finalization_completion_event_eff
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6732 }
@@ -41935,6 +42683,10 @@ tv_wonder_unique_enderun_palace_school_broadcast_finalization_completion_event_e
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6733 }
@@ -42153,6 +42905,10 @@ tv_wonder_unique_ayutthaya_foreign_quarters_broadcast_finalization_completion_ev
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6734 }
@@ -42371,6 +43127,10 @@ tv_wonder_unique_yunnan_weisuo_colonies_broadcast_finalization_completion_event_
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6735 }
@@ -42589,6 +43349,10 @@ tv_wonder_unique_zhoushan_beacon_network_broadcast_finalization_completion_event
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6736 }
@@ -42807,6 +43571,10 @@ tv_wonder_unique_amber_room_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6737 }
@@ -43025,6 +43793,10 @@ tv_wonder_unique_parthenon_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6738 }
@@ -43243,6 +44015,10 @@ tv_wonder_unique_bangkok_grand_palace_broadcast_finalization_completion_event_ef
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6739 }
@@ -43461,6 +44237,10 @@ tv_wonder_unique_wat_arun_broadcast_finalization_completion_event_effect = {
 			exists = scope:tv_wonder_builder_country
 			exists = scope:tv_wonder_completed_site
 			NOT = { this = scope:tv_wonder_builder_country }
+			trigger_if = {
+				limit = { is_key_in_variable_map = { name = cmm target = flag:tv_ed__broadcast_news } }
+				"variable_map(cmm|flag:tv_ed__broadcast_news)" >= 1
+			}
 		}
 		if = { limit = { scope:tv_wonder_builder_country = { var:tv_wonder_project_mode ?= 2 } }
 			trigger_event_non_silently = { id = tv_engineering_department.6740 }

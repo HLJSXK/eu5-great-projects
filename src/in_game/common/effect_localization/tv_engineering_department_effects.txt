@@ -13,6 +13,13 @@
 	third_past_neg = TV_THIRD_PAST_SUBTRACT_WONDER_DOMESTIC_SUPPORT
 }
 
+tv_engineering_department_world_news_disabled_text = {
+	none = TV_WORLD_NEWS_DISABLED
+	global = TV_WORLD_NEWS_DISABLED
+	first = TV_WORLD_NEWS_DISABLED
+	third = TV_WORLD_NEWS_DISABLED
+}
+
 tv_wonder_change_scale_competence_text = {
 	global = TV_ADD_WONDER_SCALE_COMPETENCE
 	first = TV_FIRST_ADD_WONDER_SCALE_COMPETENCE

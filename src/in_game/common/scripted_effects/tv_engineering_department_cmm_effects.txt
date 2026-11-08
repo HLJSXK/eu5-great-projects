@@ -1,5 +1,13 @@
 ﻿# Root scope: country.
 tv_engineering_department_register_cmf_mod_effect = {
+	cmm_register_bool_setting = {
+		mod_id = tv_ed
+		setting_id = broadcast_news
+		tab_id = wonder_control
+		group_id = news
+		default_value = 1
+	}
+
 	cmm_register_global_bool_setting = {
 		mod_id = tv_ed
 		setting_id = ai_enabled
@@ -249,6 +257,17 @@ tv_engineering_department_register_cmf_mod_effect = {
 	cmm_sync_bool_alias = {
 		setting = tv_ed__skip_ceremony
 		alias = tv_engineering_department_skip_ceremony
+	}
+}
+
+# Root scope: the recipient country. The menu reads this canonical country map.
+tv_engineering_department_disable_world_news_effect = {
+	custom_description = {
+		text = tv_engineering_department_world_news_disabled_text
+		hidden_effect = {
+			remove_from_variable_map = { name = cmm key = flag:tv_ed__broadcast_news }
+			add_to_variable_map = { name = cmm key = flag:tv_ed__broadcast_news value = 0 }
+		}
 	}
 }
 

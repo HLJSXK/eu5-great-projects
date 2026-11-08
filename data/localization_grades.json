@@ -12,6 +12,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/braz_por/tv_engineering_department_cmm_l_braz_por.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "a8c922e6fec18859f1e7b0e15fa7f8b904a9a3bf04ac7f381e9d885dc0f60ebc"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "8e6eda5e1dfd6d3c1326c6f71d4fe2d7d442c983c406e930388eaead02cf5f6d"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "256e3004d12010ede3b004fce2ebbcc5338dfa745d82e4b360da35d0dbbbdd11"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "b40544a469bc37d446134a39167ea09d4cfad22d01d0a1369599e90265d90c0c"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "e9a8b4f97bd2975e5bb2e4eed6e035e1985dae6a1c173d54214e48146fde5b52"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -56,11 +59,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "c40b4c6cafb34833515de58653156409821ff129688f593e967113f6159134b6"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "79c869442688a11f7e231eda56b9906341ef592c06734ab67f9750dbc9e98dc0"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "e2d7c81c95a432727e5a076f8c8e15a59019643c12e4f4d8108b4c89f83ff2cb"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "25e04a19b81f7ddb8c627f2a331351c3740bfdc15829e1657309836124d87695"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "1b8cbaed9518bf2905e484e233909a82bdf86b988dd1bfdca17463eacc8758fa"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "6232cc1b3bce9b4673f0d530ed5347f791e24cb45806185d91fb4da63536b0de"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "5308c85491145c6a211feec2fe0418813e2a9975197eef430d18dbf70bc3f22a"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "212da0d47df00fbdb23486e0d4b2a1c2d837eed1e5ad8532d7897fcb8103c3a1"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "04eb49cb33d6c8d0f207bf894631bfbf19fb70f95f74879d5a63d96816cd1755"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "c1d01cec627eec1e8191391f23c4fe57501e6e357d4606425181b844834f5fc6"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "c1d01cec627eec1e8191391f23c4fe57501e6e357d4606425181b844834f5fc6"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "47c8912d7058e305507e0192db4bfe02d8a44dd26b4b7543a09675e620aefe6d"}
     },
     "src/main_menu/localization/braz_por/tv_engineering_department_game_concepts_l_braz_por.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "66cee6367d25d25c7d2ef693252190c9ea0fe611633f3c70a88b1278f8d6caee"},
@@ -28146,6 +28152,9 @@
       "tv_engineering_department_ai_log": {"grade": "AI生成", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/english/tv_engineering_department_cmm_l_english.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "AI生成", "sha256": "baa932521f7cb429e33fd207d1c6ea966a4ab065d08a293e019b631d55a8e66b"},
+      "tv_ed__broadcast_news_desc": {"grade": "AI生成", "sha256": "2b33007df25a6b428e2e712979fd975de12a27049b3484869b08283319cf573d"},
+      "tv_ed__broadcast_news_name": {"grade": "AI生成", "sha256": "5b1ee39280eb1b6352d45838706dc1b9a3e2171f00cf77d170276ccea686988f"},
       "tv_ed__direct_build_desc": {"grade": "AI生成", "sha256": "cfa6757c8b1dc079406cb1916acd323595ec1f9a3a65bd90517659ce5135a277"},
       "tv_ed__direct_build_large_price_desc": {"grade": "AI生成", "sha256": "3a0c1bb5ea0ef94199885f74f77c3484f8c4a8f71678f7b1a2de78c34f1e668b"},
       "tv_ed__direct_build_large_price_format": {"grade": "AI生成", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -28190,11 +28199,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "AI生成", "sha256": "d39ab6d2cf301be7bbd2124236c33a13165f904112b20c4b06246c3b5bd669de"},
       "tv_ed__wonder_control__limits_desc": {"grade": "AI生成", "sha256": "4d8d97f39023698c058d1d3db2deb72d972621f35d362a44e72dda6fc6127d71"},
       "tv_ed__wonder_control__limits_name": {"grade": "AI生成", "sha256": "f488fb0f488477d949f7a6952ad19f394bc390fffff3d7c0344b5e4dcfe22302"},
+      "tv_ed__wonder_control__news_desc": {"grade": "AI生成", "sha256": "10afad2bc9ed7e32218cda232b7582efa5a5eefbab255c5d356699212da726ac"},
+      "tv_ed__wonder_control__news_name": {"grade": "AI生成", "sha256": "ff6b2fc62332c2d5e16050d277f9f00673479aed63147e4c76ff567b382e772d"},
       "tv_ed__wonder_control__phases_desc": {"grade": "AI生成", "sha256": "5bb7e8a17bf8a4eb8c6e4e5a603bdb8b7d147a708c07676d214a4d19ce739af5"},
       "tv_ed__wonder_control__phases_name": {"grade": "AI生成", "sha256": "978c53f96432ef188ef983b9e8bb4d5a98ee821525e4ed9777fa8731340b3e55"},
       "tv_ed__wonder_control_desc": {"grade": "AI生成", "sha256": "b1c4f71cdda3cfa2b9ae19791faa7de0b9ef078c684db2877087fa8221bacb16"},
       "tv_ed__wonder_control_name": {"grade": "AI生成", "sha256": "ba4a6798946a7a45d7231c44a9d0bcae4a77c2e57c3a56831587aa66e0f306cd"},
-      "tv_ed_name": {"grade": "AI生成", "sha256": "3755b6df747cf143eb23a71efb90e087d92c5f7232ae928f1f65e8ecb1213375"}
+      "tv_ed_name": {"grade": "AI生成", "sha256": "3755b6df747cf143eb23a71efb90e087d92c5f7232ae928f1f65e8ecb1213375"},
+      "tv_engineering_department.600.b": {"grade": "AI生成", "sha256": "6d4ae63d0d8c1f601d08bcd01753eb1844b0efb29815522ed12b5c7f13ab16b2"}
     },
     "src/main_menu/localization/english/tv_engineering_department_game_concepts_l_english.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "44eb6c808836b4cd600db38ab617e03d69fa04fc9c3f67dc9ee039cb8fcaf38f"},
@@ -56280,6 +56292,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/french/tv_engineering_department_cmm_l_french.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "ba26484ec5e8a836ea4ba88d2ac11e6030196cf33834872c309cd8eba1ad1f41"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "e02b6dce8ad2f05ae215aa0dd80e7a387ac35d3cf687144361b7381b4d714dc1"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "8ad5b5fe1fbe1772075db099c8358cc0e45c41f6bd45f829c236a219e820ba84"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "cfa6757c8b1dc079406cb1916acd323595ec1f9a3a65bd90517659ce5135a277"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "3a0c1bb5ea0ef94199885f74f77c3484f8c4a8f71678f7b1a2de78c34f1e668b"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -56324,11 +56339,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "d39ab6d2cf301be7bbd2124236c33a13165f904112b20c4b06246c3b5bd669de"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "4d8d97f39023698c058d1d3db2deb72d972621f35d362a44e72dda6fc6127d71"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "f488fb0f488477d949f7a6952ad19f394bc390fffff3d7c0344b5e4dcfe22302"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "0ab0f4228e14c203095a109333ce44bd9350f1c499070463a8f0f6e2a671b073"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "7713cd7fd833b3f6c86d99b5be6627f4ae7832b24069053e796719e6e9f64424"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "5bb7e8a17bf8a4eb8c6e4e5a603bdb8b7d147a708c07676d214a4d19ce739af5"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "978c53f96432ef188ef983b9e8bb4d5a98ee821525e4ed9777fa8731340b3e55"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "b1c4f71cdda3cfa2b9ae19791faa7de0b9ef078c684db2877087fa8221bacb16"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "ba4a6798946a7a45d7231c44a9d0bcae4a77c2e57c3a56831587aa66e0f306cd"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "3755b6df747cf143eb23a71efb90e087d92c5f7232ae928f1f65e8ecb1213375"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "3755b6df747cf143eb23a71efb90e087d92c5f7232ae928f1f65e8ecb1213375"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "d620f21200d0fdc42261bc3cd6eb404d385c8d4b9671195ace3016022712447c"}
     },
     "src/main_menu/localization/french/tv_engineering_department_game_concepts_l_french.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "611cf40332a458008ef453251013ec7f318adbfad47d2d2778f60b9df347d1b4"},
@@ -84414,6 +84432,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/german/tv_engineering_department_cmm_l_german.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "8973faadfb47860646bede2024b20b411bf63de91b1a60206c06267e9e46feab"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "b1cb0637b048a88a49b5d0212959a19dab5b0a1b23c79e2bd275bc1ea68be9e1"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "cfade00d520b618ae798129d9b9a195b734796dd7181e63db297103554596629"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "10abbdbe1a210f546e1185c4e194b5c72412e7b21db23bd3984cbcf111446b57"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "bf84acae8085b5784a17763aab1fd2ee431fe498474971656b98b65fe9e49da6"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -84458,11 +84479,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "a2ec062fe7ce9b7466ce72bcab4d06f276d95856a73f369c99cec76227ac3cf9"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "8add617b4bf9b6f224e93e091f28e604575e359e770105e16b4f744380f2c36a"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "f63f2d14092ecef7b2aeb6f37b7a501600d5090f75d0658a84bac4d6ee6145f1"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "9b64e59582e544ba01e98be82b4a236ac3cfbbd4fa294fe81c27eaa907914432"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "53c2807aef7870a0b5c24f54ab0f107a5a7bd6bba7b2f5e902e00d75143addcc"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "0be889fa46f599a727e8dd5993ddecd9e67102628103feb46eb51e4ae82f1ae6"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "040eabc6fd740043fce3b8ceb9e5321ea6cfc76b87fc1276f7f7f6b5d44660aa"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "8b7cb0aaf44bedcc2cde2ce9576090e7875ac9ce1195d2fe36ac6913821e0232"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "6f6036f596f8e7c8fb6020af4cad4155cc5b63dbe2a5384538bc8f31f586cb83"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "0886ef6dabe0956dd36742817fec24a262169eb2c1030c593a3af4058de1b814"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "0886ef6dabe0956dd36742817fec24a262169eb2c1030c593a3af4058de1b814"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "cca3b7dbdc8a68c1757610746ba2769dd47f3b7f83ac034f52ba37372c719588"}
     },
     "src/main_menu/localization/german/tv_engineering_department_game_concepts_l_german.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "7486915a3822703da0c16212379c7a72a6e2530343ae75e1ff60259367f88381"},
@@ -112548,6 +112572,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/japanese/tv_engineering_department_cmm_l_japanese.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "1fabcc2a1c4bec684aee37ea67bdb6b7b8a5d7f25786f62259589985ac8a654e"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "ba2fd46318127b10d5b6255be222aec03389e409727d0cc4c89de59b6243936c"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "3ec226b57d1bf72128c235727d6052a0e391dcfb36e01f3504afcdb541f3977d"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "044f76475dbc06dccdca6ab6471ca53fe3dca51b9ea18fc168e7cce43ad74f27"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "036708fbc94a9541a08de40c93fe1f6b8cef42ce4c5ce04003f6871b1949dad5"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -112592,11 +112619,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "bd4f1caf7a7e571abc6508e8c4e2765b6dc38eb5ab8c140fe0d8d3239b39cf93"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "70cac942a8a3c41d94aee10880ba78e4079c6a4d81f72c51e62c18f200930dbc"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "f4dfd57564f8a233823bfbaf2b59d717692934b21bb8d66ea090a131fcb3ca5d"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "4048bb2d153d39f6c5a34742db1a9d23470a6401aca1f733de9aea6f90551fc9"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "5a11d4254765d8630119579538a07d5dad8869d59b38c5c5c234ce8827cc304a"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "16972774ec7275ee9827892d411033394e100f385f48d13a6d23a948731395b1"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "27cf8b5cc43ca6a479b490e3893a725c140e0af0d50ca313d62c1970adabcb06"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "cc096c9806f66a877380bbef1598c451213a6573c093564f4a377b9c9ca19177"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "4c59d7fe543dc0af1fb8320977f5541be708d1dcc65e40547efc6947ff0c0b19"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "e1f9332decd1bc2797cf07bbe5b6a9ca0caa18c8a3aa77135443053abc5b6954"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "e1f9332decd1bc2797cf07bbe5b6a9ca0caa18c8a3aa77135443053abc5b6954"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "7d8df2ff16c561fd78b1cd0943fa64a33f3bd91631f46496e60e3660b8939984"}
     },
     "src/main_menu/localization/japanese/tv_engineering_department_game_concepts_l_japanese.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "b2e05ba59c18c7d316ffb503c4bedd63e58abef5336810df2347246be0ef4bd8"},
@@ -140682,6 +140712,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/korean/tv_engineering_department_cmm_l_korean.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "e7635459d21d1316bb8654ab8afd58734bf0312997ff0c039f9680b6743aae5d"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "81329710adc23e8f8cea4b8f98900453703a35e4ef1debadd5a12196e067aae3"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "d42bfad2d217d7444c9b06a7be929d0fbf115e89f8a0e45f7fafaae58e9fd5ca"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "f069c121b6ccb39491862f06248e0de2c1a90caacb7cca82c48f0bc343b83a1e"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "ade3093796ac2d9eaaa9c10debae75967a62e6425d43ffd9d88e1d1d3b08a8b6"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -140726,11 +140759,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "2b0b74fd57ace75adf055a358397633fa14e3d470a41c2612c53e36d3ab83755"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "ec6d8d4f4300817951f4d671c1ed58455342fd4f7c0503622fadc461ecaf4fc7"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "19df46b31e6a49a849b283612c187b0b727575dc3d632e46dd795703ad00195d"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "bf55e7b5f990c5f383a52d24f012e857d7fe68082fa93a48a0f900cc9446364e"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "f63172755a425a81b8ed9a000be5b7f71313f3801b07d63bcf09eacebfa6aa5b"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "d8b946eec6b3c5baebfaa4a55d0f1bdbcf9ed7ffce396cfa26e3dd06e6416a2f"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "a7af9eae55074a68428fd4485f8eef16ed2a76e99148e226579cc2b8278e8d15"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "e37bae5c77049ca186039d9598c5cd5613e7f8e513f696436d485f859e204dc5"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "81c93af7fea4aea6fb8183de0da5261f3497d40b292218222cb5655c4b18010e"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "8a67be540d5a9a0df6a7d965f1caac1e27cbe45dc089077e28b007e3e1f8eb6d"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "8a67be540d5a9a0df6a7d965f1caac1e27cbe45dc089077e28b007e3e1f8eb6d"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "045ebddef1e834544d883b9ba3d9f2a9ee797f9a9bead143d6a5d092b0ab41a7"}
     },
     "src/main_menu/localization/korean/tv_engineering_department_game_concepts_l_korean.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "f90ac1910dd494589afc7961ec522f37fe40aea3d49db2dcea4560f0460edbbb"},
@@ -168816,6 +168852,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/polish/tv_engineering_department_cmm_l_polish.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "b92e93c8649d2709c09699b8fb02ff3007eba1ec470bb9b30fc88aa3b948c5c0"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "c01f398cad15b2c8a67d05156b75738f24ca63df6ba2941955e233fa09ee4a0a"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "0cf79fde23bcc243ea63a5c7a19f940fd8b05ea1906501ebba4620b4cf3fdfa0"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "88023ff0e975b7c8e702e62725a6dabe49c2ae140d4c438f260550ec9cbeeeb5"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "795f27ff7d6956d41a23e18c8c2d48364cdc0d708e6d870df22e99e2ede8a7e4"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -168860,11 +168899,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "d24a372eefa179e51aba6bd079d75182b1a052fb44009201ac5518916be9b9ba"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "a4db729f042fe49b1ae74ad71d472218d2f526487ecbf894c49cda54033add32"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "216065f5dd8b6482e91b014847f60b001cb1b56e3f76c4e425f5361d67e4cc80"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "21bc746fd34c7326af894325b8d09cf1cc359afbefc21ca3ebbfc978ac266f8d"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "70506539f321b59a4a875444295800b9a38b54e3efa067f1fb855b801a5d33ef"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "454132e4197e16846ac94480f7aeea16350b7cde987cdf912fa457a43b0cb6da"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "309b11f25908409f6e578a49099bf4b222f3f1f25b582c21a956f7011cc9e0d9"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "65abb186ea15bfd7e681a5726d70a4a6261c9f13e2e072c6042f87d707e3aec2"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "8c3785b5fc4dbf7483472284188db4a912b44024d518f4d410fb58d1f39b2352"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "b5db680700f4d26d0e4f9862dad1cadd1435c3abd6215cc1c325a1bb103caeda"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "b5db680700f4d26d0e4f9862dad1cadd1435c3abd6215cc1c325a1bb103caeda"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "b4949d95bc91f069590a6b515ada7a724cdd4b4a40929a394646f823fd5f0a0d"}
     },
     "src/main_menu/localization/polish/tv_engineering_department_game_concepts_l_polish.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "99d070c27ea7be6a557dbf3ec15c8c182f92eb09564041b9a6527578a8413785"},
@@ -196950,6 +196992,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/russian/tv_engineering_department_cmm_l_russian.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "4d9cb6d32143f5c0170e5ac78403972a9bb862b856ddc0c1173baf1fc04b8115"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "ef1196530a4e85ce9519ef014b8e60260604736a72383c3970f93da77ea3df52"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "357025e227917dbf6e3117cbabb0b441e040b6e8a1d762e5ced5fab3c35927ec"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "837181e6d65c549c9e5c566c5883fa0f54e7f34caee56fedab5e50a8124dfa30"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "a14fcfb33cfa69e59c15da5351b4df4e1f8276f9827dfec89db34f1aa7e6b099"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -196994,11 +197039,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "e62a924fbc1fd899c3ee7bd5f51471c51d028d10e9004ecafb09740845c3357e"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "c6ce9590fdb7b3cc2e5d9719dd4273ce06d26099f0fe4b071a2e158ce6a794dd"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "7b12f2437e5c63e5c2c17dfacee42e2f7ed4126ba0dc81b2115f3c74476ae02a"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "25cbe9555f75ae8ac5b52e75417a1ad8f0e65fd15e2cea8fbf7078e96b92dc3b"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "5c483398a3e4b4a05fc371ee2a10984c8a571854802b7bc694f6ad7bdd092511"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "84c6445bbbc9f96bdb183a2e220368d76000dc152f40174908a71f14621beb23"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "793dc485a5166f998d06b32a93661296a5e969960f08e19b9ac84c7d79272cdf"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "a2944c164bdcb15b4ef86bc3c1a264b35fb38dc104ec6cbb268ab6af414263a6"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "30ea042b3e9bbbf4c20d3ffa694117c2543205c1cb9645d137c6a8522aa56ef7"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "e9fd7fb3bd6da2c7a5c96c8f818e02daeb0d8c0cf39d1f8038f31f76df1abb83"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "e9fd7fb3bd6da2c7a5c96c8f818e02daeb0d8c0cf39d1f8038f31f76df1abb83"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "39f3f45ef75b1bec0fb80c2ba3fbef8c68def733442f9f3062339eb519aeaaa7"}
     },
     "src/main_menu/localization/russian/tv_engineering_department_game_concepts_l_russian.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "70eb45dd015565a3e6031da2404978af9b31301a61c16eae49890283616aa3c5"},
@@ -225084,6 +225132,9 @@
       "tv_engineering_department_ai_log": {"grade": "AI生成", "sha256": "7df397395518f676cefaa7382cd7cd3627da9ea23e70b7656677e3a7bbec47f7"}
     },
     "src/main_menu/localization/simp_chinese/tv_engineering_department_cmm_l_simp_chinese.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "AI生成", "sha256": "5da5eb8f01d9cd1d424be1445ef2c0ba166de6e51606d822d07c0f0ba7625af5"},
+      "tv_ed__broadcast_news_desc": {"grade": "AI生成", "sha256": "a9ed169454cb09eebe386fde7f0e4cd18b74c30d8efb27a982012003b8235526"},
+      "tv_ed__broadcast_news_name": {"grade": "AI生成", "sha256": "5c1a1c658102f6787f8de532ff0a0deb228f9121380daa30c24527b19080c437"},
       "tv_ed__direct_build_desc": {"grade": "AI生成", "sha256": "06a8b6843dbf0ef179189f8aecbac1ba547c32ab6684dd26237f1d0382675274"},
       "tv_ed__direct_build_large_price_desc": {"grade": "AI生成", "sha256": "6b5fa7320a7804088760e32b2274c6082ef7a1614a8cb48f6805e632ab24ff82"},
       "tv_ed__direct_build_large_price_format": {"grade": "AI生成", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -225128,11 +225179,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "AI生成", "sha256": "8dcaf9c80e2feb113334335673a9189ec459256fc983bd747d33bb382ca01802"},
       "tv_ed__wonder_control__limits_desc": {"grade": "AI生成", "sha256": "4673e685039d58bad8fc8eb31967c8be196ce265f9a01679afd9bbcc803295cb"},
       "tv_ed__wonder_control__limits_name": {"grade": "AI生成", "sha256": "e10060649387ec9ada7de711509fa4d7617f2740e783dc33e71c0318c889fe44"},
+      "tv_ed__wonder_control__news_desc": {"grade": "AI生成", "sha256": "e08eb878689f8fc3efa527468411f6278ed57fff852f9800bfeeec2c6d4496b8"},
+      "tv_ed__wonder_control__news_name": {"grade": "AI生成", "sha256": "2933cd9573c26260ec396305e216a4b9a47136db36f7851fdbe9c6b223b35888"},
       "tv_ed__wonder_control__phases_desc": {"grade": "AI生成", "sha256": "06429b82da28d386fb40725ec457be13a880c964c73c47a55afb7fb938e6e7f9"},
       "tv_ed__wonder_control__phases_name": {"grade": "AI生成", "sha256": "b00601495caec8c66e258fcad50c0cbd1a48a2110f84ce25fa067c49b1ae2cf3"},
       "tv_ed__wonder_control_desc": {"grade": "AI生成", "sha256": "04763c81c42476651938d473581bd0a76655377a17fdb96ef7b7dd47094b6df0"},
       "tv_ed__wonder_control_name": {"grade": "AI生成", "sha256": "67f82933b82dc21438864aab04d23f3a895df4a50005ac0518fc4719d96c04d2"},
-      "tv_ed_name": {"grade": "AI生成", "sha256": "fb19230c7732e16d0d5e8f7d0eae72d943676e92a0c8e762bd78f65cc14b9df3"}
+      "tv_ed_name": {"grade": "AI生成", "sha256": "fb19230c7732e16d0d5e8f7d0eae72d943676e92a0c8e762bd78f65cc14b9df3"},
+      "tv_engineering_department.600.b": {"grade": "AI生成", "sha256": "93e7fe306830136401278302eb5036d4dfd603c673c05c4df96c52ebc4eb6a8a"}
     },
     "src/main_menu/localization/simp_chinese/tv_engineering_department_game_concepts_l_simp_chinese.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "原创", "sha256": "483ed5bc054db6dcfbe81282d2bca22287b10ed899d5bedc7d40a074ebfe6254", "original_basis": "user_requested", "note": "用户确认他人撰写文本达到原创等级，并限定只处理差异。来源：tmp/2026_08_01_20_00_11_07f6fd/tv_engineering_department_game_concepts_l_simp_chinese.yml#TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT；审核记录：data/localization_imports/2026_08_01_20_00_11_07f6fd.json。"},
@@ -253218,6 +253272,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/spanish/tv_engineering_department_cmm_l_spanish.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "cf282165e54376ab832ffd98c9106f358868f903e233e4ad89fcd7aaf30a4140"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "691fab3fdd9467937e40eab51ac040ecb1259fd40aef18e751ae675236660156"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "d143ee83fb71974fb1abf4bdef84b8a8089fa866f29526a48997fdd796e86872"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "f87924f7857e216ccc52b26db0c5667ca3af41cf4c69b4c3604fa87422d86fca"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "b439e0b624be830c50bc8c0f950bad245ef644699c5ac7ce77efb12985c7fe8d"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -253262,11 +253319,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "b89f5a8d7236b698c7a5461bf234001004937fae5ecbfd90aa96139c47ca83d8"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "b48c524fbd00290a505d858c4e57f61ca05dc1fe4e1890706854054d189bb505"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "e26b674d535541e869d11affb852da2e2e2c73d76e39dae86903bd7b580e3d20"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "d84976eaa9efb0c87d405bd7758d596ac37955c360d5028fa26b7b088db2082b"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "0df514d9964a177dfe950a03a6a85052d3ba881ee64d30d459b81d284b647401"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "be060877d721daf500f1ea9c0ffb36c92575c5b1430b7af0ebab6314de9b6aa2"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "aff646d602ecbd8fdb910806916a9f751241a3436372805fa999938762395a86"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "091a5a04e920008d302a605a1aba2d7cafda39377053ad2967b6d19cdb17fd28"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "8c85a46be71fa1ff9b35fa565fd1be7f3ba4f50de0093cf1b0bfa8d65bd608ff"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "2ca7c16edd19dff6a686a4ddb1fd2d8ee8f85646949f6c4f196aab814486f309"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "2ca7c16edd19dff6a686a4ddb1fd2d8ee8f85646949f6c4f196aab814486f309"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "bf7ab4a990ed6920e37238fece5feb3825cf8db39fe73cc39227df629e693fc2"}
     },
     "src/main_menu/localization/spanish/tv_engineering_department_game_concepts_l_spanish.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "629bac48e3bd8e9289b9f0c361efd00798597d3e10289e69bfd1eca20ce1884d"},
@@ -281352,6 +281412,9 @@
       "tv_engineering_department_ai_log": {"grade": "翻译", "sha256": "d9ab3ddcb47f0d44088ac8423af158700e9a654143de69f245e71ceeeec02885"}
     },
     "src/main_menu/localization/turkish/tv_engineering_department_cmm_l_turkish.yml": {
+      "TV_WORLD_NEWS_DISABLED": {"grade": "翻译", "sha256": "216304458c03834ac7b750356c76852eb3c07c32f2e33b19059b100ba9da68b8"},
+      "tv_ed__broadcast_news_desc": {"grade": "翻译", "sha256": "5136877f73b5a473316d21844fd269f5d0c1bf2bec045f8da61cbedefba52f97"},
+      "tv_ed__broadcast_news_name": {"grade": "翻译", "sha256": "0ce7a1f0ad2eded15183aa2340901e40e05f53283167583f6d4d07c04b0fb6f8"},
       "tv_ed__direct_build_desc": {"grade": "翻译", "sha256": "ae4bcafa187ce401df16d7111af8cff5fa140270d95c9a3b5cc7d12000b6a400"},
       "tv_ed__direct_build_large_price_desc": {"grade": "翻译", "sha256": "0db0c708bdc30e0402b5067666357a5dca9374d76697e27159e564e7caa6fff5"},
       "tv_ed__direct_build_large_price_format": {"grade": "翻译", "sha256": "4e02dd8a9581573e8eff25906fbddf7c2b7c0edfefb0b68214ee91a680aefcd2"},
@@ -281396,11 +281459,14 @@
       "tv_ed__wonder_control__construction_name": {"grade": "翻译", "sha256": "2e05099535cf99ca411b86d0a22c4b216b987f64f041ef60b01fd0be62b1ec86"},
       "tv_ed__wonder_control__limits_desc": {"grade": "翻译", "sha256": "0a50cb1bd8f40bbf677e96b3497abea22a5615bfae474156d1bc8ab9695001fd"},
       "tv_ed__wonder_control__limits_name": {"grade": "翻译", "sha256": "26b39977aee67d5267fab2711681e9fc3873e7c37c096bf678f429a15e42b2d6"},
+      "tv_ed__wonder_control__news_desc": {"grade": "翻译", "sha256": "18d1b3c70241da6b3538808658396c66b1c26fd72b9e05f96fbd7385e1e24ec0"},
+      "tv_ed__wonder_control__news_name": {"grade": "翻译", "sha256": "60abe2251caf7df1c9a4292d708b82a8148586179d7f0b8fccee80dc928aeba3"},
       "tv_ed__wonder_control__phases_desc": {"grade": "翻译", "sha256": "76b4a669d4f878965b5a22509c51faf6e744b7ea55949da763cffaffca3d00a7"},
       "tv_ed__wonder_control__phases_name": {"grade": "翻译", "sha256": "0e0c6a641f4ccf1cfdf3834d7d81b04d7337ed96cd6640678c4165af2ec1dff7"},
       "tv_ed__wonder_control_desc": {"grade": "翻译", "sha256": "f6d2ddc0c139f2e891d0fcec3bd6e52fe8c9336b458f64760cc96167ae33f661"},
       "tv_ed__wonder_control_name": {"grade": "翻译", "sha256": "b411483f4f20bb2d89f77c47fb70d2ea17d151d1276e88febc22859f0c121447"},
-      "tv_ed_name": {"grade": "翻译", "sha256": "68fee76ab17028609f98f5e6785ade84adc36c718c59a038ddbd7a564b96fa1e"}
+      "tv_ed_name": {"grade": "翻译", "sha256": "68fee76ab17028609f98f5e6785ade84adc36c718c59a038ddbd7a564b96fa1e"},
+      "tv_engineering_department.600.b": {"grade": "翻译", "sha256": "5449e5066732cfa497a026a25ff7749a3bfebcdd5484d12b8f46b3e91c31dc3e"}
     },
     "src/main_menu/localization/turkish/tv_engineering_department_game_concepts_l_turkish.yml": {
       "TV_CHARACTER_NOT_ALREADY_TV_IO_CHIEF_TT": {"grade": "AI生成", "sha256": "e0ef4d4aea43a410d05890ce6da0b51dc4520fad19de89f9651ed1a98ee2df29"},

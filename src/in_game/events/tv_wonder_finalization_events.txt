@@ -7449,6 +7449,10 @@ tv_engineering_department.6001 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6002 = {
@@ -7460,6 +7464,10 @@ tv_engineering_department.6002 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7473,6 +7481,10 @@ tv_engineering_department.6003 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6004 = {
@@ -7484,6 +7496,10 @@ tv_engineering_department.6004 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7497,6 +7513,10 @@ tv_engineering_department.6005 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6006 = {
@@ -7508,6 +7528,10 @@ tv_engineering_department.6006 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7521,6 +7545,10 @@ tv_engineering_department.6007 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6008 = {
@@ -7532,6 +7560,10 @@ tv_engineering_department.6008 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7545,6 +7577,10 @@ tv_engineering_department.6009 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6010 = {
@@ -7556,6 +7592,10 @@ tv_engineering_department.6010 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7569,6 +7609,10 @@ tv_engineering_department.6011 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6012 = {
@@ -7580,6 +7624,10 @@ tv_engineering_department.6012 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7593,6 +7641,10 @@ tv_engineering_department.6013 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6014 = {
@@ -7604,6 +7656,10 @@ tv_engineering_department.6014 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7617,6 +7673,10 @@ tv_engineering_department.6015 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6016 = {
@@ -7628,6 +7688,10 @@ tv_engineering_department.6016 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7641,6 +7705,10 @@ tv_engineering_department.6017 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6018 = {
@@ -7652,6 +7720,10 @@ tv_engineering_department.6018 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7665,6 +7737,10 @@ tv_engineering_department.6019 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6020 = {
@@ -7676,6 +7752,10 @@ tv_engineering_department.6020 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7689,6 +7769,10 @@ tv_engineering_department.6021 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6022 = {
@@ -7700,6 +7784,10 @@ tv_engineering_department.6022 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7713,6 +7801,10 @@ tv_engineering_department.6023 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6024 = {
@@ -7724,6 +7816,10 @@ tv_engineering_department.6024 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7737,6 +7833,10 @@ tv_engineering_department.6025 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6026 = {
@@ -7748,6 +7848,10 @@ tv_engineering_department.6026 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7761,6 +7865,10 @@ tv_engineering_department.6027 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6028 = {
@@ -7772,6 +7880,10 @@ tv_engineering_department.6028 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7785,6 +7897,10 @@ tv_engineering_department.6029 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6030 = {
@@ -7796,6 +7912,10 @@ tv_engineering_department.6030 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7809,6 +7929,10 @@ tv_engineering_department.6031 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6032 = {
@@ -7820,6 +7944,10 @@ tv_engineering_department.6032 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7833,6 +7961,10 @@ tv_engineering_department.6033 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6034 = {
@@ -7844,6 +7976,10 @@ tv_engineering_department.6034 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7857,6 +7993,10 @@ tv_engineering_department.6035 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6036 = {
@@ -7868,6 +8008,10 @@ tv_engineering_department.6036 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7881,6 +8025,10 @@ tv_engineering_department.6037 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6038 = {
@@ -7892,6 +8040,10 @@ tv_engineering_department.6038 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7905,6 +8057,10 @@ tv_engineering_department.6039 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6040 = {
@@ -7916,6 +8072,10 @@ tv_engineering_department.6040 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7929,6 +8089,10 @@ tv_engineering_department.6041 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6042 = {
@@ -7940,6 +8104,10 @@ tv_engineering_department.6042 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7953,6 +8121,10 @@ tv_engineering_department.6043 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6044 = {
@@ -7964,6 +8136,10 @@ tv_engineering_department.6044 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -7977,6 +8153,10 @@ tv_engineering_department.6045 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6046 = {
@@ -7988,6 +8168,10 @@ tv_engineering_department.6046 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8001,6 +8185,10 @@ tv_engineering_department.6047 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6048 = {
@@ -8012,6 +8200,10 @@ tv_engineering_department.6048 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8025,6 +8217,10 @@ tv_engineering_department.6049 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6050 = {
@@ -8036,6 +8232,10 @@ tv_engineering_department.6050 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8049,6 +8249,10 @@ tv_engineering_department.6051 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6052 = {
@@ -8060,6 +8264,10 @@ tv_engineering_department.6052 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8073,6 +8281,10 @@ tv_engineering_department.6053 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6054 = {
@@ -8084,6 +8296,10 @@ tv_engineering_department.6054 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8097,6 +8313,10 @@ tv_engineering_department.6055 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6056 = {
@@ -8108,6 +8328,10 @@ tv_engineering_department.6056 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8121,6 +8345,10 @@ tv_engineering_department.6101 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6102 = {
@@ -8132,6 +8360,10 @@ tv_engineering_department.6102 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8145,6 +8377,10 @@ tv_engineering_department.6103 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6104 = {
@@ -8156,6 +8392,10 @@ tv_engineering_department.6104 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8169,6 +8409,10 @@ tv_engineering_department.6105 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6106 = {
@@ -8180,6 +8424,10 @@ tv_engineering_department.6106 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8193,6 +8441,10 @@ tv_engineering_department.6107 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6108 = {
@@ -8204,6 +8456,10 @@ tv_engineering_department.6108 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8217,6 +8473,10 @@ tv_engineering_department.6109 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6110 = {
@@ -8228,6 +8488,10 @@ tv_engineering_department.6110 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8241,6 +8505,10 @@ tv_engineering_department.6111 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6112 = {
@@ -8252,6 +8520,10 @@ tv_engineering_department.6112 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8265,6 +8537,10 @@ tv_engineering_department.6113 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6114 = {
@@ -8276,6 +8552,10 @@ tv_engineering_department.6114 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8289,6 +8569,10 @@ tv_engineering_department.6115 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6116 = {
@@ -8300,6 +8584,10 @@ tv_engineering_department.6116 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8313,6 +8601,10 @@ tv_engineering_department.6117 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6118 = {
@@ -8324,6 +8616,10 @@ tv_engineering_department.6118 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8337,6 +8633,10 @@ tv_engineering_department.6119 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6120 = {
@@ -8348,6 +8648,10 @@ tv_engineering_department.6120 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8361,6 +8665,10 @@ tv_engineering_department.6121 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6122 = {
@@ -8372,6 +8680,10 @@ tv_engineering_department.6122 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8385,6 +8697,10 @@ tv_engineering_department.6123 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6124 = {
@@ -8396,6 +8712,10 @@ tv_engineering_department.6124 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8409,6 +8729,10 @@ tv_engineering_department.6125 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6126 = {
@@ -8420,6 +8744,10 @@ tv_engineering_department.6126 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8433,6 +8761,10 @@ tv_engineering_department.6127 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6128 = {
@@ -8444,6 +8776,10 @@ tv_engineering_department.6128 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8457,6 +8793,10 @@ tv_engineering_department.6129 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6130 = {
@@ -8468,6 +8808,10 @@ tv_engineering_department.6130 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8481,6 +8825,10 @@ tv_engineering_department.6131 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6132 = {
@@ -8492,6 +8840,10 @@ tv_engineering_department.6132 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8505,6 +8857,10 @@ tv_engineering_department.6133 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6134 = {
@@ -8516,6 +8872,10 @@ tv_engineering_department.6134 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8529,6 +8889,10 @@ tv_engineering_department.6135 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6136 = {
@@ -8540,6 +8904,10 @@ tv_engineering_department.6136 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8553,6 +8921,10 @@ tv_engineering_department.6137 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6138 = {
@@ -8564,6 +8936,10 @@ tv_engineering_department.6138 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8577,6 +8953,10 @@ tv_engineering_department.6139 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6140 = {
@@ -8588,6 +8968,10 @@ tv_engineering_department.6140 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8601,6 +8985,10 @@ tv_engineering_department.6141 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6142 = {
@@ -8612,6 +9000,10 @@ tv_engineering_department.6142 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8625,6 +9017,10 @@ tv_engineering_department.6143 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6144 = {
@@ -8636,6 +9032,10 @@ tv_engineering_department.6144 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8649,6 +9049,10 @@ tv_engineering_department.6145 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6146 = {
@@ -8660,6 +9064,10 @@ tv_engineering_department.6146 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8673,6 +9081,10 @@ tv_engineering_department.6147 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6148 = {
@@ -8684,6 +9096,10 @@ tv_engineering_department.6148 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8697,6 +9113,10 @@ tv_engineering_department.6149 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6150 = {
@@ -8708,6 +9128,10 @@ tv_engineering_department.6150 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8721,6 +9145,10 @@ tv_engineering_department.6151 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6152 = {
@@ -8732,6 +9160,10 @@ tv_engineering_department.6152 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8745,6 +9177,10 @@ tv_engineering_department.6153 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6154 = {
@@ -8756,6 +9192,10 @@ tv_engineering_department.6154 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8769,6 +9209,10 @@ tv_engineering_department.6155 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6156 = {
@@ -8780,6 +9224,10 @@ tv_engineering_department.6156 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8793,6 +9241,10 @@ tv_engineering_department.6157 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6158 = {
@@ -8804,6 +9256,10 @@ tv_engineering_department.6158 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8817,6 +9273,10 @@ tv_engineering_department.6159 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6160 = {
@@ -8828,6 +9288,10 @@ tv_engineering_department.6160 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8841,6 +9305,10 @@ tv_engineering_department.6161 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6162 = {
@@ -8852,6 +9320,10 @@ tv_engineering_department.6162 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8865,6 +9337,10 @@ tv_engineering_department.6163 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6164 = {
@@ -8876,6 +9352,10 @@ tv_engineering_department.6164 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8889,6 +9369,10 @@ tv_engineering_department.6165 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6166 = {
@@ -8900,6 +9384,10 @@ tv_engineering_department.6166 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8913,6 +9401,10 @@ tv_engineering_department.6167 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6168 = {
@@ -8924,6 +9416,10 @@ tv_engineering_department.6168 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8937,6 +9433,10 @@ tv_engineering_department.6169 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6170 = {
@@ -8948,6 +9448,10 @@ tv_engineering_department.6170 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8961,6 +9465,10 @@ tv_engineering_department.6171 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6172 = {
@@ -8972,6 +9480,10 @@ tv_engineering_department.6172 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -8985,6 +9497,10 @@ tv_engineering_department.6173 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6174 = {
@@ -8996,6 +9512,10 @@ tv_engineering_department.6174 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9009,6 +9529,10 @@ tv_engineering_department.6175 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6176 = {
@@ -9020,6 +9544,10 @@ tv_engineering_department.6176 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9033,6 +9561,10 @@ tv_engineering_department.6177 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6178 = {
@@ -9044,6 +9576,10 @@ tv_engineering_department.6178 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9057,6 +9593,10 @@ tv_engineering_department.6179 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6180 = {
@@ -9068,6 +9608,10 @@ tv_engineering_department.6180 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9081,6 +9625,10 @@ tv_engineering_department.6181 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6182 = {
@@ -9092,6 +9640,10 @@ tv_engineering_department.6182 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9105,6 +9657,10 @@ tv_engineering_department.6183 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6184 = {
@@ -9116,6 +9672,10 @@ tv_engineering_department.6184 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9129,6 +9689,10 @@ tv_engineering_department.6185 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6186 = {
@@ -9140,6 +9704,10 @@ tv_engineering_department.6186 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9153,6 +9721,10 @@ tv_engineering_department.6187 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6188 = {
@@ -9164,6 +9736,10 @@ tv_engineering_department.6188 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9177,6 +9753,10 @@ tv_engineering_department.6189 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6190 = {
@@ -9188,6 +9768,10 @@ tv_engineering_department.6190 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9201,6 +9785,10 @@ tv_engineering_department.6191 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6192 = {
@@ -9212,6 +9800,10 @@ tv_engineering_department.6192 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9225,6 +9817,10 @@ tv_engineering_department.6193 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6194 = {
@@ -9236,6 +9832,10 @@ tv_engineering_department.6194 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9249,6 +9849,10 @@ tv_engineering_department.6195 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6196 = {
@@ -9260,6 +9864,10 @@ tv_engineering_department.6196 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9273,6 +9881,10 @@ tv_engineering_department.6197 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6199 = {
@@ -9284,6 +9896,10 @@ tv_engineering_department.6199 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9297,6 +9913,10 @@ tv_engineering_department.6200 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6201 = {
@@ -9308,6 +9928,10 @@ tv_engineering_department.6201 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9321,6 +9945,10 @@ tv_engineering_department.6202 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6203 = {
@@ -9332,6 +9960,10 @@ tv_engineering_department.6203 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9345,6 +9977,10 @@ tv_engineering_department.6204 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6205 = {
@@ -9356,6 +9992,10 @@ tv_engineering_department.6205 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9369,6 +10009,10 @@ tv_engineering_department.6206 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6207 = {
@@ -9380,6 +10024,10 @@ tv_engineering_department.6207 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9393,6 +10041,10 @@ tv_engineering_department.6208 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6209 = {
@@ -9404,6 +10056,10 @@ tv_engineering_department.6209 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9417,6 +10073,10 @@ tv_engineering_department.6210 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6211 = {
@@ -9428,6 +10088,10 @@ tv_engineering_department.6211 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9441,6 +10105,10 @@ tv_engineering_department.6212 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6213 = {
@@ -9452,6 +10120,10 @@ tv_engineering_department.6213 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9465,6 +10137,10 @@ tv_engineering_department.6214 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6215 = {
@@ -9476,6 +10152,10 @@ tv_engineering_department.6215 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9489,6 +10169,10 @@ tv_engineering_department.6216 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6217 = {
@@ -9500,6 +10184,10 @@ tv_engineering_department.6217 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9513,6 +10201,10 @@ tv_engineering_department.6218 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6219 = {
@@ -9524,6 +10216,10 @@ tv_engineering_department.6219 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9537,6 +10233,10 @@ tv_engineering_department.6220 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6221 = {
@@ -9548,6 +10248,10 @@ tv_engineering_department.6221 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9561,6 +10265,10 @@ tv_engineering_department.6222 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6223 = {
@@ -9572,6 +10280,10 @@ tv_engineering_department.6223 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9585,6 +10297,10 @@ tv_engineering_department.6224 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6225 = {
@@ -9596,6 +10312,10 @@ tv_engineering_department.6225 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9609,6 +10329,10 @@ tv_engineering_department.6226 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6227 = {
@@ -9620,6 +10344,10 @@ tv_engineering_department.6227 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9633,6 +10361,10 @@ tv_engineering_department.6228 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6229 = {
@@ -9644,6 +10376,10 @@ tv_engineering_department.6229 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9657,6 +10393,10 @@ tv_engineering_department.6230 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6231 = {
@@ -9668,6 +10408,10 @@ tv_engineering_department.6231 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9681,6 +10425,10 @@ tv_engineering_department.6232 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6233 = {
@@ -9692,6 +10440,10 @@ tv_engineering_department.6233 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9705,6 +10457,10 @@ tv_engineering_department.6234 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6235 = {
@@ -9716,6 +10472,10 @@ tv_engineering_department.6235 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9729,6 +10489,10 @@ tv_engineering_department.6236 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6237 = {
@@ -9740,6 +10504,10 @@ tv_engineering_department.6237 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9753,6 +10521,10 @@ tv_engineering_department.6238 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6239 = {
@@ -9764,6 +10536,10 @@ tv_engineering_department.6239 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9777,6 +10553,10 @@ tv_engineering_department.6240 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6501 = {
@@ -9788,6 +10568,10 @@ tv_engineering_department.6501 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9801,6 +10585,10 @@ tv_engineering_department.6502 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6503 = {
@@ -9812,6 +10600,10 @@ tv_engineering_department.6503 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9825,6 +10617,10 @@ tv_engineering_department.6504 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6505 = {
@@ -9836,6 +10632,10 @@ tv_engineering_department.6505 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9849,6 +10649,10 @@ tv_engineering_department.6506 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6507 = {
@@ -9860,6 +10664,10 @@ tv_engineering_department.6507 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9873,6 +10681,10 @@ tv_engineering_department.6508 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6509 = {
@@ -9884,6 +10696,10 @@ tv_engineering_department.6509 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9897,6 +10713,10 @@ tv_engineering_department.6510 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6511 = {
@@ -9908,6 +10728,10 @@ tv_engineering_department.6511 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9921,6 +10745,10 @@ tv_engineering_department.6512 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6513 = {
@@ -9932,6 +10760,10 @@ tv_engineering_department.6513 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9945,6 +10777,10 @@ tv_engineering_department.6514 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6515 = {
@@ -9956,6 +10792,10 @@ tv_engineering_department.6515 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9969,6 +10809,10 @@ tv_engineering_department.6516 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6517 = {
@@ -9980,6 +10824,10 @@ tv_engineering_department.6517 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -9993,6 +10841,10 @@ tv_engineering_department.6518 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6519 = {
@@ -10004,6 +10856,10 @@ tv_engineering_department.6519 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10017,6 +10873,10 @@ tv_engineering_department.6520 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6521 = {
@@ -10028,6 +10888,10 @@ tv_engineering_department.6521 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10041,6 +10905,10 @@ tv_engineering_department.6522 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6523 = {
@@ -10052,6 +10920,10 @@ tv_engineering_department.6523 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10065,6 +10937,10 @@ tv_engineering_department.6524 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6525 = {
@@ -10076,6 +10952,10 @@ tv_engineering_department.6525 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10089,6 +10969,10 @@ tv_engineering_department.6526 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6527 = {
@@ -10100,6 +10984,10 @@ tv_engineering_department.6527 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10113,6 +11001,10 @@ tv_engineering_department.6528 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6529 = {
@@ -10124,6 +11016,10 @@ tv_engineering_department.6529 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10137,6 +11033,10 @@ tv_engineering_department.6530 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6531 = {
@@ -10148,6 +11048,10 @@ tv_engineering_department.6531 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10161,6 +11065,10 @@ tv_engineering_department.6532 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6533 = {
@@ -10172,6 +11080,10 @@ tv_engineering_department.6533 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10185,6 +11097,10 @@ tv_engineering_department.6534 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6535 = {
@@ -10196,6 +11112,10 @@ tv_engineering_department.6535 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10209,6 +11129,10 @@ tv_engineering_department.6536 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6537 = {
@@ -10220,6 +11144,10 @@ tv_engineering_department.6537 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10233,6 +11161,10 @@ tv_engineering_department.6538 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6539 = {
@@ -10244,6 +11176,10 @@ tv_engineering_department.6539 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10257,6 +11193,10 @@ tv_engineering_department.6540 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6541 = {
@@ -10268,6 +11208,10 @@ tv_engineering_department.6541 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10281,6 +11225,10 @@ tv_engineering_department.6542 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6543 = {
@@ -10292,6 +11240,10 @@ tv_engineering_department.6543 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10305,6 +11257,10 @@ tv_engineering_department.6544 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6545 = {
@@ -10316,6 +11272,10 @@ tv_engineering_department.6545 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10329,6 +11289,10 @@ tv_engineering_department.6546 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6547 = {
@@ -10340,6 +11304,10 @@ tv_engineering_department.6547 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10353,6 +11321,10 @@ tv_engineering_department.6548 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6549 = {
@@ -10364,6 +11336,10 @@ tv_engineering_department.6549 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10377,6 +11353,10 @@ tv_engineering_department.6550 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6551 = {
@@ -10388,6 +11368,10 @@ tv_engineering_department.6551 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10401,6 +11385,10 @@ tv_engineering_department.6552 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6553 = {
@@ -10412,6 +11400,10 @@ tv_engineering_department.6553 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10425,6 +11417,10 @@ tv_engineering_department.6554 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6555 = {
@@ -10436,6 +11432,10 @@ tv_engineering_department.6555 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10449,6 +11449,10 @@ tv_engineering_department.6556 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6601 = {
@@ -10460,6 +11464,10 @@ tv_engineering_department.6601 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10473,6 +11481,10 @@ tv_engineering_department.6602 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6603 = {
@@ -10484,6 +11496,10 @@ tv_engineering_department.6603 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10497,6 +11513,10 @@ tv_engineering_department.6604 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6605 = {
@@ -10508,6 +11528,10 @@ tv_engineering_department.6605 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10521,6 +11545,10 @@ tv_engineering_department.6606 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6607 = {
@@ -10532,6 +11560,10 @@ tv_engineering_department.6607 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10545,6 +11577,10 @@ tv_engineering_department.6608 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6609 = {
@@ -10556,6 +11592,10 @@ tv_engineering_department.6609 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10569,6 +11609,10 @@ tv_engineering_department.6610 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6611 = {
@@ -10580,6 +11624,10 @@ tv_engineering_department.6611 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10593,6 +11641,10 @@ tv_engineering_department.6612 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6613 = {
@@ -10604,6 +11656,10 @@ tv_engineering_department.6613 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10617,6 +11673,10 @@ tv_engineering_department.6614 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6615 = {
@@ -10628,6 +11688,10 @@ tv_engineering_department.6615 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10641,6 +11705,10 @@ tv_engineering_department.6616 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6617 = {
@@ -10652,6 +11720,10 @@ tv_engineering_department.6617 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10665,6 +11737,10 @@ tv_engineering_department.6618 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6619 = {
@@ -10676,6 +11752,10 @@ tv_engineering_department.6619 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10689,6 +11769,10 @@ tv_engineering_department.6620 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6621 = {
@@ -10700,6 +11784,10 @@ tv_engineering_department.6621 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10713,6 +11801,10 @@ tv_engineering_department.6622 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6623 = {
@@ -10724,6 +11816,10 @@ tv_engineering_department.6623 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10737,6 +11833,10 @@ tv_engineering_department.6624 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6625 = {
@@ -10748,6 +11848,10 @@ tv_engineering_department.6625 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10761,6 +11865,10 @@ tv_engineering_department.6626 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6627 = {
@@ -10772,6 +11880,10 @@ tv_engineering_department.6627 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10785,6 +11897,10 @@ tv_engineering_department.6628 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6629 = {
@@ -10796,6 +11912,10 @@ tv_engineering_department.6629 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10809,6 +11929,10 @@ tv_engineering_department.6630 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6631 = {
@@ -10820,6 +11944,10 @@ tv_engineering_department.6631 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10833,6 +11961,10 @@ tv_engineering_department.6632 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6633 = {
@@ -10844,6 +11976,10 @@ tv_engineering_department.6633 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10857,6 +11993,10 @@ tv_engineering_department.6634 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6635 = {
@@ -10868,6 +12008,10 @@ tv_engineering_department.6635 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10881,6 +12025,10 @@ tv_engineering_department.6636 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6637 = {
@@ -10892,6 +12040,10 @@ tv_engineering_department.6637 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10905,6 +12057,10 @@ tv_engineering_department.6638 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6639 = {
@@ -10916,6 +12072,10 @@ tv_engineering_department.6639 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10929,6 +12089,10 @@ tv_engineering_department.6640 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6641 = {
@@ -10940,6 +12104,10 @@ tv_engineering_department.6641 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10953,6 +12121,10 @@ tv_engineering_department.6642 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6643 = {
@@ -10964,6 +12136,10 @@ tv_engineering_department.6643 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -10977,6 +12153,10 @@ tv_engineering_department.6644 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6645 = {
@@ -10988,6 +12168,10 @@ tv_engineering_department.6645 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11001,6 +12185,10 @@ tv_engineering_department.6646 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6647 = {
@@ -11012,6 +12200,10 @@ tv_engineering_department.6647 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11025,6 +12217,10 @@ tv_engineering_department.6648 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6649 = {
@@ -11036,6 +12232,10 @@ tv_engineering_department.6649 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11049,6 +12249,10 @@ tv_engineering_department.6650 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6651 = {
@@ -11060,6 +12264,10 @@ tv_engineering_department.6651 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11073,6 +12281,10 @@ tv_engineering_department.6652 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6653 = {
@@ -11084,6 +12296,10 @@ tv_engineering_department.6653 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11097,6 +12313,10 @@ tv_engineering_department.6654 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6655 = {
@@ -11108,6 +12328,10 @@ tv_engineering_department.6655 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11121,6 +12345,10 @@ tv_engineering_department.6656 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6657 = {
@@ -11132,6 +12360,10 @@ tv_engineering_department.6657 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11145,6 +12377,10 @@ tv_engineering_department.6658 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6659 = {
@@ -11156,6 +12392,10 @@ tv_engineering_department.6659 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11169,6 +12409,10 @@ tv_engineering_department.6660 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6661 = {
@@ -11180,6 +12424,10 @@ tv_engineering_department.6661 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11193,6 +12441,10 @@ tv_engineering_department.6662 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6663 = {
@@ -11204,6 +12456,10 @@ tv_engineering_department.6663 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11217,6 +12473,10 @@ tv_engineering_department.6664 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6665 = {
@@ -11228,6 +12488,10 @@ tv_engineering_department.6665 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11241,6 +12505,10 @@ tv_engineering_department.6666 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6667 = {
@@ -11252,6 +12520,10 @@ tv_engineering_department.6667 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11265,6 +12537,10 @@ tv_engineering_department.6668 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6669 = {
@@ -11276,6 +12552,10 @@ tv_engineering_department.6669 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11289,6 +12569,10 @@ tv_engineering_department.6670 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6671 = {
@@ -11300,6 +12584,10 @@ tv_engineering_department.6671 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11313,6 +12601,10 @@ tv_engineering_department.6672 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6673 = {
@@ -11324,6 +12616,10 @@ tv_engineering_department.6673 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11337,6 +12633,10 @@ tv_engineering_department.6674 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6675 = {
@@ -11348,6 +12648,10 @@ tv_engineering_department.6675 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11361,6 +12665,10 @@ tv_engineering_department.6676 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6677 = {
@@ -11372,6 +12680,10 @@ tv_engineering_department.6677 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11385,6 +12697,10 @@ tv_engineering_department.6678 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6679 = {
@@ -11396,6 +12712,10 @@ tv_engineering_department.6679 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11409,6 +12729,10 @@ tv_engineering_department.6680 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6681 = {
@@ -11420,6 +12744,10 @@ tv_engineering_department.6681 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11433,6 +12761,10 @@ tv_engineering_department.6682 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6683 = {
@@ -11444,6 +12776,10 @@ tv_engineering_department.6683 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11457,6 +12793,10 @@ tv_engineering_department.6684 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6685 = {
@@ -11468,6 +12808,10 @@ tv_engineering_department.6685 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11481,6 +12825,10 @@ tv_engineering_department.6686 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6687 = {
@@ -11492,6 +12840,10 @@ tv_engineering_department.6687 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11505,6 +12857,10 @@ tv_engineering_department.6688 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6689 = {
@@ -11516,6 +12872,10 @@ tv_engineering_department.6689 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11529,6 +12889,10 @@ tv_engineering_department.6690 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6691 = {
@@ -11540,6 +12904,10 @@ tv_engineering_department.6691 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11553,6 +12921,10 @@ tv_engineering_department.6692 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6693 = {
@@ -11564,6 +12936,10 @@ tv_engineering_department.6693 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11577,6 +12953,10 @@ tv_engineering_department.6694 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6695 = {
@@ -11588,6 +12968,10 @@ tv_engineering_department.6695 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11601,6 +12985,10 @@ tv_engineering_department.6696 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6697 = {
@@ -11612,6 +13000,10 @@ tv_engineering_department.6697 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11625,6 +13017,10 @@ tv_engineering_department.6699 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6700 = {
@@ -11636,6 +13032,10 @@ tv_engineering_department.6700 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11649,6 +13049,10 @@ tv_engineering_department.6701 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6702 = {
@@ -11660,6 +13064,10 @@ tv_engineering_department.6702 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11673,6 +13081,10 @@ tv_engineering_department.6703 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6704 = {
@@ -11684,6 +13096,10 @@ tv_engineering_department.6704 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11697,6 +13113,10 @@ tv_engineering_department.6705 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6706 = {
@@ -11708,6 +13128,10 @@ tv_engineering_department.6706 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11721,6 +13145,10 @@ tv_engineering_department.6707 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6708 = {
@@ -11732,6 +13160,10 @@ tv_engineering_department.6708 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11745,6 +13177,10 @@ tv_engineering_department.6709 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6710 = {
@@ -11756,6 +13192,10 @@ tv_engineering_department.6710 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11769,6 +13209,10 @@ tv_engineering_department.6711 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6712 = {
@@ -11780,6 +13224,10 @@ tv_engineering_department.6712 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11793,6 +13241,10 @@ tv_engineering_department.6713 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6714 = {
@@ -11804,6 +13256,10 @@ tv_engineering_department.6714 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11817,6 +13273,10 @@ tv_engineering_department.6715 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6716 = {
@@ -11828,6 +13288,10 @@ tv_engineering_department.6716 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11841,6 +13305,10 @@ tv_engineering_department.6717 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6718 = {
@@ -11852,6 +13320,10 @@ tv_engineering_department.6718 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11865,6 +13337,10 @@ tv_engineering_department.6719 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6720 = {
@@ -11876,6 +13352,10 @@ tv_engineering_department.6720 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11889,6 +13369,10 @@ tv_engineering_department.6721 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6722 = {
@@ -11900,6 +13384,10 @@ tv_engineering_department.6722 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11913,6 +13401,10 @@ tv_engineering_department.6723 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6724 = {
@@ -11924,6 +13416,10 @@ tv_engineering_department.6724 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11937,6 +13433,10 @@ tv_engineering_department.6725 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6726 = {
@@ -11948,6 +13448,10 @@ tv_engineering_department.6726 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11961,6 +13465,10 @@ tv_engineering_department.6727 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6728 = {
@@ -11972,6 +13480,10 @@ tv_engineering_department.6728 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -11985,6 +13497,10 @@ tv_engineering_department.6729 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6730 = {
@@ -11996,6 +13512,10 @@ tv_engineering_department.6730 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -12009,6 +13529,10 @@ tv_engineering_department.6731 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6732 = {
@@ -12020,6 +13544,10 @@ tv_engineering_department.6732 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -12033,6 +13561,10 @@ tv_engineering_department.6733 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6734 = {
@@ -12044,6 +13576,10 @@ tv_engineering_department.6734 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -12057,6 +13593,10 @@ tv_engineering_department.6735 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6736 = {
@@ -12068,6 +13608,10 @@ tv_engineering_department.6736 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -12081,6 +13625,10 @@ tv_engineering_department.6737 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6738 = {
@@ -12092,6 +13640,10 @@ tv_engineering_department.6738 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
 
@@ -12105,6 +13657,10 @@ tv_engineering_department.6739 = {
 	option = {
 		name = tv_engineering_department.600.a
 	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
+	}
 }
 
 tv_engineering_department.6740 = {
@@ -12116,5 +13672,9 @@ tv_engineering_department.6740 = {
 
 	option = {
 		name = tv_engineering_department.600.a
+	}
+	option = {
+		name = tv_engineering_department.600.b
+		tv_engineering_department_disable_world_news_effect = yes
 	}
 }
