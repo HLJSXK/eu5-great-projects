@@ -9463,8 +9463,8 @@
     tv_wonder_ownership.800.b: 洗劫一空。
     tv_wonder_ownership.900.t: '[tv_wonder_construction|E]：失去一座世界奇观'
     tv_wonder_ownership.900.d: 随着[SCOPE.sLocation('tv_wonder_ownership_site').GetName]失守，当地已经落成的[tv_wonder_construction|E]不再支撑我国。若该奇观曾提供只属于我国的永久国家仪式收益，相关效果已从账册中静默移除。
-    tv_wonder_ownership.900.d_preserved: '[SCOPE.sCountry(''winner'').GetName]选择保全[SCOPE.sLocation(''tv_wonder_ownership_site'').GetName]的[SCOPE.sBuildingType(''tv_wonder_ownership_building_type'').GetName]，未动其一砖一瓦。此地虽已不归我国，这座工程依旧完好如初。'
-    tv_wonder_ownership.900.d_plundered: '[SCOPE.sCountry(''winner'').GetName]洗劫了[SCOPE.sLocation(''tv_wonder_ownership_site'').GetName]的[SCOPE.sBuildingType(''tv_wonder_ownership_building_type'').GetName]，珍宝尽数运入其国库，工程也因此降低一级。若它此前仅剩一级，如今已化为废墟。'
+    tv_wonder_ownership.900.d_preserved: '[SCOPE.sCountry(''winner'').GetName]选择#G 保留#![SCOPE.sLocation(''tv_wonder_ownership_site'').GetName]的[SCOPE.sBuildingType(''tv_wonder_ownership_building_type'').GetName]，未动其一砖一瓦。此地虽已不归我国，这座工程依旧完好如初。'
+    tv_wonder_ownership.900.d_plundered: '[SCOPE.sCountry(''winner'').GetName]#R 掠夺#!了[SCOPE.sLocation(''tv_wonder_ownership_site'').GetName]的[SCOPE.sBuildingType(''tv_wonder_ownership_building_type'').GetName]，珍宝尽数运入其国库，工程也因此降低一级。若它此前仅剩一级，如今已化为废墟。'
     tv_wonder_ownership.900.d_stale: '[SCOPE.sLocation(''tv_wonder_ownership_site'').GetName]的[SCOPE.sBuildingType(''tv_wonder_ownership_building_type'').GetName]已不再归我国所有，但关于它的任何处置都未生效：此地或许没有落入新主之手，或许在新主作出决定前再度易手，又或许工程本身已经变动。'
     tv_wonder_ownership.900.a: "我们必须夺回它！"
     game_concept_tv_wonder_colonial_trade_company_desc: 由特许交易大厅、设防商馆与账簿厅组成的滨海庞大建筑群，一枚王室印玺便能把遥远的海岸线换算成一列列利润数字。公司代理人在同一屋檐下称量胡椒、蔗糖与白银，武装仓库则守卫着货物，抵御他国旗帜下的对手。王国由此学会以合约与船货，一步步统治海上贸易本身。

@@ -253183,8 +253183,8 @@
       "tv_wonder_ownership.800.t": {"grade": "AI生成", "sha256": "343591e27691150ca04c2f4c12d045a5b1a124cdf0f58fc368162efa5ee74a60"},
       "tv_wonder_ownership.900.a": {"grade": "原创", "sha256": "13fb510ad3513954a8a71534962b0f94bc6ccc581cd499da03f2b09f2ec5f550", "original_basis": "user_requested", "note": "用户确认他人撰写文本达到原创等级，并限定只处理差异。来源：tmp/2026_08_01_20_00_11_07f6fd/tv_wonder_ownership_l_simp_chinese.yml#tv_wonder_ownership.900.a；审核记录：data/localization_imports/2026_08_01_20_00_11_07f6fd.json。"},
       "tv_wonder_ownership.900.d": {"grade": "AI生成", "sha256": "c6fc713d99f76a38dfb5c65a86bf694b687230ed2c08f7bf9ef128c673657436"},
-      "tv_wonder_ownership.900.d_plundered": {"grade": "AI生成", "sha256": "b66927a36f68bf912c1b55e704a65bfeaa5d4e37be96690d52b6698f603ec9de"},
-      "tv_wonder_ownership.900.d_preserved": {"grade": "AI生成", "sha256": "be443d6aee39f71682e8fdcb2cc2261e7dda4b9dce3837dfbb9a42fb6416cea5"},
+      "tv_wonder_ownership.900.d_plundered": {"grade": "AI生成", "sha256": "a3aeb72b65293bd83082083f7905d978e016d7583f4549a348579a257de9c29e"},
+      "tv_wonder_ownership.900.d_preserved": {"grade": "AI生成", "sha256": "c3cf7165cecb9478e98a31b0f3d424622af2878a351825a36f098efddd66390d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "AI生成", "sha256": "451e535307698530bbe610fdb7efa4c0cb6a0b871417c5e0d61b5db544eee365"},
       "tv_wonder_ownership.900.t": {"grade": "AI生成", "sha256": "d58d2dc880756bf61174aa4389f23684f52ac494d7ef464ceb08f9040724799a"}
     },
