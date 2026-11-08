@@ -20,8 +20,11 @@ GP never imports TV's checkout. Keep existing `tv_` runtime identifiers.
 Location windows reference SOL's optional `sol_location_living_standard_button`.
 The main and SOL compatibility windows use the current Glorp 1.4 snapshot in
 `.eu5-base/reference_mods/3601047146`; M&T keeps its separately reviewed base.
+PP compatibility uses the user-designated sibling `../prosper-or-perish-upstream`
+(0.10.0 / EU5 1.4), including its location window; the base's PP 0.9.1 snapshot
+does not represent this version's GUI overrides.
 GP exports its wonder button, root-level gallery panel and queue-close template
-through `in_game/gui/tv_location_wonder_widgets.gui`; the main window and both
+through `in_game/gui/tv_location_wonder_widgets.gui`; the main window and all three
 location compatibility submods use those shared definitions. Other window owners
 can use the same interface without copying GP's layout or tooltip implementation.
 See `docs/guides/Location_GUI_Integration.md` for insertion sites and load order.

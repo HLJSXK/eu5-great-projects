@@ -50,7 +50,8 @@ def test_exported_widgets_expand_without_gp_or_glorp_location_window(widget_db):
     assert not expander.log
 
 
-@pytest.mark.parametrize('mod', ['src', 'submods/tv_meiou_and_taxes_compat', 'submods/tv_standard_of_living_compat'])
+@pytest.mark.parametrize('mod', ['src', 'submods/tv_meiou_and_taxes_compat',
+                                'submods/tv_standard_of_living_compat', 'submods/tv_prosper_or_perish_compat'])
 def test_all_window_hosts_reference_one_copy_of_each_widget_and_close_before_queue(mod, widget_db):
     path = ROOT / mod / 'in_game/gui/location_window.gui'
     nodes = parse(path.read_text(encoding='utf-8-sig'), str(path))
@@ -63,6 +64,9 @@ def test_all_window_hosts_reference_one_copy_of_each_widget_and_close_before_que
         assert not any(node.key == 'type:' + typename for node in entries)
     root = next(node for node in nodes if node.key == 'lateralview')
     assert any(node.key == 'tv_location_wonders_panel' for node in root.value)
+    scene = next(node for node in entries if node.is_block() and any(
+        child.key == 'name' and child.value == 'tv_location_city_appearance' for child in node.value))
+    assert any(child.key == 'tv_location_wonders_button' for child in scene.value)
     # Resolve the public template in each original action block; preserve the
     # original OpenConstructionQueue call and its widget/queue parameters.
     expander = Expander(widget_db)
@@ -95,6 +99,28 @@ def test_widget_output_has_one_owner_and_preserves_all_gallery_actions():
     rows = yaml.safe_load((ROOT / 'data/generated_files.yaml').read_text(encoding='utf-8'))['generated']
     owners = [row['script'] for row in rows if row['output'] == source.WIDGETS_FILE.relative_to(ROOT).as_posix()]
     assert owners == [source.SCRIPT_REL]
+
+
+def test_pp_host_preserves_current_upstream_except_public_widget_insertions():
+    import gen_tv_prosper_or_perish_location_window as pp
+
+    assert pp.BASE_FILE == ROOT.parent / 'prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui'
+    generated = pp.generate()
+    assert pp.OUT_FILE.read_text(encoding='utf-8-sig') == generated
+    assert pp.OUT_FILE.read_bytes().startswith(b'\xef\xbb\xbf')
+    assert b'\r\n' not in pp.OUT_FILE.read_bytes()
+    additions = {
+        'tv_location_wonders_button = {}', 'tv_location_wonders_panel = {}',
+        'sol_location_living_standard_button = {}',
+        'using = tv_location_wonders_close_on_queue',
+        'name = "tv_location_city_appearance"',
+    }
+    def original_lines(text):
+        return [line.rstrip() for line in text.splitlines()
+                if line.strip() and not line.lstrip().startswith('#') and line.strip() not in additions]
+    assert original_lines(generated) == original_lines(pp.BASE_FILE.read_text(encoding='utf-8-sig'))
+    assert 'pp_location_status_row' in generated
+    assert 'pp_location_card_population_button_body' in generated
 
 
 def test_sol_insertion_rejects_ambiguous_or_missing_host_slots():

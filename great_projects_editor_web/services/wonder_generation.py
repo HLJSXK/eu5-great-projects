@@ -265,6 +265,11 @@ WONDER_GENERATORS = (
         inputs=(".eu5-base/reference_mods/3601047146/in_game/gui/location_window.gui",
                 ".eu5-base/reference_mods/3601047146/in_game/gui/vanilla/cmfg_location_window_vanilla_types.gui"),
     ),
+    GeneratorSpec(
+        "scripts/compat/gen_tv_prosper_or_perish_location_window.py",
+        depends_on=("scripts_engineering_department/in_game/gui/gen_location_window.py",),
+        inputs=("../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui",),
+    ),
     GeneratorSpec("scripts_engineering_department/in_game/common/scripted_triggers/gen_tv_vw_vanilla_takeover_triggers.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
     GeneratorSpec("scripts_engineering_department/in_game/common/scripted_effects/gen_tv_vw_vanilla_takeover_effects.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
     GeneratorSpec("scripts_engineering_department/in_game/events/gen_tv_vw_vanilla_event_overrides.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),

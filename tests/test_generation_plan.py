@@ -295,7 +295,8 @@ def test_real_wonder_source_groups_keep_shared_gui_order():
     plan = wonder_generation_plan({'unique': True}, repo_root=root)
     names = [Path(step.spec.script).name for step in plan.steps]
     assert 'gen_location_window.py' in names
-    for consumer in ('gen_tv_meiou_and_taxes_location_window.py', 'gen_tv_standard_of_living_location_window.py'):
+    for consumer in ('gen_tv_meiou_and_taxes_location_window.py', 'gen_tv_standard_of_living_location_window.py',
+                     'gen_tv_prosper_or_perish_location_window.py'):
         assert names.index('gen_location_window.py') < names.index(consumer)
     assert names.index('gen_tv_engineering_department_wonder_mechanics_gui.py') < names.index(
         'merge_tv_engineering_department_wonder_mechanics_gui.py'

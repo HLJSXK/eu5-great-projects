@@ -1009,6 +1009,12 @@ def check_location_window_generated_freshness() -> None:
         label="Standard of Living compatibility location_window.gui",
     )
     _check_generated_output_fresh(
+        output=REPO_ROOT / "submods/tv_prosper_or_perish_compat/in_game/gui/location_window.gui",
+        generator=REPO_ROOT / "scripts/compat/gen_tv_prosper_or_perish_location_window.py",
+        module_name="validate_gen_tv_prosper_or_perish_location_window",
+        label="Prosper or Perish compatibility location_window.gui",
+    )
+    _check_generated_output_fresh(
         output=REPO_ROOT / "submods/tv_prosper_or_perish_compat/in_game/gui/encyclopedia_lateralview.gui",
         generator=REPO_ROOT / "scripts/compat/gen_tv_prosper_or_perish_encyclopedia_lateralview.py",
         module_name="validate_gen_tv_prosper_or_perish_encyclopedia_lateralview",
@@ -1534,11 +1540,13 @@ def run_global_checks(files: list[Path], use_changed: bool, anti_patterns: list[
             "scripts_engineering_department/in_game/gui/gen_location_window.py",
             "scripts/compat/gen_tv_meiou_and_taxes_location_window.py",
             "scripts/compat/gen_tv_standard_of_living_location_window.py",
+            "scripts/compat/gen_tv_prosper_or_perish_location_window.py",
             "scripts/compat/gen_tv_prosper_or_perish_encyclopedia_lateralview.py",
             "scripts/compat/location_window_1_4.py",
             "scripts/validate.py",
             "submods/tv_standard_of_living_compat/in_game/gui/location_window.gui",
             "submods/tv_prosper_or_perish_compat/in_game/gui/encyclopedia_lateralview.gui",
+            "submods/tv_prosper_or_perish_compat/in_game/gui/location_window.gui",
         ),
     ):
         check_location_window_generated_freshness()

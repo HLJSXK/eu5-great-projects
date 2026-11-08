@@ -44,7 +44,7 @@ action_tooltip = {
 
 ## 引用 SOL
 
-GP 主窗口及 M&T、SOL 兼容窗口均引用 SOL 提供的公开类型：
+GP 主窗口及 M&T、SOL、PP 兼容窗口均引用 SOL 提供的公开类型：
 
 ```text
 sol_location_living_standard_button = {}
@@ -68,11 +68,18 @@ Glorp 拆出的 `gui/vanilla/cmfg_location_window_vanilla_types.gui` 配套类�
 中的 0.2.12/1.4 位置窗口，保留其 owner-flag 中心槽及新版布局后再注入共享控件；
 奇观内容仍统一来自 GP 独立文件。
 
+PP 兼容窗口使用用户指定的上级目录 `../prosper-or-perish-upstream` 中的
+`mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui`。
+2026-11-04 核对为 PP 0.10.0 / EU5 1.4；该版本已经覆盖地点窗口。
+不要用 base 中 PP 0.9.1 快照未覆盖地点窗口的情况判断当前兼容需求。
+`scripts/compat/gen_tv_prosper_or_perish_location_window.py` 保留 PP 原窗口内容，
+加入共享按钮、根级侧栏、SOL 引用与六处队列关闭钩子；兼容补丁需在 GP 和 PP 之后加载。
+
 未启用控件提供方时，采用原版 GUI 的同一种缺失类型机制，预计记录缺失定义错误并省略控件。
 本次静态解析与离线渲染不能确认原生加载器的报错次数、缺失控件间距或鼠标命中行为。
 实机应检查 GP 单独启用、GP + SOL，以及由对方窗口承载 GP 的组合；
 检查按钮、各类 hover、队列互斥、无奇观地点及窗口开关。
 
-修改控件生成器后，重新生成主窗口和两个兼容窗口，并运行
+修改控件生成器后，重新生成主窗口和三个兼容窗口，并运行
 `scripts/validate.py --changed --fix --ai-report`、`tests/test_location_widgets.py`、
 `tests/test_location_site_conditions.py` 和 `ai_gui_assessment/tests/test_location.py`。
