@@ -67,7 +67,17 @@ def append_ownership_gain_event(lines: list[str], wonder: dict) -> None:
     for suffix, weight, result in (("a", 80, 0), ("b", 20, 1)):
         lines.append(f"{T}option = {{")
         lines.append(f"{T}{T}name = tv_wonder_ownership.800.{suffix}")
-        lines.append(f"{T}{T}ai_chance = {{ factor = {weight} }}")
+        if result == 1:
+            # Rebel countries always preserve captured wonders.
+            lines.append(f"{T}{T}ai_chance = {{")
+            lines.append(f"{T}{T}{T}factor = {weight}")
+            lines.append(f"{T}{T}{T}modifier = {{")
+            lines.append(f"{T}{T}{T}{T}factor = 0")
+            lines.append(f"{T}{T}{T}{T}is_rebel_country = yes")
+            lines.append(f"{T}{T}{T}}}")
+            lines.append(f"{T}{T}}}")
+        else:
+            lines.append(f"{T}{T}ai_chance = {{ factor = {weight} }}")
         lines.append(f"{T}{T}if = {{")
         append_choice_guard(lines, wonder)
         if result == 0:

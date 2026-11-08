@@ -43,6 +43,10 @@ def test_each_wonder_has_its_own_rewards_level_interface_and_result_notices(wond
     event = EVENTS[f"tv_engineering_department.{ownership_gain_event_id(wonder)}"]
     preserve, plunder = [n.children for n in event if n.key == "option"]
     assert [child(child(o, "ai_chance").children, "factor").value for o in (preserve, plunder)] == ["80", "20"]
+    assert not any(n.key == "modifier" for n in child(preserve, "ai_chance").children)
+    modifiers = [n.children for n in child(plunder, "ai_chance").children if n.key == "modifier"]
+    assert len(modifiers) == 1
+    assert {n.key: n.value for n in modifiers[0]} == {"factor": "0", "is_rebel_country": "yes"}
     assert contains(preserve, "add_prestige", "5")
     assert not contains(preserve, "add_gold")
     assert not any(contains(preserve, key) for key in SALE_EFFECTS)
