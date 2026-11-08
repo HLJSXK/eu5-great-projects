@@ -4505,12 +4505,12 @@
     },
     "can_share_maps_with": {
       "en": {
-        "first": "We are a [subject|e] (or below) of [TARGET_COUNTRY.GetName]",
-        "not": "Is NOT a [subject|e] (or below) of [TARGET_COUNTRY.GetName]",
-        "not_first": "We are NOT a [subject|e] (or below) of [TARGET_COUNTRY.GetName]",
-        "not_third": "[COUNTRY.GetName|U] is NOT a [subject|e] (or below) of [TARGET_COUNTRY.GetName]",
-        "text": "Is a [subject|e] (or below) of [TARGET_COUNTRY.GetName]",
-        "third": "[COUNTRY.GetName|U] is a [subject|e] (or below) of [TARGET_COUNTRY.GetName]"
+        "first": "We have an [alliance|e] with, or are an [overlord|e] of, [TARGET_COUNTRY.GetName]",
+        "not": "Has NO [alliance|e] with, and is NOT an [overlord|e] of, [TARGET_COUNTRY.GetName]",
+        "not_first": "We have NO [alliance|e] with, and are NOT an [overlord|e] of, [TARGET_COUNTRY.GetName]",
+        "not_third": "[COUNTRY.GetName|U] has NO [alliance|e] with, and is NOT an [overlord|e] of, [TARGET_COUNTRY.GetName]",
+        "text": "Has an [alliance|e] with, or is an [overlord|e] of, [TARGET_COUNTRY.GetName]",
+        "third": "[COUNTRY.GetName|U] has an [alliance|e] with, or is an [overlord|e] of, [TARGET_COUNTRY.GetName]"
       },
       "zh": {
         "first": "我们是[TARGET_COUNTRY.GetName]的[subject|e]（或更低）",
@@ -7633,10 +7633,10 @@
     },
     "culture_pops_in_country": {
       "en": {
-        "not": "Does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "text": "Has $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)"
+        "not": "Does NOT have $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "text": "Has $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)"
       },
       "zh": {
         "not": "[TARGET_CULTURE.GetName][population|e]不$COMPARATOR$$NUM|0Y$（当前：$CURRENT_VALUE|0Y$）",
@@ -26149,12 +26149,12 @@
     },
     "pop_type_population_in_country": {
       "en": {
-        "first": "We have $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "not": "Does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "not_first": "We do NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "text": "Has $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)"
+        "first": "We have $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "not": "Does NOT have $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "not_first": "We do NOT have $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "text": "Has $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM$ [TARGET_POP_TYPE.GetName] [population|e] (currently: $CURRENT_VALUE$)"
       },
       "zh": {
         "first": "我们的[TARGET_POP_TYPE.GetName][population|e]$COMPARATOR$$NUM|0Y$（当前：$CURRENT_VALUE|0Y$）",
@@ -27939,10 +27939,10 @@
     },
     "religion_pops_in_country": {
       "en": {
-        "not": "Does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "text": "Has $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)"
+        "not": "Does NOT have $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "not_third": "[COUNTRY.GetName|U] does NOT have $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "text": "Has $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "third": "[COUNTRY.GetName|U] has $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)"
       },
       "zh": {
         "not": "[TARGET_RELIGION.GetName][population|e]不$COMPARATOR$$NUM|0Y$（当前：$CURRENT_VALUE|0Y$）",
@@ -29309,6 +29309,16 @@
         "not_third": "[MARKET.GetName]的$NAME$的[target_price|e]不$COMPARATOR$$VAL|V02$[gold_i]",
         "text": "$NAME$的[target_price|e]$COMPARATOR$$VAL|V02$[gold_i]",
         "third": "[MARKET.GetName]的$NAME$的[target_price|e]$COMPARATOR$$VAL|V02$[gold_i]"
+      }
+    },
+    "tariffs_paid_to": {
+      "en": {
+        "first": "Our merchants paid $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)",
+        "not": "Did NOT pay $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)",
+        "not_first": "Our merchants did NOT pay $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)",
+        "not_third": "[COUNTRY.GetName|U]'s merchants did NOT pay $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)",
+        "text": "Paid $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)",
+        "third": "[COUNTRY.GetName|U]'s merchants paid $COMPARATOR$ $NUM|2Y$[gold_i] in [tariffs|e] to [TARGET_COUNTRY.GetName] last month (currently: $CURRENT_VALUE|V2$)"
       }
     },
     "tax_base": {
@@ -31225,8 +31235,8 @@
     },
     "we_culture_pops_in_country": {
       "en": {
-        "not": "We do NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "text": "We have $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)"
+        "not": "We do NOT have $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "text": "We have $COMPARATOR$ $NUM$ [TARGET_CULTURE.GetName] [population|e] (currently: $CURRENT_VALUE$)"
       },
       "zh": {
         "not": "我们的[TARGET_CULTURE.GetName][population|e]不$COMPARATOR$$NUM|0Y$（当前：$CURRENT_VALUE|0Y$）",
@@ -31385,8 +31395,8 @@
     },
     "we_religion_pops_in_country": {
       "en": {
-        "not": "We do NOT have $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)",
-        "text": "We have $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE|0Y$)"
+        "not": "We do NOT have $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)",
+        "text": "We have $COMPARATOR$ $NUM$ [TARGET_RELIGION.GetName] [population|e] (currently: $CURRENT_VALUE$)"
       },
       "zh": {
         "not": "我们的[TARGET_RELIGION.GetName][population|e]不$COMPARATOR$$NUM|0Y$（当前：$CURRENT_VALUE|0Y$）",

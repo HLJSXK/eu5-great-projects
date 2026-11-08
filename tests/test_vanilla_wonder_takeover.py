@@ -41,7 +41,7 @@ EXPECTED = {
     "fra_louvre_museum": {"flavor_fra.550": 1},
     "hanseatic_town_hall": {"flavor_hsa.7": 3},
     "venetian_arsenal": {"flavor_ven.28": 1, "grand_tour_events.2": 3},
-    "alhambra": {"flavor_gra.14": 1},
+    "alhambra": {"flavor_gra.14": 1, "expand_the_alhambra": 1},
     "woodhenge_of_cahokia": {"flavor_chk.3": 1, "flavor_chk.6": 1},
     "khmer_baray": {"flavor_khm.1000": 1, "flavor_khm.1001": 1},
     "ibadat_khana": {"flavor_mug.10": 2},
@@ -85,12 +85,12 @@ def test_scanner_matches_handoff_inventory(scan):
     startup = [s for s in scan.sites if s.form == "startup"]
     assert Counter(s.carrier.key for s in startup) == Counter(STARTUP)
     assert all("/1337/" in s.source.path for s in startup)
-    assert len(scan.sites) == 100
+    assert len(scan.sites) == 101
 
 
 def test_carriers_exist_and_presence_thresholds(scan):
     assert all(c.definition or (c.kind == "art" and any(s.carrier is c for s in scan.sites)) for c in scan.carriers.values())
-    assert all(c.level == (2 if c.key in {"kremlin", "woodhenge_of_cahokia"} else 1) for c in scan.carriers.values() if c.kind in {"art", "building"})
+    assert all(c.level == (2 if c.key in {"kremlin", "woodhenge_of_cahokia", "walls_of_benin"} else 1) for c in scan.carriers.values() if c.kind in {"art", "building"})
 
 
 def test_takeover_helpers_match_declared_operations(scan):
@@ -101,7 +101,7 @@ def test_takeover_helpers_match_declared_operations(scan):
     es = {n.key for n in parse(effects) if n.children}
     keys = {c.wonder["key"] for c in scan.carriers.values()}
     assert {f"tv_vw_{key}_gate_trigger" for key in keys} <= ts
-    assert len([key for key in ts if key.endswith("_gate_trigger")]) == 43
+    assert len([key for key in ts if key.endswith("_gate_trigger")]) == 44
     assert {f"tv_vw_{key}_present_{scope}_trigger" for key, scopes in read_requirements(scan).items() for scope in scopes} == {key for key in ts if "_present_" in key}
     expected_ops = {f"tv_vw_{s.carrier.wonder['key']}_{s.op}_effect" for s in scan.sites if s.form == "write"}
     assert expected_ops <= es
@@ -118,7 +118,7 @@ def test_event_and_decision_copies_are_lossless_outside_rewrites():
     decision_file = (ROOT / "src/in_game/common/decisions/tv_vw_vanilla_decision_overrides.txt").read_text(encoding="utf-8-sig")
     assert "REPLACE:" not in event_file
     assert sum(not r.definition.declaration and "/events/" in r.source.path for r in compiled.records) == 50
-    assert sum("/decisions/" in r.source.path for r in compiled.records) == 4
+    assert sum("/decisions/" in r.source.path for r in compiled.records) == 5
     for record in compiled.records:
         is_decision = "/decisions/" in record.source.path
         assert record.text in (decision_file if is_decision else event_file)
@@ -184,7 +184,7 @@ def test_building_seals_have_one_allow_and_preserve_other_vanilla_fields(scan):
     text = (ROOT / "src/in_game/common/building_types/tv_vw_vanilla_building_overrides.txt").read_text(encoding="utf-8-sig")
     nodes = {n.key: n for n in parse(text) if n.children}
     carriers = [c for c in scan.carriers.values() if c.kind == "building"]
-    assert len(nodes) == len(carriers) == 21
+    assert len(nodes) == len(carriers) == 22
     for c in carriers:
         n = nodes["REPLACE:" + c.key]
         allows = [child for child in n.children if child.key == "allow"]
@@ -381,7 +381,7 @@ def test_final_coverage_has_no_unhandled_sites(scan):
     from vanilla_takeover.render import startup_reconcile
     copies()
     startup_reconcile()
-    assert Counter(s.status for s in scan.sites) == {"改写": 75, "保持": 4, "开局对齐": 21}
+    assert Counter(s.status for s in scan.sites) == {"改写": 76, "保持": 4, "开局对齐": 21}
 
 
 def test_generated_takeover_files_are_current():
@@ -419,8 +419,8 @@ def unique_source():
 
 def test_declarations_load():
     ws = load_unique_wonders_source_data()["unique_wonders"]
-    assert sum("vanilla_carriers" in w for w in ws) == 43
-    assert sum(len(w.get("vanilla_carriers", [])) for w in ws) == 48
+    assert sum("vanilla_carriers" in w for w in ws) == 44
+    assert sum(len(w.get("vanilla_carriers", [])) for w in ws) == 49
 
 
 @pytest.mark.parametrize("bad", ["kind", "mode", "replace_op", "duplicate", "augment_op", "level", "waiver"])
@@ -445,3 +445,72 @@ def test_carrier_shape_rejected(tmp_path, unique_source, bad):
     path.write_text(yaml.dump({"unique_wonders": [wonder]}, Dumper=yaml.CSafeDumper), encoding="utf-8")
     with pytest.raises(ValueError):
         load_unique_wonders_source_data(path)
+
+
+def test_dlc_scan_preserves_same_name_sources_and_setup_provenance(tmp_path, monkeypatch):
+    import importlib
+    scanner = importlib.import_module('vanilla_takeover.scan')
+    wonder = {'key': 'unique_fixture', 'location': 'fixture', 'initial_level': 1,
+              'vanilla_carriers': [{'key': 'fixture_building', 'kind': 'building', 'mode': 'replace'},
+                                   {'key': 'fixture_art', 'kind': 'art', 'mode': 'replace'}]}
+    files = {'in_game/common/building_types/fixture.txt': 'fixture_building = { allow = { always = yes } }'}
+    for prefix, label in [('', 'base'), ('dlc/first/', 'first'), ('dlc/second/', 'second')]:
+        files[prefix + 'in_game/events/same.txt'] = f'{label}.1 = {{ construct_building = {{ building_type = fixture_building }} }}'
+        files[prefix + 'in_game/common/decisions/same.txt'] = f'{label}_decision = {{ effect = {{ construct_building = {{ building_type = fixture_building }} }} }}'
+    files['dlc/first/main_menu/setup/1337/07_cities_and_buildings.txt'] = 'buildings = { fixture_building = { location = fixture } }'
+    files['dlc/first/main_menu/setup/1337/11_art.txt'] = 'art = { item = { key = fixture_art location = fixture } }'
+    for name in ('07_cities_and_buildings', '11_art'):
+        files[f'dlc/second/main_menu/setup/1658/{name}.txt'] = f'include = "setup/1337/{name}"'
+    for relative, text in files.items():
+        path = tmp_path / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding='utf-8-sig')
+    monkeypatch.setattr(scanner, 'REFERENCE', tmp_path)
+    monkeypatch.setattr(scanner, 'load_unique_wonders_source_data', lambda: {'unique_wonders': [wonder]})
+    scanner.scan_reference.cache_clear()
+    try:
+        result = scanner.scan_reference()
+        writes = [s for s in result.sites if s.form == 'write']
+        assert len(writes) == 6
+        assert {s.source.path for s in writes} == {p for p in files if '/events/' in p or '/decisions/' in p}
+        startup = [s for s in result.sites if s.form == 'startup']
+        assert {(s.carrier.key, s.location) for s in startup} == {('fixture_building', 'fixture'), ('fixture_art', 'fixture')}
+        assert all(s.source.path.startswith('dlc/first/') for s in startup)
+        assert all(s.source.content_path.startswith('main_menu/setup/') for s in startup)
+        assert result.setup_includes == {f'dlc/second/main_menu/setup/1658/{n}.txt': [f'setup/1337/{n}'] for n in ('07_cities_and_buildings', '11_art')}
+    finally:
+        scanner.scan_reference.cache_clear()
+
+
+def test_walls_of_benin_is_sealed_without_invented_operations(scan):
+    from vanilla_takeover.render import buildings, triggers
+    assert not {'papal_archives', 'hanseatic_kontor', 'library_cordoba',
+                'madinat_al_zahra', 'palazzo_ajutamicristo'}.intersection(scan.carriers)
+    carrier = scan.carriers['walls_of_benin']
+    assert carrier.wonder['key'] == 'unique_walls_of_benin'
+    assert carrier.declaration['mode'] == 'replace'
+    assert not carrier.startup
+    assert not [s for s in scan.sites if s.carrier is carrier]
+    assert 'REPLACE:walls_of_benin' in buildings()
+    assert 'tv_vw_unique_walls_of_benin_gate_trigger' in triggers()
+
+
+def test_expand_alhambra_only_rewrites_construction_span():
+    from vanilla_takeover.rewrite import copies
+    record = next(r for r in copies().records if r.definition.key == 'expand_the_alhambra')
+    assert record.source.path.startswith('dlc/')
+    assert len(record.edits) == 1
+    start, end, replacement = record.edits[0]
+    raw = record.source.raw(record.definition)
+    assert raw[start:end].lstrip().startswith('construct_building = {')
+    assert record.text.removeprefix('REPLACE:') == raw[:start] + replacement + raw[end:]
+    assert 'limit = { tv_vw_unique_alhambra_gate_trigger = yes }' in replacement
+    assert 'tv_vw_unique_alhambra_raise_effect = yes' in replacement
+    fallback = next(n for n in parse(replacement) if n.key == 'else')
+    assert raw[start:end] in replacement[fallback.start:fallback.end]
+    assert 'gold > 250' in record.text
+    assert 'has_dlc = "d009_across_the_pillars"' in record.text
+    assert 'may_upgrade_alhambra_variable' in record.text
+    assert 'gra_construct_alhambra_increment_tt' in record.text
+    assert 'name = alhambra_extension_level add = 1' in record.text
+    assert record.text.count('change_gold') == raw.count('change_gold') == 0

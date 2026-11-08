@@ -100,6 +100,12 @@ class Source:
     text: str
     nodes: list[Node]
 
+    @property
+    def content_path(self):
+        """Content-relative classification path, retaining full provenance in path."""
+        parts = self.path.split("/", 2)
+        return parts[2] if len(parts) == 3 and parts[0] == "dlc" else self.path
+
     @classmethod
     def read(cls, path, root=REFERENCE):
         text = path.read_text(encoding="utf-8-sig")

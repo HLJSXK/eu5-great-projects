@@ -144,14 +144,17 @@ def scan_reference():
     wonders = load_unique_wonders_source_data()["unique_wonders"]
     carriers = {d["key"]: Carrier(w, d) for w in wonders for d in w.get("vanilla_carriers", [])}
     pattern = re.compile(r"\b(?:" + "|".join(re.escape(k) for k in carriers) + r")\b")
-    paths = sorted({*REFERENCE.glob("in_game/events/**/*.txt"), *REFERENCE.glob("in_game/common/**/*.txt"), *REFERENCE.glob("main_menu/setup/*/**/*.txt"), *REFERENCE.glob("main_menu/common/static_modifiers/**/*.txt")})
+    roots = [REFERENCE, *sorted(p for p in (REFERENCE / "dlc").glob("*") if p.is_dir())]
+    patterns = ("in_game/events/**/*.txt", "in_game/common/**/*.txt",
+                "main_menu/setup/*/**/*.txt", "main_menu/common/static_modifiers/**/*.txt")
+    paths = sorted({path for root in roots for pattern in patterns for path in root.glob(pattern)})
     sources, sites = [], []
     setup_includes = {}
     art_defined = set()
     for path in paths:
         text = path.read_text(encoding="utf-8-sig")
         relative = path.relative_to(REFERENCE).as_posix()
-        if relative.startswith("main_menu/setup/") and "include" in text:
+        if Source(relative, text, []).content_path.startswith("main_menu/setup/") and "include" in text:
             from .parse import parse
             includes = [n.value.strip('"') for n in parse(text) if n.key == "include"]
             if includes:
@@ -176,7 +179,7 @@ def scan_reference():
             for node, ancestors in walk(definition):
                 if node.start < covered:
                     continue
-                if source.path.startswith("main_menu/setup/"):
+                if source.content_path.startswith("main_menu/setup/"):
                     if source.path.endswith("/11_art.txt"):
                         c = carriers.get(node.scalar("key"))
                         if not c or c.kind != "art":

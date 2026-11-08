@@ -3617,6 +3617,10 @@
       desc_zh: 教师在清真寺的院落里开设学堂，孩子们在木板上抄写课文，一同诵读到黄昏，由城中长老照看。
 - id: 223
   key: unique_walls_of_benin
+  vanilla_carriers:
+  - kind: building
+    key: walls_of_benin
+    mode: replace
   base_key: star_fortress_city
   concept: tv_wonder_unique_walls_of_benin
   location: benin

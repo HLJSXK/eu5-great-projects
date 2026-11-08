@@ -934,6 +934,53 @@ REPLACE:monument_kairouan_mosque = {
 	construction_demand = town_building_construction
 }
 
+REPLACE:walls_of_benin = {
+	audio_tier = 4
+	is_special = yes
+	is_foreign = no
+	max_levels = 1
+	pop_type = soldiers
+
+	employment_size = 2.0
+	category = defense_category
+	
+	
+	rural_settlement = no
+	town = no
+	city = yes
+	megalopolis = yes
+	build_time = huge_unique_build_time
+
+	location_potential = {
+		this = location:benin
+	}
+	
+	country_potential = {
+		owns = location:benin
+	}
+
+	expensive = yes
+	possible_production_methods = {
+		basic_castle_maintenance
+	}
+	construction_demand = castle_construction
+
+	modifier = {
+		local_garrison_size = 0.15
+		local_defensive = 0.15
+		local_monthly_prosperity = 0.001
+		blocks_vision_from_land = yes
+		blocks_vision_from_sea = yes
+	}
+	
+	allow = {
+		custom_tooltip = {
+			text = TV_VW_CARRIER_LOCKED_TT
+			NOT = { owner ?= location:benin.owner }
+		}
+	}
+}
+
 REPLACE:enderun_academy = {
 	audio_tier = 4
 	is_special = yes

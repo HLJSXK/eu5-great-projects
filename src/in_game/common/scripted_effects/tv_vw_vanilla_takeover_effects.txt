@@ -2,6 +2,10 @@
 # Sources: data/unique_wonders.yaml + .eu5-base/reference_game_files/game
 # Do not edit; regenerate from declared carriers.
 
+tv_vw_unique_alhambra_raise_effect = {
+	tv_wonder_raise_unique_level_effect = { wonder = unique_alhambra }
+}
+
 tv_vw_unique_angkor_hydraulic_system_lower_effect = {
 	tv_wonder_lower_unique_level_effect = { wonder = unique_angkor_hydraulic_system }
 }

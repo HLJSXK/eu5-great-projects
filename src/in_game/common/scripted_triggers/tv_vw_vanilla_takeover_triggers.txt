@@ -300,6 +300,10 @@ tv_vw_unique_great_mosque_of_djenne_gate_trigger = {
 	location:djenne.owner ?= root
 }
 
+tv_vw_unique_walls_of_benin_gate_trigger = {
+	location:benin.owner ?= root
+}
+
 tv_vw_unique_enderun_palace_school_gate_trigger = {
 	location:constantinople.owner ?= root
 }

@@ -500,7 +500,7 @@
       "color": "good",
       "decimals": 2,
       "en": {
-        "description": "Enables the use of the [ShowCharacterInteractionName('cas_appoint_adelantado_mayor')] [character_interaction|e] which will increase our [control|e] and strengthen our [fortifications|e] across [locations|e] that we own in [ShowAreaName('andalusia_area')], [ShowAreaName('granada_area')] and [ShowAreaName('murcia_area')].",
+        "description": "Enables the use of the [ShowCharacterInteractionName('cas_appoint_adelantado_mayor')] [character_interaction|e] which will increase our [control|e] and strengthen our [fortifications|e] across [locations|e] that we own in [ShowAreaName('andalusia_area')], [ShowAreaName('granada_area')] and [ShowAreaName('murcia_area')]. Also requires the first milestone in our favor in the [ShowSituationName('battle_for_the_strait')] [situation|e].",
         "name": "Can Use [ShowCharacterInteractionNameWithNoTooltip('cas_appoint_adelantado_mayor')]"
       },
       "value_kind": "boolean",
