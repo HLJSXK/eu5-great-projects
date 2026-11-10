@@ -1,0 +1,25 @@
+{
+  "default": "gp",
+  "targets": [
+    {
+      "name": "gp",
+      "directory": "src",
+      "mod_id": "hades.towards_victory.great_project"
+    },
+    {
+      "name": "gp-mnt",
+      "directory": "submods/tv_meiou_and_taxes_compat",
+      "mod_id": "hades.towards_victory.great_project.compat.meiou_and_taxes"
+    },
+    {
+      "name": "gp-sol",
+      "directory": "submods/tv_standard_of_living_compat",
+      "mod_id": "hades.towards_victory.great_project.compat.standard_of_living"
+    },
+    {
+      "name": "gp-pp",
+      "directory": "submods/tv_prosper_or_perish_compat",
+      "mod_id": "hades.towards_victory.great_project.compat.prosper_or_perish"
+    }
+  ]
+}
