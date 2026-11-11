@@ -35,32 +35,51 @@ REPLACE:expand_the_alhambra = {
 		name = expand_the_alhambra.a
 		ai_chance = { value = 100 }
 		effect = {
-			custom_tooltip = {
-				text = gra_construct_alhambra_increment_tt
-				if = {
-					limit = {
-						NOT = { has_variable = alhambra_extension_level }
-					}
-					set_variable = {
-						name = alhambra_extension_level
-						value = 1
-					}
-				}
-				else = {
-					change_variable = { name = alhambra_extension_level add = 1 }
-				}
-			}
-			custom_tooltip = {
-				text = expand_the_alhambra_construct_tt
-				capital ?= {
+			if = {
+				limit = { capital ?= { tv_vw_unique_alhambra_gate_trigger = yes } }
+				hidden_effect = {
 					if = {
-						limit = { tv_vw_unique_alhambra_gate_trigger = yes }
-						tv_vw_unique_alhambra_raise_effect = yes
+						limit = {
+							NOT = { has_variable = alhambra_extension_level }
+						}
+						set_variable = {
+							name = alhambra_extension_level
+							value = 1
+						}
 					}
 					else = {
-					construct_building = {
-						building_type = building_type:alhambra
+						change_variable = { name = alhambra_extension_level add = 1 }
 					}
+				}
+			}
+			else = {
+				custom_tooltip = {
+					text = gra_construct_alhambra_increment_tt
+					if = {
+						limit = {
+							NOT = { has_variable = alhambra_extension_level }
+						}
+						set_variable = {
+							name = alhambra_extension_level
+							value = 1
+						}
+					}
+					else = {
+						change_variable = { name = alhambra_extension_level add = 1 }
+					}
+				}
+			}
+			if = {
+				limit = { capital ?= { tv_vw_unique_alhambra_gate_trigger = yes } }
+				capital ?= { tv_vw_unique_alhambra_raise_effect = yes }
+			}
+			else = {
+				custom_tooltip = {
+					text = expand_the_alhambra_construct_tt
+					capital ?= {
+						construct_building = {
+							building_type = building_type:alhambra
+						}
 					}
 				}
 			}

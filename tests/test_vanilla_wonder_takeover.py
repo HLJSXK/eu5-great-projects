@@ -495,19 +495,30 @@ def test_walls_of_benin_is_sealed_without_invented_operations(scan):
     assert 'tv_vw_unique_walls_of_benin_gate_trigger' in triggers()
 
 
-def test_expand_alhambra_only_rewrites_construction_span():
+def test_expand_alhambra_exposes_upgrade_preview_and_preserves_vanilla_fallback():
     from vanilla_takeover.rewrite import copies
     record = next(r for r in copies().records if r.definition.key == 'expand_the_alhambra')
     assert record.source.path.startswith('dlc/')
-    assert len(record.edits) == 1
-    start, end, replacement = record.edits[0]
+    assert len(record.edits) == 2
     raw = record.source.raw(record.definition)
-    assert raw[start:end].lstrip().startswith('construct_building = {')
-    assert record.text.removeprefix('REPLACE:') == raw[:start] + replacement + raw[end:]
-    assert 'limit = { tv_vw_unique_alhambra_gate_trigger = yes }' in replacement
-    assert 'tv_vw_unique_alhambra_raise_effect = yes' in replacement
-    fallback = next(n for n in parse(replacement) if n.key == 'else')
-    assert raw[start:end] in replacement[fallback.start:fallback.end]
+    from vanilla_takeover.parse import splice
+    assert record.text.removeprefix('REPLACE:') == splice(raw, record.edits)
+    for index, (start, end, replacement) in enumerate(record.edits):
+        original = parse(raw[start:end])[0]
+        taken_over, fallback = parse(replacement)
+        assert taken_over.child('limit').child('capital').scalar('tv_vw_unique_alhambra_gate_trigger') == 'yes'
+        assert fallback.key == 'else'
+        # The original tooltip and all its effects survive unchanged in fallback.
+        def shape(node):
+            return node.key, node.op, node.value, [shape(n) for n in node.children]
+        assert shape(fallback.children[0]) == shape(original)
+        assert not any(n.key == 'custom_tooltip' for n, _ in walk(taken_over))
+        if index == 0:
+            assert [shape(n) for n in taken_over.child('hidden_effect').children] == [shape(n) for n in original.children if n.key != 'text']
+        else:
+            capital = taken_over.child('capital')
+            assert capital.scalar('tv_vw_unique_alhambra_raise_effect') == 'yes'
+            assert not any(n.key == 'hidden_effect' for n, _ in walk(capital))
     assert 'gold > 250' in record.text
     assert 'has_dlc = "d009_across_the_pillars"' in record.text
     assert 'may_upgrade_alhambra_variable' in record.text

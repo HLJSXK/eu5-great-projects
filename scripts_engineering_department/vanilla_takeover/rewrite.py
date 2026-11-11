@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
 import re
+import textwrap
 
 from .parse import Node, Source, splice, walk
 from .render import name
@@ -105,7 +106,33 @@ class Copies:
 def _copy_definition(source, definition, sites, helpers):
     raw = source.raw(definition)
     edits, occupied = [], []
+    if definition.key == "expand_the_alhambra" and "/decisions/" in source.path:
+        # Vanilla tooltips describe its building cap and conceal the ED interface's
+        # own preview (including capped/active-project outcomes). Keep the original
+        # tooltips only in the vanilla branch, without changing the usage counter.
+        effect = definition.child("option").child("effect")
+        for tooltip_key in ("gra_construct_alhambra_increment_tt", "expand_the_alhambra_construct_tt"):
+            node = next(n for n in effect.children if n.key == "custom_tooltip" and n.scalar("text") == tooltip_key)
+            indent = indentation(source, node)
+            if tooltip_key == "gra_construct_alhambra_increment_tt":
+                payload = "\n".join(textwrap.dedent(indentation(source, n) + source.raw(n)) for n in node.children if n.key != "text")
+                taken_over = "hidden_effect = {\n" + textwrap.indent(payload, "\t") + "\n}"
+            else:
+                taken_over = "capital ?= { tv_vw_unique_alhambra_raise_effect = yes }"
+            replacement_text = (
+                "if = {\n"
+                + indent + "\tlimit = { capital ?= { tv_vw_unique_alhambra_gate_trigger = yes } }\n"
+                + indent + "\t" + taken_over.replace("\n", "\n" + indent + "\t") + "\n"
+                + indent + "}\n" + indent + "else = {\n"
+                + indent + "\t" + source.raw(node).replace("\n", "\n\t") + "\n"
+                + indent + "}"
+            )
+            edits.append((node.start - definition.start, node.end - definition.start, replacement_text))
+            occupied.append((node.start, node.end))
     for site in sites:
+        if any(a <= site.node.start < b for a, b in occupied):
+            site.status = "改写"
+            continue
         replacement_text = replacement(site, helpers)
         site.status = "保持" if site.form == "keep" else "改写"
         if replacement_text is not None:
