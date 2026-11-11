@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ tv_focus_great_project_construction:0 "聚焦伟大工程建设"
+ tv_focus_great_project_construction_desc:0 "市民阶层提议动员全国支持伟大工程建设，扩大奇观建材供应。议会就此议案开会期间，每月获得 #G 2#! 点[tv_wonder_domestic_support|E]。"
+ STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials:0 "聚焦伟大工程建设"
+ STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials:0 "议会已通过聚焦伟大工程建设的议案，鼓励全国增加奇观建材产出。"

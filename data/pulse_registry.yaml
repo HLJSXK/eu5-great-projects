@@ -18,6 +18,8 @@ pulses:
   on_character_death:
   - tv_engineering_department_char_death
 bridges:
+  parliament_monthly_pulse:
+  - tv_great_projects_parliament_monthly_pulse
   on_new_country_formed:
   - tv_engineering_department_standalone_country_created
   on_released_country:

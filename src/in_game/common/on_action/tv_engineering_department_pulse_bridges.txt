@@ -34,6 +34,13 @@ on_character_death = {
 	}
 }
 
+parliament_monthly_pulse = {
+	on_actions = {
+		# Towards Victory additions
+		tv_great_projects_parliament_monthly_pulse
+	}
+}
+
 on_new_country_formed = {
 	on_actions = {
 		# Towards Victory additions

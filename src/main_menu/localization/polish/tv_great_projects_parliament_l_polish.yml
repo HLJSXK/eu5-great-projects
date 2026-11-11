@@ -1,0 +1,5 @@
+﻿l_polish:
+ tv_focus_great_project_construction:0 "Focus on Great Project Construction"
+ tv_focus_great_project_construction_desc:0 "The burghers propose rallying the country behind its great projects and expanding the supply of wonder materials. While parliament debates this issue, gain #G 2#! [tv_wonder_domestic_support|E] each month."
+ STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials:0 "Great Project Construction Focus"
+ STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials:0 "Parliament has endorsed great project construction, encouraging the production of wonder materials."

@@ -1,0 +1,4 @@
+﻿tv_great_projects_parliament_materials = {
+	game_data = { category = country }
+	global_tv_wonder_materials_output_modifier = 0.10
+}

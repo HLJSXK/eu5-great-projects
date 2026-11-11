@@ -1,0 +1,9 @@
+﻿# Country scope; the parent hook only fires during an active parliament.
+tv_great_projects_parliament_monthly_pulse = {
+	trigger = {
+		parliament_issue ?= parliament_issue:tv_focus_great_project_construction
+	}
+	effect = {
+		tv_change_wonder_domestic_support_effect = { value = 2 }
+	}
+}

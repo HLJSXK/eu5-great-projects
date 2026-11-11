@@ -27212,6 +27212,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "d2392e282436b9b508b084018e921021068dda0ae5b0d13818106313eaddf780"}
     },
+    "src/main_menu/localization/braz_por/tv_great_projects_parliament_l_braz_por.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
+    },
     "src/main_menu/localization/braz_por/tv_market_trade_l_braz_por.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "833e042a7e93da8f3f38232a642f0c55fff53e5de6761a2f5bd9e07761d1e739"},
@@ -55359,6 +55365,12 @@
       "TV_EU_SURVEY_S2_TITLE": {"grade": "AI生成", "sha256": "24573acfe03f80fc0a24850c1dd366f7e3a4fab7dc1a64a2fb6830080a8cb3dc"},
       "TV_EU_SURVEY_TITLE": {"grade": "AI生成", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "5e7e808b3aa86be970f92f05844b6be58fd09e7c8bdb806b7b4a9a810b35af66"}
+    },
+    "src/main_menu/localization/english/tv_great_projects_parliament_l_english.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "AI生成", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "AI生成", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "AI生成", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "AI生成", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
     },
     "src/main_menu/localization/english/tv_market_trade_l_english.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "AI生成", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
@@ -83508,6 +83520,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "75ac806a36537fb833d7af116647ba65ec3b1c7febd8de6a267eed4d39136f61"}
     },
+    "src/main_menu/localization/french/tv_great_projects_parliament_l_french.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
+    },
     "src/main_menu/localization/french/tv_market_trade_l_french.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "833e042a7e93da8f3f38232a642f0c55fff53e5de6761a2f5bd9e07761d1e739"},
@@ -111655,6 +111673,12 @@
       "TV_EU_SURVEY_S2_TITLE": {"grade": "翻译", "sha256": "24573acfe03f80fc0a24850c1dd366f7e3a4fab7dc1a64a2fb6830080a8cb3dc"},
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "e9ed20f9c523ccc6723a3733422251ac3789ff0a4900fd8474ef5c651906ef11"}
+    },
+    "src/main_menu/localization/german/tv_great_projects_parliament_l_german.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
     },
     "src/main_menu/localization/german/tv_market_trade_l_german.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
@@ -139804,6 +139828,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "4559f5de788c30ca4a22a12fb3e019534ce123fb9f72f57b055d87e714d913c5"}
     },
+    "src/main_menu/localization/japanese/tv_great_projects_parliament_l_japanese.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
+    },
     "src/main_menu/localization/japanese/tv_market_trade_l_japanese.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "833e042a7e93da8f3f38232a642f0c55fff53e5de6761a2f5bd9e07761d1e739"},
@@ -167951,6 +167981,12 @@
       "TV_EU_SURVEY_S2_TITLE": {"grade": "翻译", "sha256": "24573acfe03f80fc0a24850c1dd366f7e3a4fab7dc1a64a2fb6830080a8cb3dc"},
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "53532ce6c232d58297b536edaa3b67b98b36aa0d607ee0bf038412e93abca954"}
+    },
+    "src/main_menu/localization/korean/tv_great_projects_parliament_l_korean.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
     },
     "src/main_menu/localization/korean/tv_market_trade_l_korean.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
@@ -196100,6 +196136,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "375d76298bd7e30fa66ee43ce79fc861ac7164269700f943a1dc4a0054966bc2"}
     },
+    "src/main_menu/localization/polish/tv_great_projects_parliament_l_polish.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
+    },
     "src/main_menu/localization/polish/tv_market_trade_l_polish.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "833e042a7e93da8f3f38232a642f0c55fff53e5de6761a2f5bd9e07761d1e739"},
@@ -224247,6 +224289,12 @@
       "TV_EU_SURVEY_S2_TITLE": {"grade": "翻译", "sha256": "24573acfe03f80fc0a24850c1dd366f7e3a4fab7dc1a64a2fb6830080a8cb3dc"},
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "1eb6357b58afc1ad9ca94227ff6b9d441e5be55973c76da17169ade3a3b08a2f"}
+    },
+    "src/main_menu/localization/russian/tv_great_projects_parliament_l_russian.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
     },
     "src/main_menu/localization/russian/tv_market_trade_l_russian.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
@@ -252396,6 +252444,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "AI生成", "sha256": "d4b161f19d4ee3a8c2bf2b729d63de28a8214915da1161e38226dba6356d3eb8"},
       "TV_EU_TAB_TITLE": {"grade": "原创", "sha256": "34632242059aca1011acb79f7f0a2d886cbf1eb49b334257762a1a02b971ccf9", "original_basis": "user_manual", "note": "用户直接给出标题修订：大工程改为伟大工程"}
     },
+    "src/main_menu/localization/simp_chinese/tv_great_projects_parliament_l_simp_chinese.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "AI生成", "sha256": "9451b344045cf52b6901474e2ed6e512a462b4a3ad1e38de9d47dea797092362"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "AI生成", "sha256": "4c3e770de25841dc302c941f5b8cbbb73fd1678f7baa68fd220521c40df3507f"},
+      "tv_focus_great_project_construction": {"grade": "AI生成", "sha256": "4c3e770de25841dc302c941f5b8cbbb73fd1678f7baa68fd220521c40df3507f"},
+      "tv_focus_great_project_construction_desc": {"grade": "AI生成", "sha256": "d7c266c655241bd4f42310efa51b4f8609aaaff746b03f9ef492f5415000675c"}
+    },
     "src/main_menu/localization/simp_chinese/tv_market_trade_l_simp_chinese.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "AI生成", "sha256": "26bab8763341a97e2d57789af456b9b6e5cc67ab0530d3dbe24fde1bfe0d1d02"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "AI生成", "sha256": "46ac3666b22ff9c169faec5e7047ace4e8c0e30aa8a0a9b1a938e597eaa937d6"},
@@ -280544,6 +280598,12 @@
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "135721cd3583ab48a47abeffc24b18d7c578cdb1ae4e25cb327e08589d9c69a5"}
     },
+    "src/main_menu/localization/spanish/tv_great_projects_parliament_l_spanish.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
+    },
     "src/main_menu/localization/spanish/tv_market_trade_l_spanish.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},
       "TV_FIRST_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "833e042a7e93da8f3f38232a642f0c55fff53e5de6761a2f5bd9e07761d1e739"},
@@ -308691,6 +308751,12 @@
       "TV_EU_SURVEY_S2_TITLE": {"grade": "翻译", "sha256": "24573acfe03f80fc0a24850c1dd366f7e3a4fab7dc1a64a2fb6830080a8cb3dc"},
       "TV_EU_SURVEY_TITLE": {"grade": "翻译", "sha256": "211bb3de5686f88e4d2dbf9ba64f494e3db2dd14d5c99ee3b3664a924b1a59bf"},
       "TV_EU_TAB_TITLE": {"grade": "AI生成", "sha256": "4fc323b74c01f57c0ba451d9fce90e91348fb6b173bc7ff4ca63c3f0bdb3301d"}
+    },
+    "src/main_menu/localization/turkish/tv_great_projects_parliament_l_turkish.yml": {
+      "STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "acd04601d9d865dba43c13dac7e0315e926df6ce82a50d2048ceaa3a795d892c"},
+      "STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials": {"grade": "占位", "sha256": "c9cb4c4d3de731c349d009f30aa61e54711010237145f8d6221876e636c515e4"},
+      "tv_focus_great_project_construction": {"grade": "占位", "sha256": "6a89c450feeb8fbb6e9ea25bdddcba5a08350d04040ea8d2ba2ddc3425b57d0b"},
+      "tv_focus_great_project_construction_desc": {"grade": "占位", "sha256": "45acbc4f5975091b3a57147b079e261d67b187176edd5a3289ae2f12eee5ce35"}
     },
     "src/main_menu/localization/turkish/tv_market_trade_l_turkish.yml": {
       "TV_FIRST_SELL_WONDER_MATERIALS_200": {"grade": "占位", "sha256": "56a7af74114056895279e287df010e44700fa3ade0ac59dcd483ec2aea58781e"},

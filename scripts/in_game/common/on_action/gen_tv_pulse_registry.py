@@ -26,6 +26,7 @@ REGISTRY = REPO_ROOT / "data" / "pulse_registry.yaml"
 HARDCODED_ON_ACTIONS = REPO_ROOT / ".eu5-base" / "reference_game_files" / "game" / "in_game" / "common" / "on_action" / "_hardcoded.txt"
 
 SOURCE_FILES: dict[str, Path | None] = {
+    "parliament_monthly_pulse": REPO_ROOT / ".eu5-base" / "reference_game_files" / "game" / "in_game" / "common" / "on_action" / "parliament_monthly_pulse.txt",
     "monthly_country_pulse": REPO_ROOT / ".eu5-base" / "reference_game_files" / "game" / "in_game" / "common" / "on_action" / "country_monthly.txt",
     "yearly_country_pulse":  REPO_ROOT / ".eu5-base" / "reference_game_files" / "game" / "in_game" / "common" / "on_action" / "country_yearly.txt",
     "on_character_death":    REPO_ROOT / ".eu5-base" / "reference_game_files" / "game" / "in_game" / "common" / "on_action" / "character_death_pulses.txt",

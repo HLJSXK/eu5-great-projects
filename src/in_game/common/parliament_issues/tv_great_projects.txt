@@ -1,0 +1,24 @@
+﻿tv_focus_great_project_construction = {
+	type = country
+	estate = burghers_estate
+
+	allow = {
+		any_international_organizations_member_of = {
+			international_organization_type = international_organization_type:tv_engineering_department
+		}
+	}
+	chance = { add = 1 }
+
+	# Domestic support is Engineering Department state, updated by the
+	# parliament_monthly_pulse callback only while this issue is in debate.
+	on_debate_passed = {
+		add_country_modifier = {
+			modifier = tv_great_projects_parliament_materials
+			years = 10
+			mode = replace
+		}
+	}
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
