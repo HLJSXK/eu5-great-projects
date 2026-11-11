@@ -1772,6 +1772,17 @@ tv_wonder_update_logistics_metrics_effect = {
 				subtract = local_var:tv_wonder_material_adjusted_monthly_construction_progress
 			}
 		}
+		# Keep logistics separate; the IO applies the same country multiplier
+		# after summing the baseline contributions.
+		change_variable = {
+			name = tv_wonder_monthly_construction_progress
+			multiply = {
+				value = 1
+				add = modifier:tv_wonder_monthly_progress_modifier
+				min = 0
+			}
+		}
+
 	}
 	remove_local_variable = tv_wonder_worksite_levels
 	remove_local_variable = tv_wonder_uncapped_effective_worksite_levels

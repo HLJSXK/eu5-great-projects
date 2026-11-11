@@ -200,6 +200,17 @@ tv_engineering_department = {
 						value = leader_country.var:tv_wonder_labor_shortage_construction_progress
 					}
 				}
+				if = {
+					limit = { exists = leader_country }
+					multiply = {
+						desc = "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier"
+						format = "MULTIPLIER_CHANGE_FORMAT"
+						desc_sort_order = -99999
+						value = 1
+						add = leader_country.modifier:tv_wonder_monthly_progress_modifier
+						min = 0
+					}
+				}
 			}
 		}
 	}

@@ -41,7 +41,15 @@ class OrgLogisticsSourceTests(unittest.TestCase):
         self.assertNotIn("Execute", gui)
         self.assertNotIn("ScriptedGui", gui)
         self.assertIn("tv_wonder_organization_site_level_cap_display", gui)
-        self.assertIn("tv_wonder_monthly_construction_progress", gui)
+        self.assertIn("GetVariableSpec('tv_wonder_construction_progress').GetMonthlyChangeValue", gui)
+
+    def test_progress_sources_use_native_modifier_and_monthly_breakdowns(self):
+        gui = gen.gui()
+        self.assertIn("GetDescriptionFor('tv_wonder_monthly_progress_modifier')", gui)
+        self.assertIn("MonthlySavedVariable.GetMonthlyChangeBreakdown", gui)
+        self.assertNotIn("has_advance", gui)
+        panel = (ROOT / "src/in_game/gui/panels/organization/tv_engineering_department.gui").read_text(encoding="utf-8-sig")
+        self.assertIn("tooltipwidget = { tv_wonder_monthly_progress_tooltip = {} }", panel)
 
     def test_native_method_list_has_typed_building_source_and_cleanup(self):
         source = gen.effects()

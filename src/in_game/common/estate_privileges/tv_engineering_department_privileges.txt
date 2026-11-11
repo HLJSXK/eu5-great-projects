@@ -46,3 +46,13 @@ tv_hagia_great_church_endowment_privilege = {
 		global_clergy_estate_power = 0.10
 	}
 }
+
+tv_material_workshop_charter = {
+	estate = burghers_estate
+
+	country_modifier = {
+		burghers_estate_target_satisfaction = 0.02
+		global_burghers_estate_power = 0.50
+		global_tv_wonder_materials_output_modifier = 0.10
+	}
+}

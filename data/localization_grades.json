@@ -27226,6 +27226,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/braz_por/tv_material_workshop_charter_l_braz_por.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "3cff4725d563c4192a46aced3fae8939b2f3ba9691898121bb44be54c903f0ef"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "794864378fb2c92d3a24ad199d8d00dc054be6d7c47199715c4edc757888bc49"}
+    },
     "src/main_menu/localization/braz_por/tv_wonder_construction_events_l_braz_por.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "ad0aea60c8f6e7637cdebd5e172880fbedc902c96e91c88a89af53b5a5a0e631"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "01441a35aa3952c9f4596667d5ff2b87041d3f921d1be048af95132b6fec7136"},
@@ -28031,7 +28035,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -28045,9 +28049,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -28067,6 +28071,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "c27084d07605770f33ba2f660f46cde100fd9e32fc11a42f98b3b1d8a6e33e84"}
+    },
+    "src/main_menu/localization/braz_por/tv_wonder_progress_l_braz_por.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/braz_por/tv_wonder_ritual_messages_l_braz_por.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -55366,6 +55374,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "AI生成", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "AI生成", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/english/tv_material_workshop_charter_l_english.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "c401bf32135c8c5a6030159a118fc3137edc8662fd7958660ca119b44206a8a8"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "3c2c1418faef22f5500b78d1b339c669467a5aca0e545370cdc33c3455b2a642"}
+    },
     "src/main_menu/localization/english/tv_wonder_construction_events_l_english.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "AI生成", "sha256": "990c41235716655fa02c2e199e13683df597fa28c7fa73011cd4df6db1a147ca"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "AI生成", "sha256": "d742d1dfec6aa14c564f3a1089373428ad51a6b58d1d3ca92ae44fe9e440be57"},
@@ -56171,7 +56183,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "AI生成", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "AI生成", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "AI生成", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "AI生成", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "AI生成", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "AI生成", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "AI生成", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "AI生成", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -56185,9 +56197,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "AI生成", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "AI生成", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "AI生成", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "AI生成", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "AI生成", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "AI生成", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "AI生成", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "AI生成", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "AI生成", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "AI生成", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -56207,6 +56219,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "AI生成", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "AI生成", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "AI生成", "sha256": "6ac01861cc182aa66c98a8a9c751daf44f89509d6212736e1f915789b3ca4cd5"}
+    },
+    "src/main_menu/localization/english/tv_wonder_progress_l_english.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "AI生成", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "AI生成", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/english/tv_wonder_ritual_messages_l_english.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "AI生成", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -83506,6 +83522,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/french/tv_material_workshop_charter_l_french.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "6e970d82bc8a98b37468709eae0ba352bd8f3e7d5816808b492268b890a8a0f1"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "18005a77e5613df0a536b026dc4a1664f6f4f30b58aa53fc4e4582c668bec00a"}
+    },
     "src/main_menu/localization/french/tv_wonder_construction_events_l_french.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "b2d4c468e6c08520a6890d0138e92c24836d752fa38b4190bb10b08afa0530c1"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "d742d1dfec6aa14c564f3a1089373428ad51a6b58d1d3ca92ae44fe9e440be57"},
@@ -84311,7 +84331,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -84325,9 +84345,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -84347,6 +84367,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "f8452c245f1d5862ce00ebf761f8b03d9f522a7b4fcc4ac4f5d73ea0730eef68"}
+    },
+    "src/main_menu/localization/french/tv_wonder_progress_l_french.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/french/tv_wonder_ritual_messages_l_french.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -111646,6 +111670,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/german/tv_material_workshop_charter_l_german.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "ac290f778e81f4bd170871cb5d51d8d2527b5425a819eab168bcd1c858b3a3c3"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "2f3d2450305de67e465d436139141f555e73111ac83ab1c99535579ccfb48591"}
+    },
     "src/main_menu/localization/german/tv_wonder_construction_events_l_german.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "ec7493004be3bbe926ca27f98d0ba5139343c58f2c794dd53db4ab56ffacc498"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "48d2b5c525ca3328b76a2f36e4d68a9cd1311a23b2e9dd09e6512eff95cd3899"},
@@ -112451,7 +112479,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -112465,9 +112493,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -112487,6 +112515,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "874c8ea718fcf92d3dd08ffdc19b4875e83e94fea0cc2f171cc1cc7961188a59"}
+    },
+    "src/main_menu/localization/german/tv_wonder_progress_l_german.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/german/tv_wonder_ritual_messages_l_german.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -139786,6 +139818,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/japanese/tv_material_workshop_charter_l_japanese.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "d3430e6bbee61338f8c5a06f9269e43a087f7eb70a1cf5e1d9a31ef8e5c2864d"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "bc98ce625d9cf582190ce917a2bab295233b738921f66d86cc32e7da82f99579"}
+    },
     "src/main_menu/localization/japanese/tv_wonder_construction_events_l_japanese.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "94ebc62bfe1e2312aae75ebec71d0f0362fabf541f48f312f128ecdbf01a3c15"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "f9507a309f8ae5032b17f2329dd7c5d1c692ef37e332d40669ade4f8a1a01432"},
@@ -140591,7 +140627,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -140605,9 +140641,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -140627,6 +140663,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "3487d3af50de1466b13d09f86bd5b390825f2e4f4ce263f59fd7267d25250f02"}
+    },
+    "src/main_menu/localization/japanese/tv_wonder_progress_l_japanese.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/japanese/tv_wonder_ritual_messages_l_japanese.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -167926,6 +167966,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/korean/tv_material_workshop_charter_l_korean.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "f94e614ce0cc2959723d40171237d5b375fdfd755ef8f124ea7601d91f656ef4"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "8dec94533bd39725c165d308f0e8d37236809cfd796d4f715e1c0f3db641f07c"}
+    },
     "src/main_menu/localization/korean/tv_wonder_construction_events_l_korean.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "fe7159b8a3e44f44b1b75aaccec309ee70e1d9b10e15f74caebefa4d5bbdf33d"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "2d805ecfa583dd55fb3454c55a625988fa4e49b0222d14d4d89c4c43d3d28fd1"},
@@ -168731,7 +168775,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -168745,9 +168789,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -168767,6 +168811,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "cc99d01b1a71cb8ab1669b98e832db44f7105b7b2959528b1a4ac76397f62462"}
+    },
+    "src/main_menu/localization/korean/tv_wonder_progress_l_korean.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/korean/tv_wonder_ritual_messages_l_korean.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -196066,6 +196114,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/polish/tv_material_workshop_charter_l_polish.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "8b3fbbf5d805360d4fe67f417e5c21e2d1ab59d38bad3daa1d85c0c464f0e75b"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "c9091ff5770e5c3448573c00203fbd4394795173bb048cb95f618a2dff4315b5"}
+    },
     "src/main_menu/localization/polish/tv_wonder_construction_events_l_polish.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "f127f1b62e407076d51fa961bfff393ff2356f1728e070a69ed4fe52a4dcb264"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "328e2cbc25b47a0edef17a86b65df6d866fe93489bf9e144a7a797ac6212eb4f"},
@@ -196871,7 +196923,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -196885,9 +196937,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -196907,6 +196959,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "207bb379b4fba7d6d4eaee27642ad78304ef8733d40134d0937192e70e26ecc6"}
+    },
+    "src/main_menu/localization/polish/tv_wonder_progress_l_polish.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/polish/tv_wonder_ritual_messages_l_polish.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -224206,6 +224262,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/russian/tv_material_workshop_charter_l_russian.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "5eba05361c086e540259a90a53c59affb7ea359df1044679f6c37b8376fdc4bd"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "4f279e76791408fc99b97fbdb19282b90d1072c79793d6016b3eed7800e074a1"}
+    },
     "src/main_menu/localization/russian/tv_wonder_construction_events_l_russian.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "7e2b43c3a7d022d54377275d634474b1406ee8306082924331bfd685952b6ba8"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "f0c49cba21e293849a0b483d1e30c786c14554c8a70b6b7fc9b41803e95b5f5a"},
@@ -225011,7 +225071,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -225025,9 +225085,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -225047,6 +225107,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "42c5efa5d5ef63ca870ac966027929a69627154b48ec4b767a2bb593025c2540"}
+    },
+    "src/main_menu/localization/russian/tv_wonder_progress_l_russian.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/russian/tv_wonder_ritual_messages_l_russian.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -252346,6 +252410,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "AI生成", "sha256": "958cf46cf64f6e7520bb1a4779c7ec8c647c2fc5e66d0e578e340b664ecd8c94"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "AI生成", "sha256": "1c715747e3822b670dfaec3a49e453a92eb879a2a9c1df18c5cb3407d2948d42"}
     },
+    "src/main_menu/localization/simp_chinese/tv_material_workshop_charter_l_simp_chinese.yml": {
+      "tv_material_workshop_charter": {"grade": "原创", "sha256": "420d42344b83d0116546ae4d5b7a15ab7c4b05f5adb75bd67fbcb206198e38dd", "original_basis": "user_manual", "note": "用户在本轮消息中直接给出名称：建材工坊宪章。"},
+      "tv_material_workshop_charter_desc": {"grade": "AI生成", "sha256": "98e194c888b6d3d4e5040023fd72d9da904d9b7deb155a88f37aba9a1169418c"}
+    },
     "src/main_menu/localization/simp_chinese/tv_wonder_construction_events_l_simp_chinese.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "AI生成", "sha256": "ba193fb75f60d93dfab53710872fdf48dfffd199f1a887df5594561687eb05d0"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "AI生成", "sha256": "6a0cfcc3896a80e8a86ae43fc2f1751a96fc205e182753e07512ca4185d1d3ee"},
@@ -253151,7 +253219,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "AI生成", "sha256": "114416c71331e46d6c7c96a5d5348f5925d6dfcf192448afd23f241a563a4f9e"},
       "TV_OL_CAMP_SUPPLY": {"grade": "AI生成", "sha256": "4ddcd79aebe02e9110df648efffb18075324fb6b01673c64775d20ecf76ee99f"},
       "TV_OL_CAPACITY": {"grade": "AI生成", "sha256": "12d80b604c2115d113dcf9db7cd6d669d8354cf8de46958313c5ed5220cf9331"},
-      "TV_OL_CHAIN": {"grade": "AI生成", "sha256": "1f2648c25ae0fab1785a7290641b035a413e370eaef227ea192b02695516e147"},
+      "TV_OL_CHAIN": {"grade": "AI生成", "sha256": "8246d99573265f7582183f53869e1487d69e79ae5d501f4ed1f84268105e0d9d"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "AI生成", "sha256": "587851c2f2a03e61d50bbebcc3014d7e770ef102793578d797591e33d77b3035"},
       "TV_OL_EMPLOYMENT": {"grade": "AI生成", "sha256": "bb7be70fc52ac866b625b7e5d7c2d74c9f62468e259d2a57b43b72d7054673be"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "AI生成", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -253165,9 +253233,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "AI生成", "sha256": "23c686e581cd5ce135b9d0ab8076425fad259d859da9a3f1c442909236bd5c78"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "AI生成", "sha256": "81ccbc2e8641390c0a79e86a88baa1547908e713dbc2be0fb599f90b77c82f03"},
       "TV_OL_ORG_READ": {"grade": "AI生成", "sha256": "8f1fb196cd4b311eaca9417cd0a2445d5b393b2a18d5b7d4f8ff7080d8f2b28e"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "AI生成", "sha256": "3d639ad1311e2b1fe8493e4b060307640ebdc214d5f13b2947371dcf5b8b7ae9"},
       "TV_OL_RESULT": {"grade": "AI生成", "sha256": "ee5478eb7e52058c0925524cc7421e7827baa33e8b13ed27d7f481785053b08d"},
       "TV_OL_SETTLEMENT": {"grade": "AI生成", "sha256": "7920eb21c7f08a5cb2bb88d037da816a52e0a7cc12a69549b88ee8271b2d465f"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "AI生成", "sha256": "b3e49018d8f53f6c940f7b8f34d50c83d3278f881d4477a970c049ec63356ed5"},
       "TV_OL_SHORTAGE": {"grade": "AI生成", "sha256": "b0dc98f4f1a1e594ebbbdb610977dd3d12d48be8904b6f566abf22317909d9ae"},
       "TV_OL_STAT_HELP": {"grade": "AI生成", "sha256": "909d566573567f50e59a8c14f1058188ba124bf75b01a9549d92b99d12b9e4a9"},
       "TV_OL_SUPPLIED": {"grade": "AI生成", "sha256": "b685072197880818ddf56a52aaf812af8d49b9d347ead81f35c78fa8da0b4bd8"},
@@ -253187,6 +253255,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "AI生成", "sha256": "c3cf7165cecb9478e98a31b0f3d424622af2878a351825a36f098efddd66390d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "AI生成", "sha256": "451e535307698530bbe610fdb7efa4c0cb6a0b871417c5e0d61b5db544eee365"},
       "tv_wonder_ownership.900.t": {"grade": "AI生成", "sha256": "d58d2dc880756bf61174aa4389f23684f52ac494d7ef464ceb08f9040724799a"}
+    },
+    "src/main_menu/localization/simp_chinese/tv_wonder_progress_l_simp_chinese.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "AI生成", "sha256": "42f2e5e577f7a31a55220c7bd9e1306b377aeff3008bb2228fffe699db163999"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "AI生成", "sha256": "131c4157c23c28ce8f69dd186e5eb9851ffd6801cc1ef5504cf6d240d713de5a"}
     },
     "src/main_menu/localization/simp_chinese/tv_wonder_ritual_messages_l_simp_chinese.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "AI生成", "sha256": "43523ef1f9552d2f2b53d69a4018fc71ec1c2f8811e89132dfe3430dcf788fb9"},
@@ -280486,6 +280558,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/spanish/tv_material_workshop_charter_l_spanish.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "5fa49011275b997217ac234501f27e204057f9c58d339a99c1cd989d5df45ce3"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "8fa4c62e63c56c6f13ca97a14fb1f9486676c4149f706fb84934368a8ede0f5b"}
+    },
     "src/main_menu/localization/spanish/tv_wonder_construction_events_l_spanish.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "f5c3149cca7ca795eb82a569396a3d3d8e0e104cd39dcc538079f5a7811ea58f"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "425910f5fdb8454bc08fdc216193c1f796a5eccc1f05bbf4ff7b5e70d2324242"},
@@ -281291,7 +281367,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -281305,9 +281381,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -281327,6 +281403,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "bc751c9d8d5f06f11e1b0f1a0b8863f53f6bba4c2539a2734acadecc68a2e29f"}
+    },
+    "src/main_menu/localization/spanish/tv_wonder_progress_l_spanish.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/spanish/tv_wonder_ritual_messages_l_spanish.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},
@@ -308626,6 +308706,10 @@
       "TV_SELL_WONDER_MATERIALS_400": {"grade": "占位", "sha256": "243bd0dffeb5650b2e4f46950c266e3c9068890ff4598dc7ffdcac2bd9107dac"},
       "TV_SELL_WONDER_MATERIALS_600": {"grade": "占位", "sha256": "6d220c01737ef3efc41f246e348a862422080f78854bb8b9b10d993c763ee170"}
     },
+    "src/main_menu/localization/turkish/tv_material_workshop_charter_l_turkish.yml": {
+      "tv_material_workshop_charter": {"grade": "翻译", "sha256": "c266be68811a2934a2de921e5c6ee2a04b94a166c453d93e7a6e22b8fb9605a5"},
+      "tv_material_workshop_charter_desc": {"grade": "翻译", "sha256": "3530d7411f7784f74a582b8376135cc007850842f88b93f12a610beb70c6a136"}
+    },
     "src/main_menu/localization/turkish/tv_wonder_construction_events_l_turkish.yml": {
       "TV_ADD_WONDER_CONSTRUCTION_PROGRESS": {"grade": "翻译", "sha256": "9447d7a6d163bf6981c282299c033f41f133e28b30ea6b73bafcde1d190c1c68"},
       "TV_ADD_WONDER_MATERIALS_STOCKPILE": {"grade": "翻译", "sha256": "d64687343bae647374fce8896059cb8ed2394cde23bbaa983142a9f92b3e1df4"},
@@ -309431,7 +309515,7 @@
       "TV_OL_CAMP_PROGRESS_VALUE": {"grade": "翻译", "sha256": "65af64df57285764e01df0ca01fd4edd7285973f9bef7056af737a1a9890771d"},
       "TV_OL_CAMP_SUPPLY": {"grade": "翻译", "sha256": "4f6aa40bdb2a51e336a97a3f7d680fa12a0ae00545158870457d0f6f17e5ab83"},
       "TV_OL_CAPACITY": {"grade": "翻译", "sha256": "016479db45713f8b3f5955002375bd850a0267d95c28ce48c55d4544a1625d62"},
-      "TV_OL_CHAIN": {"grade": "翻译", "sha256": "c0f18ab1c75bbf8618f6b07d1da1c284713efb7f6a88a7f397155b96bb287ad1"},
+      "TV_OL_CHAIN": {"grade": "占位", "sha256": "95797e6c3823afa33f110b9d507268a3d576afb53d9dc11106f5742c48221b6a"},
       "TV_OL_DEMAND_SUPPLY": {"grade": "翻译", "sha256": "8f3c46f5567e58c91bddee62c4aed9381a4703f93bf72beacab62d278a937dee"},
       "TV_OL_EMPLOYMENT": {"grade": "翻译", "sha256": "fe3f5ecd0b687b72729bdbdf2f6e8d5f9d3844f8df5cb02d01bb6dcc076c84c7"},
       "TV_OL_EMPLOYMENT_VALUE": {"grade": "翻译", "sha256": "2d22725bdce270cfba5071506d3b6f0656bd3304d03b07bb80a94de9b40a488d"},
@@ -309445,9 +309529,9 @@
       "TV_OL_MAINTENANCE_EMPTY_VALUE": {"grade": "占位", "sha256": "52b63305153e0e4fd993aeb927f9cb9e024f4e9df3a7eabe90a57adbbda30b2b"},
       "TV_OL_MAINTENANCE_VALUE": {"grade": "占位", "sha256": "715229bd52a074c71c6c59c95e1732232be4325bd7d9b76bac3718f2d626e24d"},
       "TV_OL_ORG_READ": {"grade": "翻译", "sha256": "7a4b7715ffc16af7e31e47fccff1f8239b70f5a8bad90c03cd2ffec67a94942a"},
+      "TV_OL_PROGRESS_BONUS": {"grade": "占位", "sha256": "4107db5cd5097b17020bac8cca246bab50ab45251eb5fa56de9979df59195c9a"},
       "TV_OL_RESULT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
       "TV_OL_SETTLEMENT": {"grade": "翻译", "sha256": "f65b8a1a27f9f671cf563c903cd38893840eb23ae660d3a932c4f6582ece9876"},
-      "TV_OL_SETTLEMENT_HELP": {"grade": "翻译", "sha256": "a44e5701131030385463a60974723cc5fcc3c7bfb21606c91e9fae79d5ba6ab4"},
       "TV_OL_SHORTAGE": {"grade": "翻译", "sha256": "aad240aada502c9e483312c6add248a1e80e5435661190f0b5ad2b4b445f7c86"},
       "TV_OL_STAT_HELP": {"grade": "翻译", "sha256": "a6ed4a3dbad4c8500053b7630ff80559788f7e58cc521d337315c5f1621124c6"},
       "TV_OL_SUPPLIED": {"grade": "翻译", "sha256": "09155edc94f18beb09c89ed4e87732cb9723e2736675f0cf1a04ac458fef015c"},
@@ -309467,6 +309551,10 @@
       "tv_wonder_ownership.900.d_preserved": {"grade": "翻译", "sha256": "b38b2651f02dc1d85e2f1d74ebdf302cdb7a060d45167c3c068175f58cf9bf9d"},
       "tv_wonder_ownership.900.d_stale": {"grade": "翻译", "sha256": "2e35a87a83b64c0db353f0b2775b3e11fc5ba68242cfbb4a77d025b620770689"},
       "tv_wonder_ownership.900.t": {"grade": "翻译", "sha256": "44fe179a5f75d409fe99dbbc770d6f232e047ecff06ed752e59e90970e8f1375"}
+    },
+    "src/main_menu/localization/turkish/tv_wonder_progress_l_turkish.yml": {
+      "MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "4a9d48d7fb90abe5ab74e825826b4a1fef334599f8c1807941575e786f234155"},
+      "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier": {"grade": "占位", "sha256": "5a624da7b4ab8d55a54167e41053f73b7e1e9ebfc31b390f724bb6e37d24408a"}
     },
     "src/main_menu/localization/turkish/tv_wonder_ritual_messages_l_turkish.yml": {
       "PERFORM_tv_wonder_location_reritual_1_ACTION_HEADER": {"grade": "翻译", "sha256": "734fec996243fe1fbdd901273aad6e243bcc368bfeda5453e808d779464ee39e"},

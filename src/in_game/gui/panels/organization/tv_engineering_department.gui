@@ -3147,7 +3147,7 @@ widget = {
 										min = 0
 										max = 100
 										value = "[InternationalOrganizationsView.GetPlayer.MakeScope.GetVariable('tv_wonder_construction_progress_pct').GetValue]"
-										tooltip = "TV_ENGINEERING_CONSTRUCTION_PROGRESS_TT"
+										tooltipwidget = { tv_wonder_monthly_progress_tooltip = {} }
 									}
 									text_single = {
 										visible = "[Not(And(InternationalOrganizationsView.GetPlayer.MakeScope.GetVariable('tv_wonder_active_part').IsSet, GreaterThan_CFixedPoint(InternationalOrganizationsView.GetPlayer.MakeScope.GetVariable('tv_wonder_monthly_construction_progress').GetValue, '(CFixedPoint)0.0')))]"

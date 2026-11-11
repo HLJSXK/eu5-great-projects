@@ -24,7 +24,9 @@ FLOW_CARD_HEIGHT = 64
 FLOW_HEIGHT = FLOW_CARD_HEIGHT + 44
 LOGISTICS_HEIGHT = 432 + FLOW_HEIGHT + 8
 SETTLEMENT_Y = LOGISTICS_Y + LOGISTICS_HEIGHT + 8
-H = SETTLEMENT_Y + 232
+H = SETTLEMENT_Y + 272
+PROGRESS_MODIFIER = "tv_wonder_monthly_progress_modifier"
+PROGRESS_OWNER = "InternationalOrganizationsView.GetInternationalOrganization.GetLeaderCountry"
 
 
 def inputs():
@@ -84,7 +86,8 @@ def effects():
               # Derive from the actual floored settlement, including tools and materials.
               "if = { limit = { var:tv_ol_camp_progress ?= { this > 0 } }",
               assign("input_efficiency", "value = var:tv_ol_camp_progress subtract = var:tv_wonder_material_input_shortage_construction_progress divide = var:tv_ol_camp_progress min = 0 max = 1"), "}",
-              assign("recoverable", "value = var:tv_wonder_material_input_shortage_construction_progress multiply = var:tv_wonder_logistics_progress_percent divide = 100")]
+              assign("recoverable", "value = var:tv_wonder_material_input_shortage_construction_progress multiply = var:tv_wonder_logistics_progress_percent divide = 100 "
+                     f"multiply = {{ value = 1 add = modifier:{PROGRESS_MODIFIER} min = 0 }}")]
     for good in goods:
         for suffix, link in (("demand", "goods_demand_in_market"), ("supply", "goods_supply_in_market"), ("price", "market_price")):
             lines.append(assign(f"{good}_{suffix}", f'value = "var:tv_wonder_site.market.{link}(goods:{good})"'))
@@ -440,24 +443,26 @@ def gui():
     flow += box("camp_flow", 340, 0, 140, FLOW_CARD_HEIGHT, cell, style="flow_card")
     flow += button("build_workshop", FLOW_CARD_HEIGHT+12, "TV_ENGINEERING_BUILD_MATERIAL_WORKSHOP_BUTTON", "tv_wonder_materials", x=0)
     body += f'widget = {{ name = ol_logistics_flow position = {{ 10 {LOGISTICS_Y+432} }} size = {{ 480 {FLOW_HEIGHT} }} {flow} }}'
-    body += header("ol_summary_header", SETTLEMENT_Y, loc("SETTLEMENT", "每月进度结算", "Monthly progress"), loc("CHAIN", "营地 × 后勤 × 物资效率", "Camp × logistics × input efficiency"))
-    factors = [("CAMP_PROGRESS", value("camp_progress")), ("LOG_READ", ov("logistics_progress_percent")+"%"), ("INPUT", value("input_efficiency", "0%")), ("RESULT", ov("monthly_construction_progress"))]
+    body += header("ol_summary_header", SETTLEMENT_Y, loc("SETTLEMENT", "每月进度结算", "Monthly progress"), loc("CHAIN", "含国家进度修正", "Includes national progress modifiers"))
+    monthly_value = "[InternationalOrganizationsView.GetInternationalOrganization.GetVariableSpec('tv_wonder_construction_progress').GetMonthlyChangeValue(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)|0]"
+    factors = [("CAMP_PROGRESS", value("camp_progress")), ("LOG_READ", ov("logistics_progress_percent")+"%"), ("INPUT", value("input_efficiency", "0%")), ("RESULT", monthly_value)]
     loc("INPUT", "物资效率", "Input efficiency")
     loc("RESULT", "本月进度", "Monthly progress")
     for i, (label, val) in enumerate(factors):
         if label == "LOG_READ":
             label = "LOG_FACTOR"
             loc(label, "后勤", "Logistics")
-        tip = loc("SETTLEMENT_HELP", f'营地进度 {value("camp_progress")} × 物资效率 {value("input_efficiency", "2%")} × 后勤 {ov("logistics_progress_percent")}% = {ov("monthly_construction_progress", "2")}。\n物资效率包括工具与建材，并保留原有结算取整。', f'Camp progress {value("camp_progress")} × input efficiency {value("input_efficiency", "2%")} × logistics {ov("logistics_progress_percent")}% = {ov("monthly_construction_progress", "2")}.\nInput efficiency includes tools and materials, preserving settlement rounding.')
-        body += box(f"factor_{i}", 10+i*124, SETTLEMENT_Y+42, 108, 74, txt(4, 4, 100, "TV_OL_"+label, 13, "center") + raw(4, 31, 100, val, 18, "center", 30), accent=1 if i==2 else None, extra=f'alwaystransparent = no tooltip = "{tip}"')
-        if i < 3:
-            body += raw(118+i*124, SETTLEMENT_Y+66, 16, "=" if i==2 else "×", 13, "center")
+        body += box(f"factor_{i}", 10+i*124, SETTLEMENT_Y+42, 108, 74, txt(4, 4, 100, "TV_OL_"+label, 13, "center") + raw(4, 31, 100, val, 18, "center", 30), accent=1 if i==2 else None, extra='alwaystransparent = no tooltipwidget = { tv_wonder_monthly_progress_tooltip = {} }')
+    bonus_label = loc("PROGRESS_BONUS", "每月进度加成（已计入）", "Monthly progress bonus (included)")
+    body += box("progress_bonus", 10, SETTLEMENT_Y+120, 480, 36,
+                txt(9, 5, 340, bonus_label, 13) + raw(350, 4, 120, f"[{PROGRESS_OWNER}.GetModifierValue('{PROGRESS_MODIFIER}')]", 16, "right"),
+                extra='alwaystransparent = no tooltipwidget = { tv_wonder_monthly_progress_tooltip = {} }')
     notice = loc("SHORTAGE", f'物资不足。补齐工具与建材后每月可增加 {value("recoverable")} 进度。', f'Input shortage. Restoring tools and materials adds {value("recoverable")} progress/month.')
     good_notice = loc("SUPPLIED", "施工物资供应充足。", "Construction inputs are sufficiently supplied.")
-    body += box("diagnosis", 10, SETTLEMENT_Y+126, 480, 42,
+    body += box("diagnosis", 10, SETTLEMENT_Y+166, 480, 42,
                 f'text_multi = {{ size = {{ 462 38 }} position = {{ 9 2 }} max_width = 462 autoresize = no fontsize = 12 text = "[SelectLocalization(GreaterThan_CFixedPoint({v("recoverable")}, \'(CFixedPoint)0\'), \'{notice}\', \'{good_notice}\')]" }}', accent=1)
-    body += txt(10, SETTLEMENT_Y+176, 480, loc("CAPACITY", f'有效工坊 {ov("effective_material_workshop_levels")} / 所需 {ov("material_workshop_need")} 级', f'Effective workshops {ov("effective_material_workshop_levels")} / required {ov("material_workshop_need")}'), 12, "center")
-    body += bar("workshop_capacity", 10, SETTLEMENT_Y+205, 480, original("effective_material_workshop_levels"), original("material_workshop_need_display"), "")
+    body += txt(10, SETTLEMENT_Y+216, 480, loc("CAPACITY", f'有效工坊 {ov("effective_material_workshop_levels")} / 所需 {ov("material_workshop_need")} 级', f'Effective workshops {ov("effective_material_workshop_levels")} / required {ov("material_workshop_need")}'), 12, "center")
+    body += bar("workshop_capacity", 10, SETTLEMENT_Y+245, 480, original("effective_material_workshop_levels"), original("material_workshop_need_display"), "")
     locked = step_card('''widget = {
 size = { 470 74 }
 text_multi = {
@@ -468,7 +473,36 @@ text_multi = {
     align = nobaseline|left
 }
 }''')
-    return pretty(f'types TVOrgLogistics {{ type tv_org_logistics_active = widget {{ size = {{ 500 {H} }} {body} }} type tv_org_logistics_locked = vbox {{ size = {{ 500 -1 }} {locked} }} }}')
+    return pretty(f'types TVOrgLogistics {{ {progress_tooltip()} type tv_org_logistics_active = widget {{ size = {{ 500 {H} }} {body} }} type tv_org_logistics_locked = vbox {{ size = {{ 500 -1 }} {locked} }} }}')
+
+
+def progress_tooltip():
+    # Native source resolution: no has_advance branches or copied advance names.
+    # The engine's modifier description supplies source links and percentages.
+    return f'''type tv_wonder_monthly_progress_tooltip = ContextualTooltipType {{
+        blockoverride "title_icon" {{
+            icon = {{
+                using = tooltip_title_icon_size
+                datacontext = "[{PROGRESS_OWNER}.GetModifierTooltipContext('{PROGRESS_MODIFIER}')]"
+                texture = "[CountryModifierWrap.GetIcon]"
+            }}
+        }}
+        blockoverride "title_text" {{ text = "TV_OL_SETTLEMENT" }}
+        blockoverride "concept_link" {{ text = "[tv_wonder_construction|e]" }}
+        blockoverride "tooltip_content" {{
+            TooltipStringPairList = {{
+                datacontext = "[InternationalOrganizationsView.GetInternationalOrganization.GetVariableSpec('tv_wonder_construction_progress')]"
+                textcontext = "[MonthlySavedVariable.GetMonthlyChangeBreakdown(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)]"
+            }}
+            TooltipStringPairList = {{
+                blockoverride "block_title" {{ text = "MODIFIER_TYPE_NAME_{PROGRESS_MODIFIER}" }}
+                textcontext = "[{PROGRESS_OWNER}.GetDescriptionFor('{PROGRESS_MODIFIER}')]"
+            }}
+            TooltipTextBlock = {{
+                blockoverride "text" {{ text = "TV_ENGINEERING_CONSTRUCTION_PROGRESS_TT" }}
+            }}
+        }}
+    }}'''
 
 
 def pretty(source):

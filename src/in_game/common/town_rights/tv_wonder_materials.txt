@@ -1,0 +1,29 @@
+﻿# Extend the vanilla masonry specialization with wonder-material output.
+# Replace complete entries because INJECT does not deep-merge location_modifier.
+REPLACE:masonry_charter = {
+	is_specialization = yes
+	upgrades_to = royal_masonry_rights
+
+	location_modifier = {
+		local_masonry_output_modifier = 0.12
+		local_glass_output_modifier = 0.12
+		local_tv_wonder_materials_output_modifier = 0.12
+
+		local_production_efficiency = town_right_charter_efficiency_penalty
+	}
+
+	color = goods_masonry_charter
+}
+
+REPLACE:royal_masonry_rights = {
+	is_specialization = yes
+	location_modifier = {
+		local_masonry_output_modifier = 0.25
+		local_glass_output_modifier = 0.25
+		local_tv_wonder_materials_output_modifier = 0.25
+
+		local_production_efficiency = town_right_efficiency_penalty
+	}
+
+	color = goods_masonry
+}

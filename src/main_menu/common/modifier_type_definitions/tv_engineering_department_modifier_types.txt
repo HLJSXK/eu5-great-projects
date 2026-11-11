@@ -137,3 +137,8 @@ tv_wonder_materials_used_for_minting = {
 		category = country
 	}
 }
+
+tv_wonder_monthly_progress_modifier = {
+	percent = yes
+	game_data = { category = country }
+}

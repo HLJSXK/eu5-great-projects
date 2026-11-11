@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier:0 "每月伟大工程进度"
+ MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier:0 "修正劳工、物资供应与后勤结算后的每月伟大工程施工进度。各来源的百分比加成相加后生效。"

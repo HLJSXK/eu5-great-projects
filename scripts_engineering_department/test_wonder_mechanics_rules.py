@@ -97,6 +97,18 @@ def validate_worksite_maintenance_input_contract() -> None:
                 "\t\ttv_wonder_material_dispatch_point_production\n"
                 "\t\ttv_wonder_material_dispatch_point_production_no_marble\n\t}")
         if entry["key"] == "tv_wonder_update_logistics_metrics_effect":
+            # The new final multiplier has its own arithmetic/IO parity tests.
+            # Strip only that extension; retain the historical baseline hash.
+            historical_block, count = re.subn(
+                r"\n\t\t# Keep logistics separate; the IO applies the same country multiplier\n"
+                r"\t\t# after summing the baseline contributions\.\n"
+                r"\t\tchange_variable = \{\n\t\t\tname = tv_wonder_monthly_construction_progress\n"
+                r"\t\t\tmultiply = \{\n\t\t\t\tvalue = 1\n"
+                r"\t\t\t\tadd = modifier:tv_wonder_monthly_progress_modifier\n"
+                r"\t\t\t\tmin = 0\n\t\t\t}\n\t\t}\n",
+                "", historical_block,
+            )
+            require(count == 1, "Expected exactly one final monthly progress multiplier")
             # Fixed output changed 2 -> 1, so the demand display now needs 20 workshops.
             # Preserve the historical check for the rest of this logistics effect.
             historical_block = re.sub(

@@ -1,0 +1,3 @@
+﻿l_turkish:
+ MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier:0 "Monthly Great Project Progress"
+ MODIFIER_TYPE_DESC_tv_wonder_monthly_progress_modifier:0 "Modifies monthly Great Project construction progress after labor, material supply and logistics. Percentage bonuses from all sources are added together."

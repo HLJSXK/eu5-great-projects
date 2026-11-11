@@ -2,3 +2,55 @@
 INJECT:steel_mill_advance = {
 	unlock_production_method = tv_wonder_material_dispatch_point_production_steel_cutting
 }
+
+# Match the vanilla masonry output bonus while preserving its regional eligibility.
+INJECT:moundbuilding_advance = {
+	global_tv_wonder_materials_output_modifier = 0.15
+}
+
+# General material supply and processing advances also benefit wonder workshops.
+# Each contributes 5%; researching all five grants a cumulative 25% output bonus.
+INJECT:renaissance_sculptures = {
+	global_tv_wonder_materials_output_modifier = 0.05
+}
+
+INJECT:lumber_improvements_discovery = {
+	global_tv_wonder_materials_output_modifier = 0.05
+}
+
+INJECT:lumber_improvements_reformation = {
+	global_tv_wonder_materials_output_modifier = 0.05
+}
+
+INJECT:powerful_statues = {
+	global_tv_wonder_materials_output_modifier = 0.05
+}
+
+INJECT:lumber_improvements_absolutism = {
+	global_tv_wonder_materials_output_modifier = 0.05
+}
+
+# Construction knowledge also improves monthly Great Project progress.
+INJECT:construction_speed_traditions = {
+	tv_wonder_monthly_progress_modifier = 0.05
+}
+
+INJECT:construction_speed_renaissance = {
+	tv_wonder_monthly_progress_modifier = 0.10
+}
+
+INJECT:construction_speed_discovery = {
+	tv_wonder_monthly_progress_modifier = 0.10
+}
+
+INJECT:construction_speed_reformation = {
+	tv_wonder_monthly_progress_modifier = 0.10
+}
+
+INJECT:construction_speed_absolutism = {
+	tv_wonder_monthly_progress_modifier = 0.10
+}
+
+INJECT:construction_speed_revolutions = {
+	tv_wonder_monthly_progress_modifier = 0.10
+}

@@ -1,0 +1,8 @@
+﻿# Add only the production bonus: wonder materials are an engineering input,
+# so do not add them to goods, which also generates nationwide pop demand.
+# Vanilla crafts has no explicit location_modifier block.
+INJECT:crafts = {
+	location_modifier = {
+		local_tv_wonder_materials_output_modifier = industry_promotion_output
+	}
+}

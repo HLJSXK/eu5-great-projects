@@ -81,3 +81,7 @@ tv_wonder_ritual_large_price_cost_modifier = {
 tv_wonder_material_dispatch_point_price_cost_modifier = {
 	positive = "gfx/interface/icons/modifier_types/masonry_positive.dds"
 }
+
+tv_wonder_monthly_progress_modifier = {
+	positive = "gfx/interface/icons/modifier_types/global_construction_speed.dds"
+}
