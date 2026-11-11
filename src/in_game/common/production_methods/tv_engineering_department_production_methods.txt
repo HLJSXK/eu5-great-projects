@@ -105,7 +105,8 @@ tv_wonder_material_dispatch_point_production_steel_cutting = {
 }
 
 # Per building level: x = 1/2/3 for small/medium/large wonders.
-# Modules use x materials; shells use 2x; inaugurated wonders use 2x materials + 2x tools.
+# Modules use x materials; shells and inaugurated wonders use 2x materials.
+# Tools are only consumed by materials workshops and construction worksites.
 tv_wonder_module_small_maintenance = {
 	tv_wonder_materials = 1
 	category = building_maintenance
@@ -138,18 +139,15 @@ tv_wonder_shell_large_maintenance = {
 
 tv_wonder_final_small_maintenance = {
 	tv_wonder_materials = 2
-	tools = 2
 	category = building_maintenance
 }
 
 tv_wonder_final_medium_maintenance = {
 	tv_wonder_materials = 4
-	tools = 4
 	category = building_maintenance
 }
 
 tv_wonder_final_large_maintenance = {
 	tv_wonder_materials = 6
-	tools = 6
 	category = building_maintenance
 }

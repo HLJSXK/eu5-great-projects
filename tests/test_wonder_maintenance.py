@@ -32,7 +32,7 @@ def test_each_wonder_carrier_consumes_size_based_maintenance(wonder):
     carriers = [
         *[(f"tv_wonder_{wonder['key']}_{part}", {"tv_wonder_materials": x}) for part in PARTS],
         (f"tv_wonder_{wonder['key']}", {"tv_wonder_materials": 2 * x}),
-        (final_building(wonder), {"tv_wonder_materials": 2 * x, "tools": 2 * x}),
+        (final_building(wonder), {"tv_wonder_materials": 2 * x}),
     ]
     for building, expected in carriers:
         method_block = re.search(r"possible_production_methods = \{([^}]+)\}", BUILDINGS[building])
