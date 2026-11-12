@@ -36559,6 +36559,20 @@
         "name": "奇观建材用作货币"
       }
     },
+    "tv_wonder_monthly_progress_modifier": {
+      "category": "country",
+      "color": "good",
+      "decimals": 2,
+      "en": {
+        "description": "Modifies monthly Great Project construction progress after labor, material supply and logistics. Percentage bonuses from all sources are added together.",
+        "name": "Monthly Great Project Progress"
+      },
+      "value_kind": "percent",
+      "zh": {
+        "description": "修正劳工、物资供应与后勤结算后的每月伟大工程施工进度。各来源的百分比加成相加后生效。",
+        "name": "每月伟大工程进度"
+      }
+    },
     "tv_wonder_ritual_large_price_cost_modifier": {
       "category": "country",
       "color": "bad",

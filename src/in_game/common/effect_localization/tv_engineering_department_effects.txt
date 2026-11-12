@@ -18,6 +18,9 @@ tv_engineering_department_world_news_disabled_text = {
 	global = TV_WORLD_NEWS_DISABLED
 	first = TV_WORLD_NEWS_DISABLED
 	third = TV_WORLD_NEWS_DISABLED
+	global_past = TV_WORLD_NEWS_DISABLED
+	first_past = TV_WORLD_NEWS_DISABLED
+	third_past = TV_WORLD_NEWS_DISABLED
 }
 
 tv_wonder_change_scale_competence_text = {

@@ -37,7 +37,7 @@ ban_imports_of_tv_wonder_materials = {
 }
 
 local_tv_wonder_materials_output_modifier = {
-	positive = "gfx/interface/icons/modifier_types/masonry_positive.dds"
+	positive = "gfx/interface/icons/trade_goods/icon_goods_tv_wonder_materials.dds"
 }
 
 local_tv_wonder_materials_establishment_speed = {
@@ -45,7 +45,7 @@ local_tv_wonder_materials_establishment_speed = {
 }
 
 global_tv_wonder_materials_output_modifier = {
-	positive = "gfx/interface/icons/modifier_types/masonry_positive.dds"
+	positive = "gfx/interface/icons/trade_goods/icon_goods_tv_wonder_materials.dds"
 }
 
 global_tv_wonder_materials_establishment_speed = {
