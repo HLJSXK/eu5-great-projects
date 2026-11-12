@@ -1,5 +1,7 @@
 ﻿l_braz_por:
  tv_focus_great_project_construction:0 "Focus on Great Project Construction"
- tv_focus_great_project_construction_desc:0 "The burghers propose rallying the country behind its great projects and expanding the supply of wonder materials. While parliament debates this issue, gain #G 2#! [tv_wonder_domestic_support|E] each month."
+ tv_focus_great_project_construction_desc:0 "The burghers propose rallying the country behind its great projects and expanding the supply of wonder materials."
  STATIC_MODIFIER_NAME_tv_great_projects_parliament_materials:0 "Great Project Construction Focus"
  STATIC_MODIFIER_DESC_tv_great_projects_parliament_materials:0 "Parliament has endorsed great project construction, encouraging the production of wonder materials."
+ MODIFIER_TYPE_NAME_tv_monthly_wonder_domestic_support:0 "Monthly Domestic Support"
+ MODIFIER_TYPE_DESC_tv_monthly_wonder_domestic_support:0 "The [tv_wonder_domestic_support|E] gained each month while parliament is in session."

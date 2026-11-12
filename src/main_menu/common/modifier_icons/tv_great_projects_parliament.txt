@@ -1,0 +1,3 @@
+﻿tv_monthly_wonder_domestic_support = {
+	positive = "gfx/interface/icons/modifier_types/parliament_base_support.dds"
+}

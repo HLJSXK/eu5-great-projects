@@ -1,0 +1,4 @@
+﻿# Applied by the parliament monthly callback to Engineering Department support.
+tv_monthly_wonder_domestic_support = {
+	game_data = { category = country }
+}

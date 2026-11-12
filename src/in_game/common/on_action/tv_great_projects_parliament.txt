@@ -4,6 +4,12 @@ tv_great_projects_parliament_monthly_pulse = {
 		parliament_issue ?= parliament_issue:tv_focus_great_project_construction
 	}
 	effect = {
-		tv_change_wonder_domestic_support_effect = { value = 2 }
+		# Read the country modifier before the helper enters Engineering Department scope.
+		set_local_variable = {
+			name = tv_parliament_monthly_domestic_support
+			value = { value = modifier:tv_monthly_wonder_domestic_support }
+		}
+		tv_change_wonder_domestic_support_effect = { value = local_var:tv_parliament_monthly_domestic_support }
+		remove_local_variable = tv_parliament_monthly_domestic_support
 	}
 }

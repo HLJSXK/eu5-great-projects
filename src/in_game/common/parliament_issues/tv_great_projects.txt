@@ -2,6 +2,10 @@
 	type = country
 	estate = burghers_estate
 
+	modifier_when_in_debate = {
+		tv_monthly_wonder_domestic_support = 2
+	}
+
 	allow = {
 		any_international_organizations_member_of = {
 			international_organization_type = international_organization_type:tv_engineering_department
@@ -9,8 +13,7 @@
 	}
 	chance = { add = 1 }
 
-	# Domestic support is Engineering Department state, updated by the
-	# parliament_monthly_pulse callback only while this issue is in debate.
+	# The parliament monthly callback applies the debate modifier to ED support.
 	on_debate_passed = {
 		add_country_modifier = {
 			modifier = tv_great_projects_parliament_materials
