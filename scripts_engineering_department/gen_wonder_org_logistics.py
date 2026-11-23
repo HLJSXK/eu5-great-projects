@@ -412,7 +412,7 @@ def maintenance_gui():
 def gui():
     body = organization()
     # Keep following sections adjacent to the compact summary.
-    for name, y, h in (("logistics", LOGISTICS_Y, LOGISTICS_HEIGHT), ("settlement", SETTLEMENT_Y, 232)):
+    for name, y, h in (("logistics", LOGISTICS_Y, LOGISTICS_HEIGHT), ("settlement", SETTLEMENT_Y, H - SETTLEMENT_Y)):
         body += box(f"{name}_paper", 0, y, 500, h, "", style="section", extra="alwaystransparent = yes")
     body += header("ol_log_header", LOGISTICS_Y, "TV_ENGINEERING_LOGISTICS_SECTION_TITLE", loc("LOG_READ", f'后勤 {ov("logistics_competence")}', f'Logistics {ov("logistics_competence")}'))
     body += f'widget = {{ name = ol_supply_graph position = {{ 10 {LOGISTICS_Y+40} }} size = {{ 480 384 }} {production_methods()} }}'
@@ -479,7 +479,44 @@ text_multi = {
 def progress_tooltip():
     # Native source resolution: no has_advance branches or copied advance names.
     # The engine's modifier description supplies source links and percentages.
-    return f'''type tv_wonder_monthly_progress_tooltip = ContextualTooltipType {{
+    monthly_header = loc(
+        "IO_MONTHLY_CHANGE_HEADER",
+        "每月改变 [MonthlySavedVariable.GetMonthlyChangeValue(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)|+=2]",
+        "Monthly change [MonthlySavedVariable.GetMonthlyChangeValue(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)|+=2]",
+    )
+    def modifier_sources_list(visible):
+        return f'''TooltipStringPairList = {{
+                datacontext = "[{PROGRESS_OWNER}.GetModifierTooltipContext('{PROGRESS_MODIFIER}')]"
+                visible = "{visible}"
+                blockoverride "block_title" {{ text = "COUNTRYMODIFIERWRAP_TOOLTIP_TEXT" }}
+                textcontext = "[{PROGRESS_OWNER}.GetDescriptionFor('{PROGRESS_MODIFIER}')]"
+            }}'''
+    return f'''type tv_engineering_io_variable_tooltip = ContextualTooltipType {{
+        blockoverride "title_icon_texture" {{
+            texture = "[InternationalOrganizationsView.GetInternationalOrganization.GetVariableIcon(MonthlySavedVariable.Self)]"
+        }}
+        blockoverride "title_text" {{ text = "[MonthlySavedVariable.GetName]" }}
+        blockoverride "concept_link" {{
+            block "concept_link" {{ text = "[international_organization_variable|e]" }}
+        }}
+        blockoverride "tooltip_content" {{
+            TooltipTextBlock = {{
+                blockoverride "text" {{ text = "[MonthlySavedVariable.GetTitle(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)]" }}
+            }}
+            TooltipScrolledStringPairList = {{
+                visible = "[And(Not(MonthlySavedVariable.IsMonthlyChangeHidden), Not(StringIsEmpty(MonthlySavedVariable.GetMonthlyChangeBreakdown(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass))))]"
+                blockoverride "block_scrollarea" {{ maximumsize = {{ -1 450 }} }}
+                blockoverride "block_title" {{ text = "{monthly_header}" }}
+                textcontext = "[MonthlySavedVariable.GetMonthlyChangeBreakdown(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)]"
+            }}
+            {modifier_sources_list(f"[And(EqualTo_string(MonthlySavedVariable.GetTag, 'tv_wonder_construction_progress'), Not(StringIsEmpty({PROGRESS_OWNER}.GetDescriptionFor('{PROGRESS_MODIFIER}'))))]")}
+            TooltipFlavorTextBlock = {{
+                blockoverride "text" {{ text = "[MonthlySavedVariable.GetDesc]" }}
+            }}
+        }}
+    }}
+    type tv_wonder_monthly_progress_tooltip = ContextualTooltipType {{
+        datacontext = "[InternationalOrganizationsView.GetInternationalOrganization.GetVariableSpec('tv_wonder_construction_progress')]"
         blockoverride "title_icon" {{
             icon = {{
                 using = tooltip_title_icon_size
@@ -491,13 +528,11 @@ def progress_tooltip():
         blockoverride "concept_link" {{ text = "[tv_wonder_construction|e]" }}
         blockoverride "tooltip_content" {{
             TooltipStringPairList = {{
-                datacontext = "[InternationalOrganizationsView.GetInternationalOrganization.GetVariableSpec('tv_wonder_construction_progress')]"
+                visible = "[Not(StringIsEmpty(MonthlySavedVariable.GetMonthlyChangeBreakdown(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)))]"
+                blockoverride "block_title" {{ text = "{monthly_header}" }}
                 textcontext = "[MonthlySavedVariable.GetMonthlyChangeBreakdown(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)]"
             }}
-            TooltipStringPairList = {{
-                blockoverride "block_title" {{ text = "MODIFIER_TYPE_NAME_{PROGRESS_MODIFIER}" }}
-                textcontext = "[{PROGRESS_OWNER}.GetDescriptionFor('{PROGRESS_MODIFIER}')]"
-            }}
+            {modifier_sources_list(f"[Not(StringIsEmpty({PROGRESS_OWNER}.GetDescriptionFor('{PROGRESS_MODIFIER}')))]")}
             TooltipTextBlock = {{
                 blockoverride "text" {{ text = "TV_ENGINEERING_CONSTRUCTION_PROGRESS_TT" }}
             }}

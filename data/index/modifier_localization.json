@@ -36461,6 +36461,20 @@
         "name": "天朝贡品收入修正"
       }
     },
+    "tv_monthly_wonder_domestic_support": {
+      "category": "country",
+      "color": "good",
+      "decimals": 2,
+      "en": {
+        "description": "The [tv_wonder_domestic_support|E] gained each month while parliament is in session.",
+        "name": "Monthly Domestic Support"
+      },
+      "value_kind": "number",
+      "zh": {
+        "description": "议会开会期间，每月获得的[tv_wonder_domestic_support|E]。",
+        "name": "每月国内支持度"
+      }
+    },
     "tv_wonder_direct_build_large_price_cost_modifier": {
       "category": "country",
       "color": "bad",

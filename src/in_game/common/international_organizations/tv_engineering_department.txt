@@ -201,10 +201,13 @@ tv_engineering_department = {
 					}
 				}
 				if = {
-					limit = { exists = leader_country }
+					limit = {
+						leader_country ?= {
+							NOT = { modifier:tv_wonder_monthly_progress_modifier = 0 }
+						}
+					}
 					multiply = {
 						desc = "MODIFIER_TYPE_NAME_tv_wonder_monthly_progress_modifier"
-						format = "MULTIPLIER_CHANGE_FORMAT"
 						desc_sort_order = -99999
 						value = 1
 						add = leader_country.modifier:tv_wonder_monthly_progress_modifier

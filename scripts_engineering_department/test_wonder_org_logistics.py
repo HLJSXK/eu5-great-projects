@@ -45,11 +45,16 @@ class OrgLogisticsSourceTests(unittest.TestCase):
 
     def test_progress_sources_use_native_modifier_and_monthly_breakdowns(self):
         gui = gen.gui()
+        self.assertIn("type tv_engineering_io_variable_tooltip = ContextualTooltipType", gui)
+        self.assertIn("EqualTo_string(MonthlySavedVariable.GetTag, 'tv_wonder_construction_progress')", gui)
+        self.assertIn("COUNTRYMODIFIERWRAP_TOOLTIP_TEXT", gui)
         self.assertIn("GetDescriptionFor('tv_wonder_monthly_progress_modifier')", gui)
         self.assertIn("MonthlySavedVariable.GetMonthlyChangeBreakdown", gui)
+        self.assertRegex(gui, r"name = settlement_paper[\s\S]*?size = \{\s*500 272\s*\}")
         self.assertNotIn("has_advance", gui)
         panel = (ROOT / "src/in_game/gui/panels/organization/tv_engineering_department.gui").read_text(encoding="utf-8-sig")
         self.assertIn("tooltipwidget = { tv_wonder_monthly_progress_tooltip = {} }", panel)
+        self.assertRegex(panel, r'blockoverride "ios_variable_tooltip" \{\s*tooltipwidget = \{\s*tv_engineering_io_variable_tooltip = \{\}\s*\}\s*\}')
 
     def test_native_method_list_has_typed_building_source_and_cleanup(self):
         source = gen.effects()

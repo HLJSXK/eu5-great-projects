@@ -509,6 +509,12 @@ text_single = { visible = "[And(InternationalOrganizationsView.GetPlayer.MakeSco
 		texture = "gfx/interface/icons/location_icons/new/prosperity.dds"
 	}
 
+	blockoverride "ios_variable_tooltip" {
+		tooltipwidget = {
+			tv_engineering_io_variable_tooltip = {}
+		}
+	}
+
 	blockoverride "organization_overview_list_custom_top_extra" {
 		margin_top = 0
 		vbox = {
