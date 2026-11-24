@@ -9,11 +9,8 @@ sys.path.insert(0, str(REPO_ROOT / "scripts_engineering_department/in_game/gui")
 import gen_location_window as tv_location_window
 from wonder_mechanics.render import render_header
 
-DATA_REL = (
-    "../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/"
-    "in_game/gui/location_window.gui"
-)
-BASE_FILE = (REPO_ROOT / DATA_REL).resolve()
+DATA_REL = ".eu5-base/reference_mods/3613232232/in_game/gui/location_window.gui"
+BASE_FILE = REPO_ROOT / DATA_REL
 OUT_FILE = REPO_ROOT / "submods/tv_prosper_or_perish_compat/in_game/gui/location_window.gui"
 SCRIPT_REL = "scripts/compat/gen_tv_prosper_or_perish_location_window.py"
 

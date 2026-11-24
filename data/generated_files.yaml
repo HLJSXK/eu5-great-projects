@@ -264,12 +264,12 @@
     + .eu5-base/reference_mods/3601047146/in_game/gui/vanilla/cmfg_location_window_vanilla_types.gui
   output: submods/tv_standard_of_living_compat/in_game/gui/location_window.gui
 - script: scripts/compat/gen_tv_prosper_or_perish_location_window.py
-  data: ../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui
+  data: .eu5-base/reference_mods/3613232232/in_game/gui/location_window.gui
     + scripts_engineering_department/in_game/gui/gen_location_window.py
   output: submods/tv_prosper_or_perish_compat/in_game/gui/location_window.gui
 - script: scripts/compat/gen_tv_prosper_or_perish_encyclopedia_lateralview.py
   data: src/in_game/gui/encyclopedia_lateralview.gui
-    + ../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/encyclopedia_lateralview.gui
+    + .eu5-base/reference_mods/3613232232/in_game/gui/encyclopedia_lateralview.gui
   output: submods/tv_prosper_or_perish_compat/in_game/gui/encyclopedia_lateralview.gui
 - script: scripts/compat/gen_compat_thumbnails.py
   data: src/.metadata/thumbnail.png + .eu5-base/reference_mods/3735059838/.metadata/thumbnail.png
@@ -278,7 +278,7 @@
   data: src/.metadata/thumbnail.png + ../eu5-modding-project/src/stable/.metadata/thumbnail.png
   output: submods/tv_standard_of_living_compat/.metadata/thumbnail.png
 - script: scripts/compat/gen_compat_thumbnails.py
-  data: src/.metadata/thumbnail.png + ../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/.metadata/thumbnail.png
+  data: src/.metadata/thumbnail.png + .eu5-base/reference_mods/3613232232/.metadata/thumbnail.png
   output: submods/tv_prosper_or_perish_compat/.metadata/thumbnail.png
 - script: scripts_engineering_department/gen_wonder_editor_catalog.py
   data: data/cost_reward_units.yaml + .eu5-base/reference_game_files/game/in_game/events + .eu5-base/reference_game_files/game/main_menu/common/static_modifiers

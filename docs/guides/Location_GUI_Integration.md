@@ -68,10 +68,8 @@ Glorp 拆出的 `gui/vanilla/cmfg_location_window_vanilla_types.gui` 配套类�
 中的 0.2.12/1.4 位置窗口，保留其 owner-flag 中心槽及新版布局后再注入共享控件；
 奇观内容仍统一来自 GP 独立文件。
 
-PP 兼容窗口使用用户指定的上级目录 `../prosper-or-perish-upstream` 中的
-`mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui`。
-2026-11-04 核对为 PP 0.10.0 / EU5 1.4；该版本已经覆盖地点窗口。
-不要用 base 中 PP 0.9.1 快照未覆盖地点窗口的情况判断当前兼容需求。
+PP 兼容窗口使用 `.eu5-base/reference_mods/3613232232` 中的
+`in_game/gui/location_window.gui`（PP 0.10.0 / EU5 1.4 快照，已包含该版本的地点窗口覆写）。
 `scripts/compat/gen_tv_prosper_or_perish_location_window.py` 保留 PP 原窗口内容，
 加入共享按钮、根级侧栏、SOL 引用与六处队列关闭钩子；兼容补丁需在 GP 和 PP 之后加载。
 

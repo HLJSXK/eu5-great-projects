@@ -11,7 +11,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 STAGED_DIRECTORIES = ('scripts', 'scripts_engineering_department', 'data', 'src', 'submods', 'great_projects_editor_web')
-EXTERNAL_REFERENCE_ROOTS = ('prosper-or-perish-upstream', 'eu5-modding-project')
+EXTERNAL_REFERENCE_ROOTS = ('eu5-modding-project',)
 
 
 def stage_registered_inputs(stage: Path, registry: dict) -> None:

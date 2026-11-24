@@ -104,7 +104,7 @@ def test_widget_output_has_one_owner_and_preserves_all_gallery_actions():
 def test_pp_host_preserves_current_upstream_except_public_widget_insertions():
     import gen_tv_prosper_or_perish_location_window as pp
 
-    assert pp.BASE_FILE == ROOT.parent / 'prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui'
+    assert pp.BASE_FILE == ROOT / '.eu5-base/reference_mods/3613232232/in_game/gui/location_window.gui'
     generated = pp.generate()
     assert pp.OUT_FILE.read_text(encoding='utf-8-sig') == generated
     assert pp.OUT_FILE.read_bytes().startswith(b'\xef\xbb\xbf')

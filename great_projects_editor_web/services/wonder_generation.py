@@ -38,6 +38,13 @@ EUROPEDIA_INPUTS = (EUROPEDIA_SOURCE, EUROPEDIA_RENDER, EUROPEDIA_CATALOGUE,
 WONDER_LOADER_INPUTS = ALL_WONDER_INPUTS + COST_REWARD_INPUT + (".eu5-base/reference_official_defines/docs/modifiers.log", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers/country.txt")
 LOCALIZATION_INPUTS = WONDER_LOADER_INPUTS + ("data/wonder_localization.yaml",)
 MECHANICS_EFFECTS_INPUTS = WONDER_LOADER_INPUTS + ("data/pulse_registry.yaml",)
+VANILLA_TAKEOVER_INPUTS = WONDER_LOADER_INPUTS + (
+    ".eu5-base/reference_game_files/game/in_game/events",
+    ".eu5-base/reference_game_files/game/in_game/common",
+    ".eu5-base/reference_game_files/game/main_menu/setup",
+    ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers",
+    ".eu5-base/reference_game_files/game/dlc",
+)
 
 MECHANICS_GROUPS = (
     "mechanics.buildings",
@@ -230,7 +237,7 @@ WONDER_GENERATORS = (
         ),
         inputs=(
             "src/in_game/gui/encyclopedia_lateralview.gui",
-            "../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/encyclopedia_lateralview.gui",
+            ".eu5-base/reference_mods/3613232232/in_game/gui/encyclopedia_lateralview.gui",
         ),
     ),
     GeneratorSpec(
@@ -268,15 +275,15 @@ WONDER_GENERATORS = (
     GeneratorSpec(
         "scripts/compat/gen_tv_prosper_or_perish_location_window.py",
         depends_on=("scripts_engineering_department/in_game/gui/gen_location_window.py",),
-        inputs=("../prosper-or-perish-upstream/mod/Prosper or Perish (Population Growth & Food Rework)/in_game/gui/location_window.gui",),
+        inputs=(".eu5-base/reference_mods/3613232232/in_game/gui/location_window.gui",),
     ),
-    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_triggers/gen_tv_vw_vanilla_takeover_triggers.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_effects/gen_tv_vw_vanilla_takeover_effects.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/events/gen_tv_vw_vanilla_event_overrides.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/common/decisions/gen_tv_vw_vanilla_decision_overrides.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/common/building_types/gen_tv_vw_vanilla_building_overrides.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/common/on_action/gen_tv_vw_vanilla_takeover_on_action.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
-    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_effects/gen_tv_vw_vanilla_damage_overrides.py", inputs=WONDER_LOADER_INPUTS + (".eu5-base/reference_game_files/game/in_game/events", ".eu5-base/reference_game_files/game/in_game/common", ".eu5-base/reference_game_files/game/main_menu/setup", ".eu5-base/reference_game_files/game/main_menu/common/static_modifiers"), input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_triggers/gen_tv_vw_vanilla_takeover_triggers.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_effects/gen_tv_vw_vanilla_takeover_effects.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/events/gen_tv_vw_vanilla_event_overrides.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/decisions/gen_tv_vw_vanilla_decision_overrides.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/building_types/gen_tv_vw_vanilla_building_overrides.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/on_action/gen_tv_vw_vanilla_takeover_on_action.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
+    GeneratorSpec("scripts_engineering_department/in_game/common/scripted_effects/gen_tv_vw_vanilla_damage_overrides.py", inputs=VANILLA_TAKEOVER_INPUTS, input_groups=("wonders", "unique", "mechanics.buildings")),
 )
 
 

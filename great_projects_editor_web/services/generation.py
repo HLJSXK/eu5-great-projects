@@ -17,7 +17,7 @@ from typing import Callable, Iterable
 from .artifacts import collect_artifacts, snapshot_artifacts, validate_artifact_contract
 from .platform import generated_outputs_by_script, repo_relative_path
 
-EXTERNAL_REFERENCE_ROOTS = frozenset({"prosper-or-perish-upstream", "eu5-modding-project"})
+EXTERNAL_REFERENCE_ROOTS = frozenset({"eu5-modding-project"})
 
 
 def _external_reference_path(source: str, repo_root: Path) -> Path | None:

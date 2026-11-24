@@ -53,10 +53,14 @@ Current submods:
   Standard of Living's file with the wonder location overlay injected.
   Depends on `hades.towards_victory.great_project` and `hades.sol`.
 - `tv_prosper_or_perish_compat`: compatibility for Prosper or Perish
-  (`reference_mods/3613232232`, no declared mod id — its own metadata has
-  `"id": ""`, so it cannot be declared as a formal dependency relationship;
-  the submod's short description names it by Workshop id instead). It
-  contains one override, `in_game/gui/encyclopedia_lateralview.gui`. Both TV
+  (`reference_mods/3613232232`, 0.10.0 / EU5 1.4; no declared mod id — its own
+  metadata has `"id": ""`, so it cannot be declared as a formal dependency
+  relationship; the submod's short description names it by Workshop id instead).
+  It contains two GUI overrides generated from `.eu5-base/reference_mods/3613232232`:
+  `in_game/gui/location_window.gui` (via
+  `scripts/compat/gen_tv_prosper_or_perish_location_window.py`, injecting GP's
+  shared wonder widgets, SOL's optional button and queue-close hooks into PP's
+  location window) and `in_game/gui/encyclopedia_lateralview.gui`. Both TV
   and Prosper or Perish add their own Europedia sidebar tab via the same
   `GetVariableSystem`-toggle pattern (see `docs/knowledge/risk_cards/
   europedia.md`), each keyed on its own single-mod boolean variable

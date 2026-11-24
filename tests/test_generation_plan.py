@@ -98,23 +98,24 @@ def test_plan_accepts_shared_base_inputs_and_rejects_paths_outside_base(tmp_path
 
 def test_plan_accepts_only_named_parent_reference_checkouts(tmp_path):
     _workspace(tmp_path, {'read.py': ''}, {'read.py': ['result.txt']})
-    allowed = tmp_path.parent / 'prosper-or-perish-upstream' / 'mod' / 'probe.txt'
+    allowed = tmp_path.parent / 'eu5-modding-project' / 'src' / 'probe.txt'
+    retired = tmp_path.parent / 'prosper-or-perish-upstream' / 'mod' / 'probe.txt'
     denied = tmp_path.parent / 'unrelated-checkout' / 'probe.txt'
-    allowed.parent.mkdir(parents=True)
-    denied.parent.mkdir(parents=True)
-    allowed.write_text('allowed')
-    denied.write_text('denied')
+    for path, content in ((allowed, 'allowed'), (retired, 'retired'), (denied, 'denied')):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content)
 
     plan = build_generation_plan(
-        (GeneratorSpec('read.py', inputs=('../prosper-or-perish-upstream/mod/probe.txt',)),),
+        (GeneratorSpec('read.py', inputs=('../eu5-modding-project/src/probe.txt',)),),
         ('read.py',), repo_root=tmp_path,
     )
-    assert plan.steps[0].spec.inputs == ('../prosper-or-perish-upstream/mod/probe.txt',)
-    with pytest.raises(ValueError, match='not an approved reference checkout'):
-        build_generation_plan(
-            (GeneratorSpec('read.py', inputs=('../unrelated-checkout/probe.txt',)),),
-            ('read.py',), repo_root=tmp_path,
-        )
+    assert plan.steps[0].spec.inputs == ('../eu5-modding-project/src/probe.txt',)
+    for rejected in ('../prosper-or-perish-upstream/mod/probe.txt', '../unrelated-checkout/probe.txt'):
+        with pytest.raises(ValueError, match='not an approved reference checkout'):
+            build_generation_plan(
+                (GeneratorSpec('read.py', inputs=(rejected,)),),
+                ('read.py',), repo_root=tmp_path,
+            )
 
 
 
@@ -322,14 +323,16 @@ def test_real_wonder_regeneration_matches_current_outputs(tmp_path):
 
 def test_real_location_regeneration_uses_only_workspace_and_shared_references(tmp_path):
     root = Path(__file__).resolve().parents[1]
+    assert all(not source.startswith('../') for spec in WONDER_GENERATORS for source in spec.inputs)
     scripts = {
         'scripts_engineering_department/in_game/gui/gen_location_window.py',
         'scripts/compat/gen_tv_meiou_and_taxes_location_window.py',
         'scripts/compat/gen_tv_standard_of_living_location_window.py',
+        'scripts/compat/gen_tv_prosper_or_perish_location_window.py',
     }
     specs = tuple(spec for spec in WONDER_GENERATORS if spec.script in scripts)
     plan = build_generation_plan(specs, scripts, repo_root=root)
-    assert len(plan.steps) == 3
+    assert len(plan.steps) == 4
     assert all(not source.startswith('../') for step in plan.steps for source in step.spec.inputs)
     _assert_real_regeneration(tmp_path, plan)
 

@@ -19,6 +19,7 @@ def test_single_owned_root_and_complete_registry_inputs():
         for source in str(row.get('data', '')).split(' + '):
             source = source.split(' (', 1)[0].strip()
             if source:
+                assert 'prosper-or-perish-upstream' not in source, (row, source)
                 assert list(ROOT.glob(source)), (row, source)
 
 
