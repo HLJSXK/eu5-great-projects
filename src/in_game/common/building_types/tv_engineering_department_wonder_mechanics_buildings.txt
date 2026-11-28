@@ -82,7 +82,7 @@ tv_wonder_golden_sanctuary = {
 
 tv_wonder_sun_king_axis = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -116,7 +116,7 @@ tv_wonder_sun_king_axis = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -129,7 +129,7 @@ tv_wonder_sun_king_axis = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {
@@ -4805,7 +4805,7 @@ tv_wonder_unique_taj_mahal_inaugurated = {
 
 tv_wonder_unique_forbidden_city_inaugurated = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -4840,7 +4840,7 @@ tv_wonder_unique_forbidden_city_inaugurated = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -4853,7 +4853,7 @@ tv_wonder_unique_forbidden_city_inaugurated = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {
@@ -5325,7 +5325,7 @@ tv_wonder_unique_red_fort_delhi_inaugurated = {
 
 tv_wonder_unique_versailles_palace_inaugurated = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -5360,7 +5360,7 @@ tv_wonder_unique_versailles_palace_inaugurated = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -5373,7 +5373,7 @@ tv_wonder_unique_versailles_palace_inaugurated = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {
@@ -5938,7 +5938,7 @@ tv_wonder_unique_great_zimbabwe_inaugurated = {
 
 tv_wonder_unique_isfahan_square_inaugurated = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -5973,7 +5973,7 @@ tv_wonder_unique_isfahan_square_inaugurated = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -5986,7 +5986,7 @@ tv_wonder_unique_isfahan_square_inaugurated = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {
@@ -7527,7 +7527,7 @@ tv_wonder_unique_trinity_lavra_inaugurated = {
 
 tv_wonder_unique_winter_palace_inaugurated = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -7562,7 +7562,7 @@ tv_wonder_unique_winter_palace_inaugurated = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -7575,7 +7575,7 @@ tv_wonder_unique_winter_palace_inaugurated = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {
@@ -7603,7 +7603,7 @@ tv_wonder_unique_winter_palace_inaugurated = {
 
 tv_wonder_unique_gyeongbokgung_inaugurated = {
 	is_special = yes
-	audio_tier = 6
+	audio_tier = 5
 	is_foreign = no
 	pop_type = nobles
 	max_levels = 6
@@ -7638,7 +7638,7 @@ tv_wonder_unique_gyeongbokgung_inaugurated = {
 		}
 	}
 
-	price = tv_wonder_direct_build_large_price
+	price = tv_wonder_direct_build_medium_price
 
 	build_time = huge_unique_build_time
 	construction_demand = capital_building_construction
@@ -7651,7 +7651,7 @@ tv_wonder_unique_gyeongbokgung_inaugurated = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_final_large_maintenance
+		tv_wonder_final_medium_maintenance
 	}
 
 	on_destroyed = {

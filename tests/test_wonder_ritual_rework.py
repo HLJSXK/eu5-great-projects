@@ -52,6 +52,26 @@ def test_rituals_only_move_societal_values_monthly(data):
                 assert contains(effects[name], 'modifier', row['modifier'])
 
 
+def test_giant_dam_ritual_two_grants_forty_population_capacity(data):
+    wonders, mechanics = data
+    by_key = {wonder['key']: wonder for wonder in wonders}
+    modifiers = source_blocks('common/static_modifiers/tv_engineering_department_wonder_mechanics_modifiers.txt')
+    for key in ('giant_dam_project', 'unique_dutch_polders', 'unique_dujiangyan'):
+        ritual = next(row for row in ritual_styles(by_key[key], mechanics) if row['style'] == 2)
+        assert ritual['location_modifier_values']['local_population_capacity'] == 40, key
+        assert contains(modifiers[ritual['location_modifier']], 'local_population_capacity', '40'), key
+
+
+def test_canal_hub_ritual_two_grants_monthly_development(data):
+    wonders, mechanics = data
+    by_key = {wonder['key']: wonder for wonder in wonders}
+    modifiers = source_blocks('common/static_modifiers/tv_engineering_department_wonder_mechanics_modifiers.txt')
+    for key in ('canal_hub_city', 'unique_amsterdam_canal_ring'):
+        ritual = next(row for row in ritual_styles(by_key[key], mechanics) if row['style'] == 2)
+        assert ritual['location_modifier_values']['local_monthly_development'] == 0.01, key
+        assert child(modifiers[ritual['location_modifier']], 'local_monthly_development').value == '0.01', key
+
+
 def test_location_ritual_tooltip_expands_every_granted_modifier_natively(data):
     from scripts_engineering_department.wonder_localization_lib import (
         load_wonder_localization_data, collapse_wonder_localization_data,

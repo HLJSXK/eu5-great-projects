@@ -13,7 +13,7 @@
 - id: 2
   key: triumphal_axis
   concept: tv_wonder_triumphal_axis
-  size: large
+  size: medium
   category: government_category
   pop_type: nobles
   is_unique: false

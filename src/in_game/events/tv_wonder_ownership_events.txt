@@ -144,7 +144,7 @@ tv_engineering_department.8002 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {
@@ -5264,7 +5264,7 @@ tv_engineering_department.8110 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {
@@ -5824,7 +5824,7 @@ tv_engineering_department.8117 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {
@@ -6464,7 +6464,7 @@ tv_engineering_department.8125 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {
@@ -8144,7 +8144,7 @@ tv_engineering_department.8146 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {
@@ -8224,7 +8224,7 @@ tv_engineering_department.8147 = {
 					}
 				}
 			}
-			tv_sell_wonder_materials_600_effect = {
+			tv_sell_wonder_materials_400_effect = {
 				market = scope:tv_wonder_ownership_site.market
 			}
 			scope:tv_wonder_ownership_site = {

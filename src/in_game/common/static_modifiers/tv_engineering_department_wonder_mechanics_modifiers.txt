@@ -1582,7 +1582,7 @@ tv_wonder_giant_dam_project_ritual_2_modifier = {
 
 tv_wonder_giant_dam_project_ritual_2_location_modifier = {
 	game_data = { category = location }
-	local_population_capacity = 10
+	local_population_capacity = 40
 }
 
 tv_wonder_giant_dam_project_ritual_3_modifier = {
@@ -1808,7 +1808,7 @@ tv_wonder_canal_hub_city_ritual_2_modifier = {
 
 tv_wonder_canal_hub_city_ritual_2_location_modifier = {
 	game_data = { category = location }
-	local_monthly_development = 0.005
+	local_monthly_development = 0.01
 }
 
 tv_wonder_canal_hub_city_ritual_3_modifier = {
@@ -5643,7 +5643,7 @@ tv_wonder_unique_amsterdam_canal_ring_ritual_2_modifier = {
 
 tv_wonder_unique_amsterdam_canal_ring_ritual_2_location_modifier = {
 	game_data = { category = location }
-	local_monthly_development = 0.005
+	local_monthly_development = 0.01
 }
 
 tv_wonder_unique_amsterdam_canal_ring_ritual_3_modifier = {
@@ -6695,7 +6695,7 @@ tv_wonder_unique_dutch_polders_ritual_2_modifier = {
 
 tv_wonder_unique_dutch_polders_ritual_2_location_modifier = {
 	game_data = { category = location }
-	local_population_capacity = 10
+	local_population_capacity = 40
 }
 
 tv_wonder_unique_dutch_polders_ritual_3_modifier = {
@@ -8589,7 +8589,7 @@ tv_wonder_unique_dujiangyan_ritual_2_modifier = {
 
 tv_wonder_unique_dujiangyan_ritual_2_location_modifier = {
 	game_data = { category = location }
-	local_population_capacity = 10
+	local_population_capacity = 40
 }
 
 tv_wonder_unique_dujiangyan_ritual_3_modifier = {

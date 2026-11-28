@@ -796,7 +796,7 @@
         direction: humanist
       reward:
         location_modifier:
-          local_population_capacity: 10
+          local_population_capacity: 40
     - style: 3
       societal_value:
         axis: individualism_vs_communalism
@@ -890,7 +890,7 @@
         direction: mercantilism
       reward:
         location_modifier:
-          local_monthly_development: 0.005
+          local_monthly_development: 0.01
     - style: 3
       societal_value:
         axis: aristocracy_vs_plutocracy

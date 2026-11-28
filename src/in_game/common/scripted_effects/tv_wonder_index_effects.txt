@@ -91,7 +91,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 2 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 2 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 2 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 2 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 2 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 2 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 2 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 2 }
@@ -101,7 +101,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 2 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 2 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 2 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 2 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 2 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 2 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 2 value = building_type:tv_wonder_triumphal_axis }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_triumphal_axis }
@@ -2815,7 +2815,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 110 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 110 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 110 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 110 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 110 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 110 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 110 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 110 }
@@ -2825,7 +2825,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 110 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 110 value = 110 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 110 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 110 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 110 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 110 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 110 value = building_type:tv_wonder_unique_forbidden_city }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_unique_forbidden_city }
@@ -3137,7 +3137,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 117 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 117 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 117 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 117 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 117 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 117 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 117 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 117 }
@@ -3147,7 +3147,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 117 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 117 value = 117 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 117 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 117 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 117 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 117 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 117 value = building_type:tv_wonder_unique_versailles_palace }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_unique_versailles_palace }
@@ -3505,7 +3505,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 125 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 125 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 125 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 125 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 125 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 125 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 125 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 125 }
@@ -3515,7 +3515,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 125 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 125 value = 125 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 125 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 125 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 125 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 125 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 125 value = building_type:tv_wonder_unique_isfahan_square }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_unique_isfahan_square }
@@ -4471,7 +4471,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 146 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 146 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 146 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 146 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 146 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 146 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 146 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 146 }
@@ -4481,7 +4481,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 146 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 146 value = 146 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 146 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 146 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 146 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 146 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 146 value = building_type:tv_wonder_unique_winter_palace }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_unique_winter_palace }
@@ -4517,7 +4517,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 147 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_mechanic_id key = 147 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_size key = 147 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 147 value = 3 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_size key = 147 value = 2 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_style_count key = 147 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_style_count key = 147 value = 3 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_display_id key = 147 }
@@ -4527,7 +4527,7 @@ tv_wonder_index_rebuild_global_maps_effect = {
 	remove_from_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 147 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_image_display_id key = 147 value = 147 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_required_progress key = 147 }
-	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 147 value = 300000 }
+	add_to_global_variable_map = { name = tv_wonder_id_to_required_progress key = 147 value = 200000 }
 	remove_from_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 147 }
 	add_to_global_variable_map = { name = tv_wonder_id_to_helper_building_type key = 147 value = building_type:tv_wonder_unique_gyeongbokgung }
 	remove_from_global_variable_map = { name = tv_wonder_intermediate_building_type_to_wonder_id key = building_type:tv_wonder_unique_gyeongbokgung }

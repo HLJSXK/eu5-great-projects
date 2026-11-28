@@ -25,6 +25,24 @@ BUILDINGS = {
 }
 
 
+def test_triumphal_axis_and_its_unique_wonders_are_medium():
+    assert {
+        wonder["key"]: wonder["size"]
+        for wonder in WONDERS
+        if wonder["base_key"] == "triumphal_axis"
+    } == dict.fromkeys(
+        (
+            "triumphal_axis",
+            "unique_forbidden_city",
+            "unique_versailles_palace",
+            "unique_isfahan_square",
+            "unique_winter_palace",
+            "unique_gyeongbokgung",
+        ),
+        "medium",
+    )
+
+
 @pytest.mark.parametrize("wonder", WONDERS, ids=lambda wonder: wonder["key"])
 def test_each_wonder_carrier_consumes_size_based_maintenance(wonder):
     # Unique wonder reward multipliers must not multiply their maintenance.

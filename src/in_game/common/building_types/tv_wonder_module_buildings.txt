@@ -209,7 +209,7 @@ tv_wonder_triumphal_axis_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -244,7 +244,7 @@ tv_wonder_triumphal_axis_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -279,7 +279,7 @@ tv_wonder_triumphal_axis_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -314,7 +314,7 @@ tv_wonder_triumphal_axis_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -349,7 +349,7 @@ tv_wonder_triumphal_axis = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
@@ -11409,7 +11409,7 @@ tv_wonder_unique_forbidden_city_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -11444,7 +11444,7 @@ tv_wonder_unique_forbidden_city_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -11479,7 +11479,7 @@ tv_wonder_unique_forbidden_city_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -11514,7 +11514,7 @@ tv_wonder_unique_forbidden_city_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -11549,7 +11549,7 @@ tv_wonder_unique_forbidden_city = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
@@ -12634,7 +12634,7 @@ tv_wonder_unique_versailles_palace_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -12669,7 +12669,7 @@ tv_wonder_unique_versailles_palace_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -12704,7 +12704,7 @@ tv_wonder_unique_versailles_palace_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -12739,7 +12739,7 @@ tv_wonder_unique_versailles_palace_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -12774,7 +12774,7 @@ tv_wonder_unique_versailles_palace = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
@@ -14034,7 +14034,7 @@ tv_wonder_unique_isfahan_square_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -14069,7 +14069,7 @@ tv_wonder_unique_isfahan_square_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -14104,7 +14104,7 @@ tv_wonder_unique_isfahan_square_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -14139,7 +14139,7 @@ tv_wonder_unique_isfahan_square_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -14174,7 +14174,7 @@ tv_wonder_unique_isfahan_square = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
@@ -17709,7 +17709,7 @@ tv_wonder_unique_winter_palace_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17744,7 +17744,7 @@ tv_wonder_unique_winter_palace_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17779,7 +17779,7 @@ tv_wonder_unique_winter_palace_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17814,7 +17814,7 @@ tv_wonder_unique_winter_palace_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17849,7 +17849,7 @@ tv_wonder_unique_winter_palace = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
@@ -17884,7 +17884,7 @@ tv_wonder_unique_gyeongbokgung_foundation = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17919,7 +17919,7 @@ tv_wonder_unique_gyeongbokgung_body = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17954,7 +17954,7 @@ tv_wonder_unique_gyeongbokgung_function = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -17989,7 +17989,7 @@ tv_wonder_unique_gyeongbokgung_decoration = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_module_large_maintenance
+		tv_wonder_module_medium_maintenance
 	}
 }
 
@@ -18024,7 +18024,7 @@ tv_wonder_unique_gyeongbokgung = {
 	}
 
 	possible_production_methods = {
-		tv_wonder_shell_large_maintenance
+		tv_wonder_shell_medium_maintenance
 	}
 }
 
