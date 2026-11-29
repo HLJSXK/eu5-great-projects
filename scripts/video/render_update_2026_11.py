@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """伟大工程 · 1.4 更新视频 —— 暖纸编辑风 · 逐帧动画渲染器（v3）。
 
-内容依据 docs/video/2026-11_update/ 的分镜与口播稿。
+内容依据 promo_videos/2026-11_update/ 的分镜与口播稿。
 输出三条轨：纯内容（1920x1080 / 30fps / 无音轨）、字幕（SRT）、合成。
 
 v3 相对 v2 的改动：
@@ -35,7 +35,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 W, H, FPS = 1920, 1080, 30
 
 REPO = Path(__file__).resolve().parents[2]
-VIDEO_DIR = REPO / "docs" / "video" / "2026-11_update"
+VIDEO_DIR = REPO / "promo_videos" / "2026-11_update"
 BUILD = VIDEO_DIR / "build"
 OUT = VIDEO_DIR / "out"
 
@@ -471,9 +471,9 @@ def big_line(im, x, y, w, f, color=RED, thick=4):
 
 
 # ---------------------------------------------------------------- 音轨与时间轴
-# v4：音轨由 assets/1030-movie/音频 1_2.wav 做后处理后得到（见 build_audio_chain()），
+# v4：音轨由 promo_videos/2026-11_update/source/音频 1_2.wav 做后处理后得到（见 build_audio_chain()），
 # 长 126.175s。下面所有时间点都来自该音轨的**词级时间戳**，不是估算。
-AUDIO_SRC = "assets/1030-movie/音频 1_2.wav"
+AUDIO_SRC = "promo_videos/2026-11_update/source/音频 1_2.wav"
 AUDIO_WAV = OUT / "great_projects_1.4_audio.wav"
 AUDIO_DUR = 126.175
 
@@ -788,11 +788,11 @@ def s02(t, dur):
 
 
 # --- S04 界面：新版 -------------------------------------------------------
-C01 = "assets/1030-movie/C01.png"
-C02 = "assets/1030-movie/C02.png"
-C03 = "assets/1030-movie/C03.png"
-C04 = "assets/1030-movie/C04.png"
-C05 = "assets/1030-movie/C05.png"
+C01 = "promo_videos/2026-11_update/source/C01.png"
+C02 = "promo_videos/2026-11_update/source/C02.png"
+C03 = "promo_videos/2026-11_update/source/C03.png"
+C04 = "promo_videos/2026-11_update/source/C04.png"
+C05 = "promo_videos/2026-11_update/source/C05.png"
 
 PNL = (568, 288, 987, 772)      # 面板整体（原图坐标 1920x1080）
 ROW = (568, 292, 987, 450)      # 托普卡帕宫那一行

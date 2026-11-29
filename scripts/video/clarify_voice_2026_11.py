@@ -11,9 +11,9 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "docs/video/2026-11_update/out"
+OUT = ROOT / "promo_videos/2026-11_update/out"
 TRIAL = OUT / "voice_clarity_trial"
-SOURCE = ROOT / "assets/1030-movie/音频 1_2.wav"
+SOURCE = ROOT / "promo_videos/2026-11_update/source/音频 1_2.wav"
 CURRENT = OUT / "great_projects_1.4_audio.wav"
 # Deliberately omit the previous serial denoisers and de-esser: their attenuation
 # can remove consonant detail. These filters cannot change s/sh or z/zh phonemes.

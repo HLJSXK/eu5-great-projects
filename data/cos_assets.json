@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "provider": "tencent-cos",
+  "bucket": "eu5-modding-assets-1300742092",
+  "region": "ap-guangzhou",
+  "prefix": "eu5-great-projects",
+  "credential_env_vars": {
+    "secret_id": "TENCENT_COS_SECRET_ID",
+    "secret_key": "TENCENT_COS_SECRET_KEY"
+  },
+  "scopes": {
+    "generated_wonders": {
+      "local_dir": "assets/generated_wonders",
+      "remote_prefix": "assets/generated_wonders",
+      "default_sync": true,
+      "description": "Source wonder illustrations used for DDS generation and atlas WebP export."
+    },
+    "historical": {
+      "local_dir": "assets/historical",
+      "remote_prefix": "assets/historical",
+      "default_sync": true,
+      "description": "Historical wonder reference artwork, processed batches, and review files."
+    },
+    "generated_icons": {
+      "local_dir": "assets/generated_icons",
+      "remote_prefix": "assets/generated_icons",
+      "default_sync": true,
+      "description": "Icon preview PNGs and style reference assets."
+    },
+    "workshop": {
+      "local_dir": "assets/workshop",
+      "remote_prefix": "assets/workshop",
+      "default_sync": true,
+      "description": "Steam Workshop preview and cover artwork."
+    },
+    "cover": {
+      "local_dir": "assets/cover",
+      "remote_prefix": "assets/cover",
+      "default_sync": true,
+      "description": "Project cover artwork."
+    },
+    "archives": {
+      "local_dir": "assets/archives",
+      "remote_prefix": "archives",
+      "default_sync": false,
+      "description": "Historical style archive zips (cold retention; opt-in via --scope archives)."
+    }
+  }
+}

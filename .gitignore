@@ -75,3 +75,14 @@ generate_dds_icon.local.json
 
 # Local Workshop uploader, item IDs, run configs and logs
 /.workshop/
+
+# Maintainer-private production assets synced via Tencent COS (see data/cos_assets.json)
+/assets/generated_wonders/
+/assets/historical/
+/assets/generated_icons/
+/assets/workshop/
+/assets/cover/
+/assets/archives/
+
+# Local-only promotional videos and render workspaces (not tracked in Git or COS)
+/promo_videos/

@@ -44,7 +44,8 @@ Runtime dependencies remain Community Mod Framework 2.x and Construction Manager
 | `great_projects_editor_web/` | Independent editor, port 8763 |
 | `unique_wonders_site/` | Atlas source and checked-in site output |
 | `ai_gui_assessment/` | Offline GUI previews, fixtures and mockups |
-| `assets/` | Original images, processed assets and historical image archives |
+| `assets/` | Minimal tracked generator inputs (`assets/icons/`); heavy production artwork and cold archives are synced via private Tencent COS ([guide](docs/guides/Assets_and_COS_Sync.md)) |
+| `promo_videos/` | Local-only promotional video inputs and render outputs (ignored by Git, not uploaded to COS) |
 | `docs/` | Design, technical, knowledge and marketing documentation |
 | `docs/archive/` | Pre-split editor documentation and repository extraction evidence |
 | `tests/` | Python and Node regression tests |
@@ -55,9 +56,10 @@ Run `python scripts/error_log_filter.py` for the shared log filter, configured b
 relative to the repository root. Private `*.local.json` image settings remain at
 the root and are ignored by Git.
 
-`build/`, `tmp/`, Python caches and test caches are disposable local outputs.
-Keep `.eu5-base`, `.editor_state/`, private settings, source images and historical
-asset archives. The checked-in `unique_wonders_site/dist/` is part of the atlas.
+`build/`, `tmp/`, `.tmp/`, Python caches and test caches are disposable local outputs.
+Keep `.eu5-base`, `.editor_state/`, private settings and local `promo_videos/`.
+Source artwork and historical archive zips (`assets/archives/`) are managed in private Tencent COS via `scripts/sync_cos_assets.py` and `data/cos_assets.json`; see [Assets & COS Sync](docs/guides/Assets_and_COS_Sync.md) for restore commands.
+The checked-in `unique_wonders_site/dist/` is part of the atlas.
 
 See [CLAUDE.md](CLAUDE.md) and the [archive index](docs/archive/README.md) for the
 extraction handoff and final audit.
