@@ -43,7 +43,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_sacred_mountain",
-      "image_path": "images/wonders/tv_wonder_sacred_mountain.png",
+      "image_path": "images/wonders/tv_wonder_sacred_mountain.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -572,10 +572,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -590,7 +590,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_triumphal_axis",
-      "image_path": "images/wonders/tv_wonder_triumphal_axis.png",
+      "image_path": "images/wonders/tv_wonder_triumphal_axis.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -1130,7 +1130,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_port",
-      "image_path": "images/wonders/tv_wonder_great_port.png",
+      "image_path": "images/wonders/tv_wonder_great_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -1159,7 +1159,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.1,
+              "value": 0.2,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -1169,22 +1169,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.05,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -1603,12 +1587,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -1659,7 +1643,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_necropolis",
-      "image_path": "images/wonders/tv_wonder_giant_necropolis.png",
+      "image_path": "images/wonders/tv_wonder_giant_necropolis.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -2204,7 +2188,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_lighthouse",
-      "image_path": "images/wonders/tv_wonder_great_lighthouse.png",
+      "image_path": "images/wonders/tv_wonder_great_lighthouse.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -2733,7 +2717,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_hydraulic_workshop",
-      "image_path": "images/wonders/tv_wonder_hydraulic_workshop.png",
+      "image_path": "images/wonders/tv_wonder_hydraulic_workshop.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -3267,7 +3251,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_mining_city",
-      "image_path": "images/wonders/tv_wonder_mining_city.png",
+      "image_path": "images/wonders/tv_wonder_mining_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -3802,12 +3786,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -3858,7 +3842,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_observatory",
-      "image_path": "images/wonders/tv_wonder_giant_observatory.png",
+      "image_path": "images/wonders/tv_wonder_giant_observatory.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -4409,7 +4393,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_palace_of_nations",
-      "image_path": "images/wonders/tv_wonder_palace_of_nations.png",
+      "image_path": "images/wonders/tv_wonder_palace_of_nations.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -4937,7 +4921,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_university_city",
-      "image_path": "images/wonders/tv_wonder_university_city.png",
+      "image_path": "images/wonders/tv_wonder_university_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -5467,7 +5451,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_sky_dome_grand_temple",
-      "image_path": "images/wonders/tv_wonder_sky_dome_grand_temple.png",
+      "image_path": "images/wonders/tv_wonder_sky_dome_grand_temple.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -5976,7 +5960,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_tower_temple",
-      "image_path": "images/wonders/tv_wonder_giant_tower_temple.png",
+      "image_path": "images/wonders/tv_wonder_giant_tower_temple.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -6494,7 +6478,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_river_extension",
-      "image_path": "images/wonders/tv_wonder_river_extension.png",
+      "image_path": "images/wonders/tv_wonder_river_extension.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -7033,7 +7017,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_national_shipyard",
-      "image_path": "images/wonders/tv_wonder_national_shipyard.png",
+      "image_path": "images/wonders/tv_wonder_national_shipyard.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -7577,7 +7561,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_star_fortress_city",
-      "image_path": "images/wonders/tv_wonder_star_fortress_city.png",
+      "image_path": "images/wonders/tv_wonder_star_fortress_city.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -8111,7 +8095,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_wall",
-      "image_path": "images/wonders/tv_wonder_great_wall.png",
+      "image_path": "images/wonders/tv_wonder_great_wall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -8668,7 +8652,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_armory",
-      "image_path": "images/wonders/tv_wonder_giant_armory.png",
+      "image_path": "images/wonders/tv_wonder_giant_armory.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -9214,7 +9198,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_library_of_nation",
-      "image_path": "images/wonders/tv_wonder_library_of_nation.png",
+      "image_path": "images/wonders/tv_wonder_library_of_nation.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -9711,7 +9695,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_large_canal_system",
-      "image_path": "images/wonders/tv_wonder_large_canal_system.png",
+      "image_path": "images/wonders/tv_wonder_large_canal_system.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -10275,7 +10259,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_mountain_terrace_network",
-      "image_path": "images/wonders/tv_wonder_mountain_terrace_network.png",
+      "image_path": "images/wonders/tv_wonder_mountain_terrace_network.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -10827,7 +10811,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_dam_project",
-      "image_path": "images/wonders/tv_wonder_giant_dam_project.png",
+      "image_path": "images/wonders/tv_wonder_giant_dam_project.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -11177,7 +11161,7 @@
           "rows": [
             {
               "key": "local_population_capacity",
-              "value": 10,
+              "value": 40,
               "label": {
                 "en": "Local Population Capacity",
                 "zh": "本地人口容量"
@@ -11376,7 +11360,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_royal_granary_system",
-      "image_path": "images/wonders/tv_wonder_royal_granary_system.png",
+      "image_path": "images/wonders/tv_wonder_royal_granary_system.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -11893,7 +11877,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_imperial_post_road_network",
-      "image_path": "images/wonders/tv_wonder_imperial_post_road_network.png",
+      "image_path": "images/wonders/tv_wonder_imperial_post_road_network.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -12427,7 +12411,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_canal_hub_city",
-      "image_path": "images/wonders/tv_wonder_canal_hub_city.png",
+      "image_path": "images/wonders/tv_wonder_canal_hub_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -12486,15 +12470,15 @@
           },
           "rows": [
             {
-              "key": "local_trade_center_power",
-              "value": 0.05,
+              "key": "local_build_new_buildings_efficiency",
+              "value": 0.1,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "New Buildings Construction Efficiency",
+                "zh": "新建筑建造效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
+                "en": "This impacts how efficiently we can construct new Buildings in this Location, reducing their Gold cost.",
+                "zh": "影响在该地点建造新建筑的效率，降低其Gold花费。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -12788,7 +12772,7 @@
           "rows": [
             {
               "key": "local_monthly_development",
-              "value": 0.005,
+              "value": 0.01,
               "label": {
                 "en": "Local Monthly Development",
                 "zh": "本地每月发展度"
@@ -12987,7 +12971,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_frontier_colonization_belt",
-      "image_path": "images/wonders/tv_wonder_frontier_colonization_belt.png",
+      "image_path": "images/wonders/tv_wonder_frontier_colonization_belt.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -13533,7 +13517,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_coastal_beacon_network",
-      "image_path": "images/wonders/tv_wonder_coastal_beacon_network.png",
+      "image_path": "images/wonders/tv_wonder_coastal_beacon_network.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -14062,7 +14046,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_knightly_fortress_order",
-      "image_path": "images/wonders/tv_wonder_knightly_fortress_order.png",
+      "image_path": "images/wonders/tv_wonder_knightly_fortress_order.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -14612,7 +14596,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_war_college_system",
-      "image_path": "images/wonders/tv_wonder_war_college_system.png",
+      "image_path": "images/wonders/tv_wonder_war_college_system.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -15126,7 +15110,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_clock_bell_system",
-      "image_path": "images/wonders/tv_wonder_great_clock_bell_system.png",
+      "image_path": "images/wonders/tv_wonder_great_clock_bell_system.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -15640,7 +15624,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_royal_art_district",
-      "image_path": "images/wonders/tv_wonder_royal_art_district.png",
+      "image_path": "images/wonders/tv_wonder_royal_art_district.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -16196,7 +16180,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_grand_theater_festival_district",
-      "image_path": "images/wonders/tv_wonder_grand_theater_festival_district.png",
+      "image_path": "images/wonders/tv_wonder_grand_theater_festival_district.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -16752,7 +16736,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_world_embassy_quarter",
-      "image_path": "images/wonders/tv_wonder_world_embassy_quarter.png",
+      "image_path": "images/wonders/tv_wonder_world_embassy_quarter.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -17260,7 +17244,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_law_code_stele_project",
-      "image_path": "images/wonders/tv_wonder_law_code_stele_project.png",
+      "image_path": "images/wonders/tv_wonder_law_code_stele_project.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -17746,7 +17730,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_world_market",
-      "image_path": "images/wonders/tv_wonder_world_market.png",
+      "image_path": "images/wonders/tv_wonder_world_market.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -17784,53 +17768,6 @@
       ],
       "effects": [
         {
-          "id": "final_local",
-          "title": {
-            "en": "Inherited final local effects",
-            "zh": "继承的最终建筑本地效果"
-          },
-          "scope": "local",
-          "value_label": {
-            "en": "Value",
-            "zh": "数值"
-          },
-          "rows": [
-            {
-              "key": "local_trade_center_power",
-              "value": 0.05,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_migration_attraction",
-              "value": 1,
-              "label": {
-                "en": "Migration Attraction",
-                "zh": "移民吸引力"
-              },
-              "description": {
-                "en": "This impacts if Pops want Migrate to this Location or away from it.",
-                "zh": "影响人口是否愿意Migrate到该地点或离开那里。"
-              },
-              "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            }
-          ],
-          "meta": {}
-        },
-        {
           "id": "base_modifiers",
           "title": {
             "en": "Per-level country effects",
@@ -17843,15 +17780,15 @@
           },
           "rows": [
             {
-              "key": "global_trade_center_power",
-              "value": 0.05,
+              "key": "selling_efficiency",
+              "value": 0.0125,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "Selling Efficiency",
+                "zh": "出售效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction that our Markets have on Locations.",
-                "zh": "影响我们的Markets对地点的Market Attraction。"
+                "en": "This increases the profit margin on a Trade, applied to the difference between what you pay for Goods and what you sell them for in the target Market. It only benefits profitable trades.",
+                "zh": "这会增加Trade的利润，适用于你在目标Market购买Goods的价格与销售价格之间的差额。仅对有利可图的贸易产生影响。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -18328,7 +18265,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_royal_mint_system",
-      "image_path": "images/wonders/tv_wonder_royal_mint_system.png",
+      "image_path": "images/wonders/tv_wonder_royal_mint_system.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -18814,12 +18751,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -18870,7 +18807,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_guild_alliance",
-      "image_path": "images/wonders/tv_wonder_guild_alliance.png",
+      "image_path": "images/wonders/tv_wonder_guild_alliance.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -19400,7 +19337,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_maritime_trade_station_network",
-      "image_path": "images/wonders/tv_wonder_maritime_trade_station_network.png",
+      "image_path": "images/wonders/tv_wonder_maritime_trade_station_network.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -19945,7 +19882,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_giant_workshop_complex",
-      "image_path": "images/wonders/tv_wonder_giant_workshop_complex.png",
+      "image_path": "images/wonders/tv_wonder_giant_workshop_complex.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -20403,12 +20340,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -20459,7 +20396,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_world_monument_group",
-      "image_path": "images/wonders/tv_wonder_world_monument_group.png",
+      "image_path": "images/wonders/tv_wonder_world_monument_group.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -21020,7 +20957,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_city_expansion_project",
-      "image_path": "images/wonders/tv_wonder_city_expansion_project.png",
+      "image_path": "images/wonders/tv_wonder_city_expansion_project.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -21561,7 +21498,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_megalithic_circle",
-      "image_path": "images/wonders/tv_wonder_megalithic_circle.png",
+      "image_path": "images/wonders/tv_wonder_megalithic_circle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -22063,7 +22000,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_grand_cathedral",
-      "image_path": "images/wonders/tv_wonder_grand_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_grand_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -22549,7 +22486,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_monastery",
-      "image_path": "images/wonders/tv_wonder_great_monastery.png",
+      "image_path": "images/wonders/tv_wonder_great_monastery.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -23083,7 +23020,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_city_great_tower",
-      "image_path": "images/wonders/tv_wonder_city_great_tower.png",
+      "image_path": "images/wonders/tv_wonder_city_great_tower.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -23629,7 +23566,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_sculpture_group",
-      "image_path": "images/wonders/tv_wonder_great_sculpture_group.png",
+      "image_path": "images/wonders/tv_wonder_great_sculpture_group.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -24165,7 +24102,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_coastal_defense_cannon",
-      "image_path": "images/wonders/tv_wonder_coastal_defense_cannon.png",
+      "image_path": "images/wonders/tv_wonder_coastal_defense_cannon.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -24694,7 +24631,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_naval_school",
-      "image_path": "images/wonders/tv_wonder_naval_school.png",
+      "image_path": "images/wonders/tv_wonder_naval_school.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -25191,7 +25128,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_colonial_trade_company",
-      "image_path": "images/wonders/tv_wonder_colonial_trade_company.png",
+      "image_path": "images/wonders/tv_wonder_colonial_trade_company.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -25706,12 +25643,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -25762,7 +25699,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_great_assembly_hall",
-      "image_path": "images/wonders/tv_wonder_great_assembly_hall.png",
+      "image_path": "images/wonders/tv_wonder_great_assembly_hall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -26286,7 +26223,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_mobile_fortress",
-      "image_path": "images/wonders/tv_wonder_mobile_fortress.png",
+      "image_path": "images/wonders/tv_wonder_mobile_fortress.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -26832,7 +26769,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_ancient_city_ruins",
-      "image_path": "images/wonders/tv_wonder_ancient_city_ruins.png",
+      "image_path": "images/wonders/tv_wonder_ancient_city_ruins.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -27349,7 +27286,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_summer_palace",
-      "image_path": "images/wonders/tv_wonder_summer_palace.png",
+      "image_path": "images/wonders/tv_wonder_summer_palace.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -27867,7 +27804,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_national_bank",
-      "image_path": "images/wonders/tv_wonder_national_bank.png",
+      "image_path": "images/wonders/tv_wonder_national_bank.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -27918,7 +27855,7 @@
           "rows": [
             {
               "key": "tax_income_efficiency",
-              "value": 0.05,
+              "value": 0.025,
               "label": {
                 "en": "Tax Efficiency",
                 "zh": "税收效率"
@@ -28402,7 +28339,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_pirate_port",
-      "image_path": "images/wonders/tv_wonder_pirate_port.png",
+      "image_path": "images/wonders/tv_wonder_pirate_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -28931,7 +28868,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_grand_garden_complex",
-      "image_path": "images/wonders/tv_wonder_grand_garden_complex.png",
+      "image_path": "images/wonders/tv_wonder_grand_garden_complex.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -29471,7 +29408,7 @@
       "centroid": null,
       "bbox": null,
       "image": "tv_wonder_state_examination_complex",
-      "image_path": "images/wonders/tv_wonder_state_examination_complex.png",
+      "image_path": "images/wonders/tv_wonder_state_examination_complex.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -29987,7 +29924,7 @@
         3115
       ],
       "image": "tv_wonder_unique_pharos_lighthouse",
-      "image_path": "images/wonders/tv_wonder_unique_pharos_lighthouse.png",
+      "image_path": "images/wonders/tv_wonder_unique_pharos_lighthouse.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -30524,7 +30461,7 @@
         2493
       ],
       "image": "tv_wonder_unique_hagia_sophia",
-      "image_path": "images/wonders/tv_wonder_unique_hagia_sophia.png",
+      "image_path": "images/wonders/tv_wonder_unique_hagia_sophia.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -31041,7 +30978,7 @@
         3067
       ],
       "image": "tv_wonder_unique_dome_of_the_rock",
-      "image_path": "images/wonders/tv_wonder_unique_dome_of_the_rock.png",
+      "image_path": "images/wonders/tv_wonder_unique_dome_of_the_rock.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -31558,7 +31495,7 @@
         4115
       ],
       "image": "tv_wonder_unique_angkor_wat",
-      "image_path": "images/wonders/tv_wonder_unique_angkor_wat.png",
+      "image_path": "images/wonders/tv_wonder_unique_angkor_wat.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -32084,7 +32021,7 @@
         3189
       ],
       "image": "tv_wonder_unique_potala_palace",
-      "image_path": "images/wonders/tv_wonder_unique_potala_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_potala_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -32639,7 +32576,7 @@
         2746
       ],
       "image": "tv_wonder_unique_alhambra",
-      "image_path": "images/wonders/tv_wonder_unique_alhambra.png",
+      "image_path": "images/wonders/tv_wonder_unique_alhambra.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -33175,7 +33112,7 @@
         5582
       ],
       "image": "tv_wonder_unique_machu_picchu",
-      "image_path": "images/wonders/tv_wonder_unique_machu_picchu.png",
+      "image_path": "images/wonders/tv_wonder_unique_machu_picchu.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -33730,7 +33667,7 @@
         2873
       ],
       "image": "tv_wonder_unique_himeji_castle",
-      "image_path": "images/wonders/tv_wonder_unique_himeji_castle.png",
+      "image_path": "images/wonders/tv_wonder_unique_himeji_castle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -34272,7 +34209,7 @@
         3347
       ],
       "image": "tv_wonder_unique_taj_mahal",
-      "image_path": "images/wonders/tv_wonder_unique_taj_mahal.png",
+      "image_path": "images/wonders/tv_wonder_unique_taj_mahal.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -34799,10 +34736,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -34825,7 +34762,7 @@
         2568
       ],
       "image": "tv_wonder_unique_forbidden_city",
-      "image_path": "images/wonders/tv_wonder_unique_forbidden_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_forbidden_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -35373,7 +35310,7 @@
         2493
       ],
       "image": "tv_wonder_unique_topkapi_palace",
-      "image_path": "images/wonders/tv_wonder_unique_topkapi_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_topkapi_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -35909,7 +35846,7 @@
         2456
       ],
       "image": "tv_wonder_unique_st_peters_basilica",
-      "image_path": "images/wonders/tv_wonder_unique_st_peters_basilica.png",
+      "image_path": "images/wonders/tv_wonder_unique_st_peters_basilica.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -36426,7 +36363,7 @@
         4201
       ],
       "image": "tv_wonder_unique_lalibela_churches",
-      "image_path": "images/wonders/tv_wonder_unique_lalibela_churches.png",
+      "image_path": "images/wonders/tv_wonder_unique_lalibela_churches.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -36981,7 +36918,7 @@
         2220
       ],
       "image": "tv_wonder_unique_venetian_arsenal",
-      "image_path": "images/wonders/tv_wonder_unique_venetian_arsenal.png",
+      "image_path": "images/wonders/tv_wonder_unique_venetian_arsenal.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -37533,7 +37470,7 @@
         4729
       ],
       "image": "tv_wonder_unique_malacca_port",
-      "image_path": "images/wonders/tv_wonder_unique_malacca_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_malacca_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -37562,7 +37499,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.2,
+              "value": 0.4,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -37572,22 +37509,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -38006,12 +37927,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -38070,7 +37991,7 @@
         3249
       ],
       "image": "tv_wonder_unique_red_fort_delhi",
-      "image_path": "images/wonders/tv_wonder_unique_red_fort_delhi.png",
+      "image_path": "images/wonders/tv_wonder_unique_red_fort_delhi.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -38586,10 +38507,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -38612,7 +38533,7 @@
         1993
       ],
       "image": "tv_wonder_unique_versailles_palace",
-      "image_path": "images/wonders/tv_wonder_unique_versailles_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_versailles_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -39160,7 +39081,7 @@
         3782
       ],
       "image": "tv_wonder_unique_tenochtitlan_causeways",
-      "image_path": "images/wonders/tv_wonder_unique_tenochtitlan_causeways.png",
+      "image_path": "images/wonders/tv_wonder_unique_tenochtitlan_causeways.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -39707,7 +39628,7 @@
         1761
       ],
       "image": "tv_wonder_unique_amsterdam_canal_ring",
-      "image_path": "images/wonders/tv_wonder_unique_amsterdam_canal_ring.png",
+      "image_path": "images/wonders/tv_wonder_unique_amsterdam_canal_ring.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -39766,15 +39687,15 @@
           },
           "rows": [
             {
-              "key": "local_trade_center_power",
-              "value": 0.1,
+              "key": "local_build_new_buildings_efficiency",
+              "value": 0.2,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "New Buildings Construction Efficiency",
+                "zh": "新建筑建造效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
+                "en": "This impacts how efficiently we can construct new Buildings in this Location, reducing their Gold cost.",
+                "zh": "影响在该地点建造新建筑的效率，降低其Gold花费。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -40068,7 +39989,7 @@
           "rows": [
             {
               "key": "local_monthly_development",
-              "value": 0.005,
+              "value": 0.01,
               "label": {
                 "en": "Local Monthly Development",
                 "zh": "本地每月发展度"
@@ -40275,7 +40196,7 @@
         3679
       ],
       "image": "tv_wonder_unique_mecca_haram_expansion",
-      "image_path": "images/wonders/tv_wonder_unique_mecca_haram_expansion.png",
+      "image_path": "images/wonders/tv_wonder_unique_mecca_haram_expansion.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -40792,7 +40713,7 @@
         2788
       ],
       "image": "tv_wonder_unique_ming_great_wall",
-      "image_path": "images/wonders/tv_wonder_unique_ming_great_wall.png",
+      "image_path": "images/wonders/tv_wonder_unique_ming_great_wall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -41357,7 +41278,7 @@
         2276
       ],
       "image": "tv_wonder_unique_bank_of_saint_george",
-      "image_path": "images/wonders/tv_wonder_unique_bank_of_saint_george.png",
+      "image_path": "images/wonders/tv_wonder_unique_bank_of_saint_george.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -41408,7 +41329,7 @@
           "rows": [
             {
               "key": "tax_income_efficiency",
-              "value": 0.1,
+              "value": 0.05,
               "label": {
                 "en": "Tax Efficiency",
                 "zh": "税收效率"
@@ -41900,7 +41821,7 @@
         2635
       ],
       "image": "tv_wonder_unique_cahokia_mounds",
-      "image_path": "images/wonders/tv_wonder_unique_cahokia_mounds.png",
+      "image_path": "images/wonders/tv_wonder_unique_cahokia_mounds.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -42469,7 +42390,7 @@
         5981
       ],
       "image": "tv_wonder_unique_great_zimbabwe",
-      "image_path": "images/wonders/tv_wonder_unique_great_zimbabwe.png",
+      "image_path": "images/wonders/tv_wonder_unique_great_zimbabwe.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -42507,53 +42428,6 @@
       ],
       "effects": [
         {
-          "id": "final_local",
-          "title": {
-            "en": "Inherited final local effects",
-            "zh": "继承的最终建筑本地效果"
-          },
-          "scope": "local",
-          "value_label": {
-            "en": "Value",
-            "zh": "数值"
-          },
-          "rows": [
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_migration_attraction",
-              "value": 2,
-              "label": {
-                "en": "Migration Attraction",
-                "zh": "移民吸引力"
-              },
-              "description": {
-                "en": "This impacts if Pops want Migrate to this Location or away from it.",
-                "zh": "影响人口是否愿意Migrate到该地点或离开那里。"
-              },
-              "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            }
-          ],
-          "meta": {}
-        },
-        {
           "id": "base_modifiers",
           "title": {
             "en": "Per-level country effects",
@@ -42566,15 +42440,15 @@
           },
           "rows": [
             {
-              "key": "global_trade_center_power",
-              "value": 0.1,
+              "key": "selling_efficiency",
+              "value": 0.025,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "Selling Efficiency",
+                "zh": "出售效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction that our Markets have on Locations.",
-                "zh": "影响我们的Markets对地点的Market Attraction。"
+                "en": "This increases the profit margin on a Trade, applied to the difference between what you pay for Goods and what you sell them for in the target Market. It only benefits profitable trades.",
+                "zh": "这会增加Trade的利润，适用于你在目标Market购买Goods的价格与销售价格之间的差额。仅对有利可图的贸易产生影响。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -43033,10 +42907,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -43059,7 +42933,7 @@
         3015
       ],
       "image": "tv_wonder_unique_isfahan_square",
-      "image_path": "images/wonders/tv_wonder_unique_isfahan_square.png",
+      "image_path": "images/wonders/tv_wonder_unique_isfahan_square.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -43607,7 +43481,7 @@
         2976
       ],
       "image": "tv_wonder_unique_grand_canal",
-      "image_path": "images/wonders/tv_wonder_unique_grand_canal.png",
+      "image_path": "images/wonders/tv_wonder_unique_grand_canal.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -44179,7 +44053,7 @@
         5582
       ],
       "image": "tv_wonder_unique_inca_royal_road",
-      "image_path": "images/wonders/tv_wonder_unique_inca_royal_road.png",
+      "image_path": "images/wonders/tv_wonder_unique_inca_royal_road.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -44721,7 +44595,7 @@
         2456
       ],
       "image": "tv_wonder_unique_roman_aqueducts",
-      "image_path": "images/wonders/tv_wonder_unique_roman_aqueducts.png",
+      "image_path": "images/wonders/tv_wonder_unique_roman_aqueducts.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -45263,7 +45137,7 @@
         3170
       ],
       "image": "tv_wonder_unique_suez_ancient_canal",
-      "image_path": "images/wonders/tv_wonder_unique_suez_ancient_canal.png",
+      "image_path": "images/wonders/tv_wonder_unique_suez_ancient_canal.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -45835,7 +45709,7 @@
         1529
       ],
       "image": "tv_wonder_unique_kremlin",
-      "image_path": "images/wonders/tv_wonder_unique_kremlin.png",
+      "image_path": "images/wonders/tv_wonder_unique_kremlin.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -46377,7 +46251,7 @@
         3755
       ],
       "image": "tv_wonder_unique_teotihuacan",
-      "image_path": "images/wonders/tv_wonder_unique_teotihuacan.png",
+      "image_path": "images/wonders/tv_wonder_unique_teotihuacan.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -46946,7 +46820,7 @@
         4115
       ],
       "image": "tv_wonder_unique_angkor_hydraulic_system",
-      "image_path": "images/wonders/tv_wonder_unique_angkor_hydraulic_system.png",
+      "image_path": "images/wonders/tv_wonder_unique_angkor_hydraulic_system.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -47488,7 +47362,7 @@
         1761
       ],
       "image": "tv_wonder_unique_dutch_polders",
-      "image_path": "images/wonders/tv_wonder_unique_dutch_polders.png",
+      "image_path": "images/wonders/tv_wonder_unique_dutch_polders.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -47838,7 +47712,7 @@
           "rows": [
             {
               "key": "local_population_capacity",
-              "value": 10,
+              "value": 40,
               "label": {
                 "en": "Local Population Capacity",
                 "zh": "本地人口容量"
@@ -48045,7 +47919,7 @@
         5582
       ],
       "image": "tv_wonder_unique_machu_picchu_terraces",
-      "image_path": "images/wonders/tv_wonder_unique_machu_picchu_terraces.png",
+      "image_path": "images/wonders/tv_wonder_unique_machu_picchu_terraces.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -48605,7 +48479,7 @@
         1856
       ],
       "image": "tv_wonder_unique_british_navy_dockyards",
-      "image_path": "images/wonders/tv_wonder_unique_british_navy_dockyards.png",
+      "image_path": "images/wonders/tv_wonder_unique_british_navy_dockyards.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -49157,7 +49031,7 @@
         2742
       ],
       "image": "tv_wonder_unique_spanish_silver_fleet",
-      "image_path": "images/wonders/tv_wonder_unique_spanish_silver_fleet.png",
+      "image_path": "images/wonders/tv_wonder_unique_spanish_silver_fleet.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -49710,7 +49584,7 @@
         3679
       ],
       "image": "tv_wonder_unique_ottoman_hajj_road",
-      "image_path": "images/wonders/tv_wonder_unique_ottoman_hajj_road.png",
+      "image_path": "images/wonders/tv_wonder_unique_ottoman_hajj_road.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -50252,7 +50126,7 @@
         2886
       ],
       "image": "tv_wonder_unique_persian_qanat",
-      "image_path": "images/wonders/tv_wonder_unique_persian_qanat.png",
+      "image_path": "images/wonders/tv_wonder_unique_persian_qanat.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -50794,7 +50668,7 @@
         3057
       ],
       "image": "tv_wonder_unique_longjiang_shipyard",
-      "image_path": "images/wonders/tv_wonder_unique_longjiang_shipyard.png",
+      "image_path": "images/wonders/tv_wonder_unique_longjiang_shipyard.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -51346,7 +51220,7 @@
         3067
       ],
       "image": "tv_wonder_unique_jerusalem_holy_city",
-      "image_path": "images/wonders/tv_wonder_unique_jerusalem_holy_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_jerusalem_holy_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -51915,7 +51789,7 @@
         1827
       ],
       "image": "tv_wonder_unique_stonehenge",
-      "image_path": "images/wonders/tv_wonder_unique_stonehenge.png",
+      "image_path": "images/wonders/tv_wonder_unique_stonehenge.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -52425,7 +52299,7 @@
         1814
       ],
       "image": "tv_wonder_unique_tower_of_london",
-      "image_path": "images/wonders/tv_wonder_unique_tower_of_london.png",
+      "image_path": "images/wonders/tv_wonder_unique_tower_of_london.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -52967,7 +52841,7 @@
         1993
       ],
       "image": "tv_wonder_unique_notre_dame_de_paris",
-      "image_path": "images/wonders/tv_wonder_unique_notre_dame_de_paris.png",
+      "image_path": "images/wonders/tv_wonder_unique_notre_dame_de_paris.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -53461,7 +53335,7 @@
         1529
       ],
       "image": "tv_wonder_unique_st_basils_cathedral",
-      "image_path": "images/wonders/tv_wonder_unique_st_basils_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_unique_st_basils_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -53955,7 +53829,7 @@
         1506
       ],
       "image": "tv_wonder_unique_trinity_lavra",
-      "image_path": "images/wonders/tv_wonder_unique_trinity_lavra.png",
+      "image_path": "images/wonders/tv_wonder_unique_trinity_lavra.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -54471,10 +54345,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -54497,7 +54371,7 @@
         1227
       ],
       "image": "tv_wonder_unique_winter_palace",
-      "image_path": "images/wonders/tv_wonder_unique_winter_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_winter_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -55019,10 +54893,10 @@
         "en": "Triumphal Axis",
         "zh": "凯旋轴线"
       },
-      "size": "large",
+      "size": "medium",
       "size_label": {
-        "en": "Large",
-        "zh": "大型"
+        "en": "Medium",
+        "zh": "中型"
       },
       "category": "government_category",
       "category_label": {
@@ -55045,7 +54919,7 @@
         2712
       ],
       "image": "tv_wonder_unique_gyeongbokgung",
-      "image_path": "images/wonders/tv_wonder_unique_gyeongbokgung.png",
+      "image_path": "images/wonders/tv_wonder_unique_gyeongbokgung.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -55593,7 +55467,7 @@
         2351
       ],
       "image": "tv_wonder_unique_changbai_mountain_altar",
-      "image_path": "images/wonders/tv_wonder_unique_changbai_mountain_altar.png",
+      "image_path": "images/wonders/tv_wonder_unique_changbai_mountain_altar.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -56148,7 +56022,7 @@
         2281
       ],
       "image": "tv_wonder_unique_belgrade_fortress",
-      "image_path": "images/wonders/tv_wonder_unique_belgrade_fortress.png",
+      "image_path": "images/wonders/tv_wonder_unique_belgrade_fortress.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -56690,7 +56564,7 @@
         2583
       ],
       "image": "tv_wonder_unique_meteora_monasteries",
-      "image_path": "images/wonders/tv_wonder_unique_meteora_monasteries.png",
+      "image_path": "images/wonders/tv_wonder_unique_meteora_monasteries.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -57232,7 +57106,7 @@
         2634
       ],
       "image": "tv_wonder_unique_belem_tower",
-      "image_path": "images/wonders/tv_wonder_unique_belem_tower.png",
+      "image_path": "images/wonders/tv_wonder_unique_belem_tower.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -57786,7 +57660,7 @@
         2579
       ],
       "image": "tv_wonder_unique_iberian_inquisition",
-      "image_path": "images/wonders/tv_wonder_unique_iberian_inquisition.png",
+      "image_path": "images/wonders/tv_wonder_unique_iberian_inquisition.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -58328,7 +58202,7 @@
         2342
       ],
       "image": "tv_wonder_unique_santa_maria_del_fiore",
-      "image_path": "images/wonders/tv_wonder_unique_santa_maria_del_fiore.png",
+      "image_path": "images/wonders/tv_wonder_unique_santa_maria_del_fiore.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -58822,7 +58696,7 @@
         2334
       ],
       "image": "tv_wonder_unique_leaning_tower_of_pisa",
-      "image_path": "images/wonders/tv_wonder_unique_leaning_tower_of_pisa.png",
+      "image_path": "images/wonders/tv_wonder_unique_leaning_tower_of_pisa.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -59376,7 +59250,7 @@
         2217
       ],
       "image": "tv_wonder_unique_milan_cathedral",
-      "image_path": "images/wonders/tv_wonder_unique_milan_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_unique_milan_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -59870,7 +59744,7 @@
         2456
       ],
       "image": "tv_wonder_unique_vatican_archives",
-      "image_path": "images/wonders/tv_wonder_unique_vatican_archives.png",
+      "image_path": "images/wonders/tv_wonder_unique_vatican_archives.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -60375,7 +60249,7 @@
         2568
       ],
       "image": "tv_wonder_unique_temple_of_heaven",
-      "image_path": "images/wonders/tv_wonder_unique_temple_of_heaven.png",
+      "image_path": "images/wonders/tv_wonder_unique_temple_of_heaven.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -60892,7 +60766,7 @@
         3129
       ],
       "image": "tv_wonder_unique_dujiangyan",
-      "image_path": "images/wonders/tv_wonder_unique_dujiangyan.png",
+      "image_path": "images/wonders/tv_wonder_unique_dujiangyan.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -61242,7 +61116,7 @@
           "rows": [
             {
               "key": "local_population_capacity",
-              "value": 10,
+              "value": 40,
               "label": {
                 "en": "Local Population Capacity",
                 "zh": "本地人口容量"
@@ -61449,7 +61323,7 @@
         3045
       ],
       "image": "tv_wonder_unique_porcelain_tower_of_nanjing",
-      "image_path": "images/wonders/tv_wonder_unique_porcelain_tower_of_nanjing.png",
+      "image_path": "images/wonders/tv_wonder_unique_porcelain_tower_of_nanjing.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -61975,7 +61849,7 @@
         3206
       ],
       "image": "tv_wonder_unique_jingdezhen_imperial_kilns",
-      "image_path": "images/wonders/tv_wonder_unique_jingdezhen_imperial_kilns.png",
+      "image_path": "images/wonders/tv_wonder_unique_jingdezhen_imperial_kilns.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -62433,12 +62307,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -62497,7 +62371,7 @@
         2575
       ],
       "image": "tv_wonder_unique_mogao_caves",
-      "image_path": "images/wonders/tv_wonder_unique_mogao_caves.png",
+      "image_path": "images/wonders/tv_wonder_unique_mogao_caves.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -63041,7 +62915,7 @@
         3562
       ],
       "image": "tv_wonder_unique_canton_thirteen_factories",
-      "image_path": "images/wonders/tv_wonder_unique_canton_thirteen_factories.png",
+      "image_path": "images/wonders/tv_wonder_unique_canton_thirteen_factories.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -63579,7 +63453,7 @@
         2550
       ],
       "image": "tv_wonder_unique_dardanelles_fortress",
-      "image_path": "images/wonders/tv_wonder_unique_dardanelles_fortress.png",
+      "image_path": "images/wonders/tv_wonder_unique_dardanelles_fortress.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -64116,7 +63990,7 @@
         2537
       ],
       "image": "tv_wonder_unique_escorial_monastery",
-      "image_path": "images/wonders/tv_wonder_unique_escorial_monastery.png",
+      "image_path": "images/wonders/tv_wonder_unique_escorial_monastery.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -64658,7 +64532,7 @@
         2579
       ],
       "image": "tv_wonder_unique_toledo_armory",
-      "image_path": "images/wonders/tv_wonder_unique_toledo_armory.png",
+      "image_path": "images/wonders/tv_wonder_unique_toledo_armory.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -65212,7 +65086,7 @@
         2382
       ],
       "image": "tv_wonder_unique_camino_de_santiago",
-      "image_path": "images/wonders/tv_wonder_unique_camino_de_santiago.png",
+      "image_path": "images/wonders/tv_wonder_unique_camino_de_santiago.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -65754,7 +65628,7 @@
         2737
       ],
       "image": "tv_wonder_unique_sagres_navigation_school",
-      "image_path": "images/wonders/tv_wonder_unique_sagres_navigation_school.png",
+      "image_path": "images/wonders/tv_wonder_unique_sagres_navigation_school.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -66259,7 +66133,7 @@
         2217
       ],
       "image": "tv_wonder_unique_milan_arsenal",
-      "image_path": "images/wonders/tv_wonder_unique_milan_arsenal.png",
+      "image_path": "images/wonders/tv_wonder_unique_milan_arsenal.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -66813,7 +66687,7 @@
         2280
       ],
       "image": "tv_wonder_unique_university_of_bologna",
-      "image_path": "images/wonders/tv_wonder_unique_university_of_bologna.png",
+      "image_path": "images/wonders/tv_wonder_unique_university_of_bologna.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -67351,7 +67225,7 @@
         2318
       ],
       "image": "tv_wonder_unique_carrara_marble_quarries",
-      "image_path": "images/wonders/tv_wonder_unique_carrara_marble_quarries.png",
+      "image_path": "images/wonders/tv_wonder_unique_carrara_marble_quarries.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -67886,12 +67760,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -67950,7 +67824,7 @@
         3795
       ],
       "image": "tv_wonder_unique_east_india_company",
-      "image_path": "images/wonders/tv_wonder_unique_east_india_company.png",
+      "image_path": "images/wonders/tv_wonder_unique_east_india_company.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -68465,12 +68339,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -68529,7 +68403,7 @@
         3249
       ],
       "image": "tv_wonder_unique_peacock_throne",
-      "image_path": "images/wonders/tv_wonder_unique_peacock_throne.png",
+      "image_path": "images/wonders/tv_wonder_unique_peacock_throne.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -69065,7 +68939,7 @@
         3441
       ],
       "image": "tv_wonder_unique_varanasi_ghats",
-      "image_path": "images/wonders/tv_wonder_unique_varanasi_ghats.png",
+      "image_path": "images/wonders/tv_wonder_unique_varanasi_ghats.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -69582,7 +69456,7 @@
         4264
       ],
       "image": "tv_wonder_unique_brihadishvara_temple",
-      "image_path": "images/wonders/tv_wonder_unique_brihadishvara_temple.png",
+      "image_path": "images/wonders/tv_wonder_unique_brihadishvara_temple.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -70108,7 +69982,7 @@
         3764
       ],
       "image": "tv_wonder_unique_konark_sun_temple",
-      "image_path": "images/wonders/tv_wonder_unique_konark_sun_temple.png",
+      "image_path": "images/wonders/tv_wonder_unique_konark_sun_temple.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -70602,7 +70476,7 @@
         3347
       ],
       "image": "tv_wonder_unique_fatehpur_sikri",
-      "image_path": "images/wonders/tv_wonder_unique_fatehpur_sikri.png",
+      "image_path": "images/wonders/tv_wonder_unique_fatehpur_sikri.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -71134,7 +71008,7 @@
         4230
       ],
       "image": "tv_wonder_unique_calicut_port_city",
-      "image_path": "images/wonders/tv_wonder_unique_calicut_port_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_calicut_port_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -71163,7 +71037,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.2,
+              "value": 0.4,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -71173,22 +71047,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -71607,12 +71465,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -71671,7 +71529,7 @@
         1926
       ],
       "image": "tv_wonder_unique_wieliczka_salt_mine",
-      "image_path": "images/wonders/tv_wonder_unique_wieliczka_salt_mine.png",
+      "image_path": "images/wonders/tv_wonder_unique_wieliczka_salt_mine.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -72206,12 +72064,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -72270,7 +72128,7 @@
         1908
       ],
       "image": "tv_wonder_unique_wawel_castle",
-      "image_path": "images/wonders/tv_wonder_unique_wawel_castle.png",
+      "image_path": "images/wonders/tv_wonder_unique_wawel_castle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -72812,7 +72670,7 @@
         1876
       ],
       "image": "tv_wonder_unique_zamosc_ideal_city",
-      "image_path": "images/wonders/tv_wonder_unique_zamosc_ideal_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_zamosc_ideal_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -73361,7 +73219,7 @@
         1627
       ],
       "image": "tv_wonder_unique_gdansk_port",
-      "image_path": "images/wonders/tv_wonder_unique_gdansk_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_gdansk_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -73390,7 +73248,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.2,
+              "value": 0.4,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -73400,22 +73258,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -73834,12 +73676,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -73898,7 +73740,7 @@
         1652
       ],
       "image": "tv_wonder_unique_malbork_castle",
-      "image_path": "images/wonders/tv_wonder_unique_malbork_castle.png",
+      "image_path": "images/wonders/tv_wonder_unique_malbork_castle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -74456,7 +74298,7 @@
         1769
       ],
       "image": "tv_wonder_unique_brest_synagogue_quarter",
-      "image_path": "images/wonders/tv_wonder_unique_brest_synagogue_quarter.png",
+      "image_path": "images/wonders/tv_wonder_unique_brest_synagogue_quarter.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -74988,7 +74830,7 @@
         1603
       ],
       "image": "tv_wonder_unique_vilnius_university",
-      "image_path": "images/wonders/tv_wonder_unique_vilnius_university.png",
+      "image_path": "images/wonders/tv_wonder_unique_vilnius_university.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -75526,7 +75368,7 @@
         1900
       ],
       "image": "tv_wonder_unique_cave_monastery",
-      "image_path": "images/wonders/tv_wonder_unique_cave_monastery.png",
+      "image_path": "images/wonders/tv_wonder_unique_cave_monastery.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -76068,7 +75910,7 @@
         1986
       ],
       "image": "tv_wonder_unique_zaporizhian_sich",
-      "image_path": "images/wonders/tv_wonder_unique_zaporizhian_sich.png",
+      "image_path": "images/wonders/tv_wonder_unique_zaporizhian_sich.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -76622,7 +76464,7 @@
         2598
       ],
       "image": "tv_wonder_unique_registan_square",
-      "image_path": "images/wonders/tv_wonder_unique_registan_square.png",
+      "image_path": "images/wonders/tv_wonder_unique_registan_square.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -77186,7 +77028,7 @@
         2474
       ],
       "image": "tv_wonder_unique_khiva_old_city",
-      "image_path": "images/wonders/tv_wonder_unique_khiva_old_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_khiva_old_city.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -77711,7 +77553,7 @@
         2589
       ],
       "image": "tv_wonder_unique_bukhara_kalyan_minaret",
-      "image_path": "images/wonders/tv_wonder_unique_bukhara_kalyan_minaret.png",
+      "image_path": "images/wonders/tv_wonder_unique_bukhara_kalyan_minaret.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -78237,7 +78079,7 @@
         2564
       ],
       "image": "tv_wonder_unique_ferghana_palace",
-      "image_path": "images/wonders/tv_wonder_unique_ferghana_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_ferghana_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -78773,7 +78615,7 @@
         2513
       ],
       "image": "tv_wonder_unique_tashkent_old_bazaar",
-      "image_path": "images/wonders/tv_wonder_unique_tashkent_old_bazaar.png",
+      "image_path": "images/wonders/tv_wonder_unique_tashkent_old_bazaar.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -78811,53 +78653,6 @@
       ],
       "effects": [
         {
-          "id": "final_local",
-          "title": {
-            "en": "Inherited final local effects",
-            "zh": "继承的最终建筑本地效果"
-          },
-          "scope": "local",
-          "value_label": {
-            "en": "Value",
-            "zh": "数值"
-          },
-          "rows": [
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_migration_attraction",
-              "value": 2,
-              "label": {
-                "en": "Migration Attraction",
-                "zh": "移民吸引力"
-              },
-              "description": {
-                "en": "This impacts if Pops want Migrate to this Location or away from it.",
-                "zh": "影响人口是否愿意Migrate到该地点或离开那里。"
-              },
-              "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            }
-          ],
-          "meta": {}
-        },
-        {
           "id": "base_modifiers",
           "title": {
             "en": "Per-level country effects",
@@ -78870,15 +78665,15 @@
           },
           "rows": [
             {
-              "key": "global_trade_center_power",
-              "value": 0.1,
+              "key": "selling_efficiency",
+              "value": 0.025,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "Selling Efficiency",
+                "zh": "出售效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction that our Markets have on Locations.",
-                "zh": "影响我们的Markets对地点的Market Attraction。"
+                "en": "This increases the profit margin on a Trade, applied to the difference between what you pay for Goods and what you sell them for in the target Market. It only benefits profitable trades.",
+                "zh": "这会增加Trade的利润，适用于你在目标Market购买Goods的价格与销售价格之间的差额。仅对有利可图的贸易产生影响。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -79363,7 +79158,7 @@
         1993
       ],
       "image": "tv_wonder_unique_louvre_palace",
-      "image_path": "images/wonders/tv_wonder_unique_louvre_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_louvre_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -79899,7 +79694,7 @@
         2022
       ],
       "image": "tv_wonder_unique_fontainebleau_palace",
-      "image_path": "images/wonders/tv_wonder_unique_fontainebleau_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_fontainebleau_palace.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -80425,7 +80220,7 @@
         2261
       ],
       "image": "tv_wonder_unique_bordeaux_port",
-      "image_path": "images/wonders/tv_wonder_unique_bordeaux_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_bordeaux_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -80454,7 +80249,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.2,
+              "value": 0.4,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -80464,22 +80259,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -80898,12 +80677,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -80962,7 +80741,7 @@
         2355
       ],
       "image": "tv_wonder_unique_marseille_old_port",
-      "image_path": "images/wonders/tv_wonder_unique_marseille_old_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_marseille_old_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -80991,7 +80770,7 @@
           "rows": [
             {
               "key": "harbor_suitability",
-              "value": 0.2,
+              "value": 0.4,
               "label": {
                 "en": "Harbor Capacity",
                 "zh": "港口容量"
@@ -81001,22 +80780,6 @@
                 "zh": "港口容量降低了一处沿海地点进出港口时所需的邻近度和Trade范围成本。 一处[location]的港口容量主要由当地的Natural Harbor Suitability决定，同时可以通过改良港口相关建筑来进一步扩充其规模。"
               },
               "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
               "decimals": 2,
               "category": "location",
               "color": "good"
@@ -81435,12 +81198,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -81499,7 +81262,7 @@
         2195
       ],
       "image": "tv_wonder_unique_lyon_silk_workshops",
-      "image_path": "images/wonders/tv_wonder_unique_lyon_silk_workshops.png",
+      "image_path": "images/wonders/tv_wonder_unique_lyon_silk_workshops.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -81957,12 +81720,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -82021,7 +81784,7 @@
         2011
       ],
       "image": "tv_wonder_unique_mont_saint_michel",
-      "image_path": "images/wonders/tv_wonder_unique_mont_saint_michel.png",
+      "image_path": "images/wonders/tv_wonder_unique_mont_saint_michel.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -82576,7 +82339,7 @@
         2362
       ],
       "image": "tv_wonder_unique_carcassonne_castle",
-      "image_path": "images/wonders/tv_wonder_unique_carcassonne_castle.png",
+      "image_path": "images/wonders/tv_wonder_unique_carcassonne_castle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -83118,7 +82881,7 @@
         2019
       ],
       "image": "tv_wonder_unique_brest_naval_port",
-      "image_path": "images/wonders/tv_wonder_unique_brest_naval_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_brest_naval_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -83670,7 +83433,7 @@
         2043
       ],
       "image": "tv_wonder_unique_colmar_old_town",
-      "image_path": "images/wonders/tv_wonder_unique_colmar_old_town.png",
+      "image_path": "images/wonders/tv_wonder_unique_colmar_old_town.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -84195,7 +83958,7 @@
         2987
       ],
       "image": "tv_wonder_unique_house_of_wisdom",
-      "image_path": "images/wonders/tv_wonder_unique_house_of_wisdom.png",
+      "image_path": "images/wonders/tv_wonder_unique_house_of_wisdom.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -84700,7 +84463,7 @@
         2564
       ],
       "image": "tv_wonder_unique_echmiadzin_cathedral",
-      "image_path": "images/wonders/tv_wonder_unique_echmiadzin_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_unique_echmiadzin_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -85194,7 +84957,7 @@
         2469
       ],
       "image": "tv_wonder_unique_narikala_fortress",
-      "image_path": "images/wonders/tv_wonder_unique_narikala_fortress.png",
+      "image_path": "images/wonders/tv_wonder_unique_narikala_fortress.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -85736,7 +85499,7 @@
         2539
       ],
       "image": "tv_wonder_unique_baku_ateshgah",
-      "image_path": "images/wonders/tv_wonder_unique_baku_ateshgah.png",
+      "image_path": "images/wonders/tv_wonder_unique_baku_ateshgah.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -86262,7 +86025,7 @@
         4011
       ],
       "image": "tv_wonder_unique_sanaa_old_city",
-      "image_path": "images/wonders/tv_wonder_unique_sanaa_old_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_sanaa_old_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -86300,53 +86063,6 @@
       ],
       "effects": [
         {
-          "id": "final_local",
-          "title": {
-            "en": "Inherited final local effects",
-            "zh": "继承的最终建筑本地效果"
-          },
-          "scope": "local",
-          "value_label": {
-            "en": "Value",
-            "zh": "数值"
-          },
-          "rows": [
-            {
-              "key": "local_trade_center_power",
-              "value": 0.1,
-              "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
-              },
-              "description": {
-                "en": "This impacts the Market Attraction of the Market Center here.",
-                "zh": "影响此地Market Center的Market Attraction。"
-              },
-              "value_kind": "percent",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            },
-            {
-              "key": "local_migration_attraction",
-              "value": 2,
-              "label": {
-                "en": "Migration Attraction",
-                "zh": "移民吸引力"
-              },
-              "description": {
-                "en": "This impacts if Pops want Migrate to this Location or away from it.",
-                "zh": "影响人口是否愿意Migrate到该地点或离开那里。"
-              },
-              "value_kind": "number",
-              "decimals": 2,
-              "category": "location",
-              "color": "good"
-            }
-          ],
-          "meta": {}
-        },
-        {
           "id": "base_modifiers",
           "title": {
             "en": "Per-level country effects",
@@ -86359,15 +86075,15 @@
           },
           "rows": [
             {
-              "key": "global_trade_center_power",
-              "value": 0.1,
+              "key": "selling_efficiency",
+              "value": 0.025,
               "label": {
-                "en": "Market Attraction",
-                "zh": "市场吸引力"
+                "en": "Selling Efficiency",
+                "zh": "出售效率"
               },
               "description": {
-                "en": "This impacts the Market Attraction that our Markets have on Locations.",
-                "zh": "影响我们的Markets对地点的Market Attraction。"
+                "en": "This increases the profit margin on a Trade, applied to the difference between what you pay for Goods and what you sell them for in the target Market. It only benefits profitable trades.",
+                "zh": "这会增加Trade的利润，适用于你在目标Market购买Goods的价格与销售价格之间的差额。仅对有利可图的贸易产生影响。"
               },
               "value_kind": "percent",
               "decimals": 2,
@@ -86852,7 +86568,7 @@
         2036
       ],
       "image": "tv_wonder_unique_schoenbrunn_palace",
-      "image_path": "images/wonders/tv_wonder_unique_schoenbrunn_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_schoenbrunn_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -87388,7 +87104,7 @@
         1906
       ],
       "image": "tv_wonder_unique_electoral_conference_hall",
-      "image_path": "images/wonders/tv_wonder_unique_electoral_conference_hall.png",
+      "image_path": "images/wonders/tv_wonder_unique_electoral_conference_hall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -87920,7 +87636,7 @@
         1877
       ],
       "image": "tv_wonder_unique_aachen_cathedral",
-      "image_path": "images/wonders/tv_wonder_unique_aachen_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_unique_aachen_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -88414,7 +88130,7 @@
         1953
       ],
       "image": "tv_wonder_unique_nuremberg_imperial_castle",
-      "image_path": "images/wonders/tv_wonder_unique_nuremberg_imperial_castle.png",
+      "image_path": "images/wonders/tv_wonder_unique_nuremberg_imperial_castle.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -88956,7 +88672,7 @@
         2035
       ],
       "image": "tv_wonder_unique_augsburg_bank",
-      "image_path": "images/wonders/tv_wonder_unique_augsburg_bank.png",
+      "image_path": "images/wonders/tv_wonder_unique_augsburg_bank.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -89007,7 +88723,7 @@
           "rows": [
             {
               "key": "tax_income_efficiency",
-              "value": 0.1,
+              "value": 0.05,
               "label": {
                 "en": "Tax Efficiency",
                 "zh": "税收效率"
@@ -89499,7 +89215,7 @@
         1855
       ],
       "image": "tv_wonder_unique_cologne_cathedral",
-      "image_path": "images/wonders/tv_wonder_unique_cologne_cathedral.png",
+      "image_path": "images/wonders/tv_wonder_unique_cologne_cathedral.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -89993,7 +89709,7 @@
         1678
       ],
       "image": "tv_wonder_unique_hanseatic_kontor",
-      "image_path": "images/wonders/tv_wonder_unique_hanseatic_kontor.png",
+      "image_path": "images/wonders/tv_wonder_unique_hanseatic_kontor.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -90531,7 +90247,7 @@
         1652
       ],
       "image": "tv_wonder_unique_hanseatic_town_hall",
-      "image_path": "images/wonders/tv_wonder_unique_hanseatic_town_hall.png",
+      "image_path": "images/wonders/tv_wonder_unique_hanseatic_town_hall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -91063,7 +90779,7 @@
         1846
       ],
       "image": "tv_wonder_unique_dresden_art_gallery",
-      "image_path": "images/wonders/tv_wonder_unique_dresden_art_gallery.png",
+      "image_path": "images/wonders/tv_wonder_unique_dresden_art_gallery.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -91627,7 +91343,7 @@
         2046
       ],
       "image": "tv_wonder_unique_munich_royal_brewery",
-      "image_path": "images/wonders/tv_wonder_unique_munich_royal_brewery.png",
+      "image_path": "images/wonders/tv_wonder_unique_munich_royal_brewery.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -92085,12 +91801,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -92149,7 +91865,7 @@
         1957
       ],
       "image": "tv_wonder_unique_heidelberg_university",
-      "image_path": "images/wonders/tv_wonder_unique_heidelberg_university.png",
+      "image_path": "images/wonders/tv_wonder_unique_heidelberg_university.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -92687,7 +92403,7 @@
         2941
       ],
       "image": "tv_wonder_unique_fez_old_city",
-      "image_path": "images/wonders/tv_wonder_unique_fez_old_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_fez_old_city.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -93212,7 +92928,7 @@
         2834
       ],
       "image": "tv_wonder_unique_kairouan_holy_city",
-      "image_path": "images/wonders/tv_wonder_unique_kairouan_holy_city.png",
+      "image_path": "images/wonders/tv_wonder_unique_kairouan_holy_city.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -93729,7 +93445,7 @@
         2780
       ],
       "image": "tv_wonder_unique_algiers_pirate_port",
-      "image_path": "images/wonders/tv_wonder_unique_algiers_pirate_port.png",
+      "image_path": "images/wonders/tv_wonder_unique_algiers_pirate_port.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -94266,7 +93982,7 @@
         3922
       ],
       "image": "tv_wonder_unique_sankore_university",
-      "image_path": "images/wonders/tv_wonder_unique_sankore_university.png",
+      "image_path": "images/wonders/tv_wonder_unique_sankore_university.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -94804,7 +94520,7 @@
         4107
       ],
       "image": "tv_wonder_unique_great_mosque_of_djenne",
-      "image_path": "images/wonders/tv_wonder_unique_great_mosque_of_djenne.png",
+      "image_path": "images/wonders/tv_wonder_unique_great_mosque_of_djenne.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -95330,7 +95046,7 @@
         4517
       ],
       "image": "tv_wonder_unique_walls_of_benin",
-      "image_path": "images/wonders/tv_wonder_unique_walls_of_benin.png",
+      "image_path": "images/wonders/tv_wonder_unique_walls_of_benin.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -95872,7 +95588,7 @@
         3097
       ],
       "image": "tv_wonder_unique_suzhou_classical_gardens",
-      "image_path": "images/wonders/tv_wonder_unique_suzhou_classical_gardens.png",
+      "image_path": "images/wonders/tv_wonder_unique_suzhou_classical_gardens.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -96420,7 +96136,7 @@
         2942
       ],
       "image": "tv_wonder_unique_fin_garden",
-      "image_path": "images/wonders/tv_wonder_unique_fin_garden.png",
+      "image_path": "images/wonders/tv_wonder_unique_fin_garden.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -96968,7 +96684,7 @@
         3045
       ],
       "image": "tv_wonder_unique_jiangnan_examination_hall",
-      "image_path": "images/wonders/tv_wonder_unique_jiangnan_examination_hall.png",
+      "image_path": "images/wonders/tv_wonder_unique_jiangnan_examination_hall.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -97484,7 +97200,7 @@
         3705
       ],
       "image": "tv_wonder_unique_thang_long_temple_of_literature",
-      "image_path": "images/wonders/tv_wonder_unique_thang_long_temple_of_literature.png",
+      "image_path": "images/wonders/tv_wonder_unique_thang_long_temple_of_literature.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -98000,7 +97716,7 @@
         2722
       ],
       "image": "tv_wonder_unique_maragheh_observatory",
-      "image_path": "images/wonders/tv_wonder_unique_maragheh_observatory.png",
+      "image_path": "images/wonders/tv_wonder_unique_maragheh_observatory.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -98559,7 +98275,7 @@
         2908
       ],
       "image": "tv_wonder_unique_xian_bell_and_drum_towers",
-      "image_path": "images/wonders/tv_wonder_unique_xian_bell_and_drum_towers.png",
+      "image_path": "images/wonders/tv_wonder_unique_xian_bell_and_drum_towers.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -99081,7 +98797,7 @@
         2923
       ],
       "image": "tv_wonder_unique_behistun_inscription",
-      "image_path": "images/wonders/tv_wonder_unique_behistun_inscription.png",
+      "image_path": "images/wonders/tv_wonder_unique_behistun_inscription.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -99575,7 +99291,7 @@
         2568
       ],
       "image": "tv_wonder_unique_beijing_imperial_granaries",
-      "image_path": "images/wonders/tv_wonder_unique_beijing_imperial_granaries.png",
+      "image_path": "images/wonders/tv_wonder_unique_beijing_imperial_granaries.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [
@@ -100100,7 +99816,7 @@
         2558
       ],
       "image": "tv_wonder_unique_bursa_imperial_mint",
-      "image_path": "images/wonders/tv_wonder_unique_bursa_imperial_mint.png",
+      "image_path": "images/wonders/tv_wonder_unique_bursa_imperial_mint.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -100586,12 +100302,12 @@
           },
           "rows": [
             {
-              "key": "gold",
+              "key": "scaled_gold",
               "label": {
-                "en": "Gold",
-                "zh": "Gold"
+                "en": "Scaled Gold",
+                "zh": "Scaled Gold"
               },
-              "value": 10000
+              "value": 20
             }
           ],
           "meta": {
@@ -100650,7 +100366,7 @@
         2493
       ],
       "image": "tv_wonder_unique_enderun_palace_school",
-      "image_path": "images/wonders/tv_wonder_unique_enderun_palace_school.png",
+      "image_path": "images/wonders/tv_wonder_unique_enderun_palace_school.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -101172,7 +100888,7 @@
         4100
       ],
       "image": "tv_wonder_unique_ayutthaya_foreign_quarters",
-      "image_path": "images/wonders/tv_wonder_unique_ayutthaya_foreign_quarters.png",
+      "image_path": "images/wonders/tv_wonder_unique_ayutthaya_foreign_quarters.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -101688,7 +101404,7 @@
         3444
       ],
       "image": "tv_wonder_unique_yunnan_weisuo_colonies",
-      "image_path": "images/wonders/tv_wonder_unique_yunnan_weisuo_colonies.png",
+      "image_path": "images/wonders/tv_wonder_unique_yunnan_weisuo_colonies.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -102242,7 +101958,7 @@
         3171
       ],
       "image": "tv_wonder_unique_zhoushan_beacon_network",
-      "image_path": "images/wonders/tv_wonder_unique_zhoushan_beacon_network.png",
+      "image_path": "images/wonders/tv_wonder_unique_zhoushan_beacon_network.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -102779,7 +102495,7 @@
         1269
       ],
       "image": "tv_wonder_unique_amber_room",
-      "image_path": "images/wonders/tv_wonder_unique_amber_room.png",
+      "image_path": "images/wonders/tv_wonder_unique_amber_room.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -103343,7 +103059,7 @@
         2709
       ],
       "image": "tv_wonder_unique_parthenon",
-      "image_path": "images/wonders/tv_wonder_unique_parthenon.png",
+      "image_path": "images/wonders/tv_wonder_unique_parthenon.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -103912,7 +103628,7 @@
         4100
       ],
       "image": "tv_wonder_unique_bangkok_grand_palace",
-      "image_path": "images/wonders/tv_wonder_unique_bangkok_grand_palace.png",
+      "image_path": "images/wonders/tv_wonder_unique_bangkok_grand_palace.webp",
       "image_exists": true,
       "construction_requirements": [
         {
@@ -104448,7 +104164,7 @@
         4100
       ],
       "image": "tv_wonder_unique_wat_arun",
-      "image_path": "images/wonders/tv_wonder_unique_wat_arun.png",
+      "image_path": "images/wonders/tv_wonder_unique_wat_arun.webp",
       "image_exists": true,
       "construction_requirements": [],
       "effects": [

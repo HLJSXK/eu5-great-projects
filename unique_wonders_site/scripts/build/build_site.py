@@ -11,6 +11,8 @@ import sys
 import time
 from pathlib import Path
 
+from PIL import Image
+
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -21,6 +23,10 @@ DATA_ROOT = DIST_ROOT / "data"
 REFERENCE_DIST = REPO_ROOT / ".eu5-base" / "reference_mods" / "national_destinies_site" / "dist"
 HERE = Path(__file__).resolve().parent
 WONDER_IMAGE_SOURCE_ROOT = REPO_ROOT / "assets" / "generated_wonders"
+WONDER_IMAGE_SOURCE_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
+WONDER_IMAGE_MAX_WIDTH = 960
+WONDER_IMAGE_WEBP_QUALITY = 82
+WONDER_IMAGE_WEBP_METHOD = 6
 
 
 def require_path(path: Path, label: str) -> None:
@@ -85,7 +91,41 @@ def build_wonders() -> None:
         raise SystemExit(result.returncode)
 
 
-def copy_wonder_images() -> None:
+def resolve_wonder_image_source(image_id: str) -> Path | None:
+    for extension in WONDER_IMAGE_SOURCE_EXTENSIONS:
+        candidate = WONDER_IMAGE_SOURCE_ROOT / f"{image_id}{extension}"
+        if candidate.exists():
+            return candidate
+    return None
+
+
+def export_web_wonder_image(
+    source: Path,
+    destination: Path,
+    *,
+    max_width: int = WONDER_IMAGE_MAX_WIDTH,
+    quality: int = WONDER_IMAGE_WEBP_QUALITY,
+) -> None:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(source) as raw:
+        has_alpha = raw.mode in ("RGBA", "LA") or "transparency" in raw.info
+        converted = raw.convert("RGBA" if has_alpha else "RGB")
+        if max_width > 0 and converted.width > max_width:
+            target_height = max(1, round(converted.height * (max_width / converted.width)))
+            converted = converted.resize((max_width, target_height), Image.Resampling.LANCZOS)
+        converted.save(
+            destination,
+            format="WEBP",
+            quality=quality,
+            method=WONDER_IMAGE_WEBP_METHOD,
+        )
+
+
+def copy_wonder_images(
+    *,
+    max_width: int = WONDER_IMAGE_MAX_WIDTH,
+    quality: int = WONDER_IMAGE_WEBP_QUALITY,
+) -> None:
     payload_path = DATA_ROOT / "unique_wonders.json"
     require_path(payload_path, "unique wonders data")
 
@@ -94,8 +134,12 @@ def copy_wonder_images() -> None:
     if not isinstance(records, list):
         raise TypeError(f"{payload_path}.wonders must be a list")
 
-    copied = 0
+    exported = 0
+    total_bytes = 0
     missing: list[str] = []
+    expected_destinations: set[Path] = set()
+    output_dirs: set[Path] = set()
+
     for record in records:
         if not isinstance(record, dict):
             continue
@@ -110,17 +154,37 @@ def copy_wonder_images() -> None:
         if relative_image_path.is_absolute() or ".." in relative_image_path.parts:
             raise ValueError(f"Invalid wonder image path in {payload_path}: {image_path}")
 
-        source = WONDER_IMAGE_SOURCE_ROOT / relative_image_path.name
-        if not source.exists():
+        source = resolve_wonder_image_source(image_id or relative_image_path.stem)
+        if source is None:
             missing.append(image_id)
             continue
 
-        destination = DIST_ROOT / relative_image_path
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, destination)
-        copied += 1
+        destination = (DIST_ROOT / relative_image_path).resolve()
+        output_dirs.add(destination.parent)
+        expected_destinations.add(destination)
+        export_web_wonder_image(
+            source,
+            destination,
+            max_width=max_width,
+            quality=quality,
+        )
+        total_bytes += destination.stat().st_size
+        exported += 1
 
-    print(f"copied {copied} wonder images", flush=True)
+    removed = 0
+    for output_dir in sorted(output_dirs):
+        if not output_dir.exists():
+            continue
+        for existing in output_dir.iterdir():
+            if existing.is_file() and existing.resolve() not in expected_destinations:
+                existing.unlink()
+                removed += 1
+
+    size_mb = total_bytes / (1024 * 1024)
+    print(
+        f"exported {exported} wonder images as WebP ({size_mb:.2f} MB), removed {removed} stale files",
+        flush=True,
+    )
     if missing:
         print(f"missing wonder images: {', '.join(missing)}", flush=True)
 
@@ -144,13 +208,31 @@ def main() -> int:
         action="store_true",
         help="Do not refresh copied reference tiles or locations_index.json.",
     )
+    parser.add_argument(
+        "--max-image-width",
+        type=int,
+        default=WONDER_IMAGE_MAX_WIDTH,
+        help=f"Maximum pixel width for exported WebP wonder images (default: {WONDER_IMAGE_MAX_WIDTH}).",
+    )
+    parser.add_argument(
+        "--webp-quality",
+        type=int,
+        default=WONDER_IMAGE_WEBP_QUALITY,
+        help=f"WebP quality for exported wonder images (default: {WONDER_IMAGE_WEBP_QUALITY}).",
+    )
     args = parser.parse_args()
 
     if not args.skip_map_assets:
         step("map assets", copy_map_assets)
     step("static localization indexes", build_static_indexes)
     step("unique wonders data", build_wonders)
-    step("wonder image assets", copy_wonder_images)
+    step(
+        "wonder image assets",
+        lambda: copy_wonder_images(
+            max_width=args.max_image_width,
+            quality=args.webp_quality,
+        ),
+    )
     print("\n=== unique_wonders_site build complete ===")
     return 0
 

@@ -18,6 +18,7 @@ error.log
 
 # Temporary files
 tmp/
+.tmp/
 temp/
 .pytest_cache/
 *.tmp
@@ -45,6 +46,8 @@ dist/
 !unique_wonders_site/dist/app.js
 !unique_wonders_site/dist/data/
 !unique_wonders_site/dist/data/**
+!unique_wonders_site/dist/images/
+!unique_wonders_site/dist/images/**
 !unique_wonders_site/dist/tiles/
 !unique_wonders_site/dist/tiles/**
 !unique_wonders_site/scripts/

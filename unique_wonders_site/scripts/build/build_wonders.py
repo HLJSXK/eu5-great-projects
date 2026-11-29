@@ -56,6 +56,7 @@ DEFAULT_TRIGGER_LOCALIZATION_INDEX = REPO_ROOT / "data" / "index" / "trigger_loc
 WONDER_IMAGE_SOURCE_ROOT = REPO_ROOT / "assets" / "generated_wonders"
 DIST_WONDER_IMAGE_ROOT = Path("images") / "wonders"
 IMAGE_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
+WEB_IMAGE_EXTENSION = ".webp"
 
 LANGUAGES = ("en", "zh")
 SOURCE_LANGUAGE = {
@@ -671,7 +672,7 @@ def build_record(
     image_id = str(wonder.get("image") or f"tv_wonder_{wonder['key']}")
     image_source = wonder_image_source(image_id)
     image_path = (
-        (DIST_WONDER_IMAGE_ROOT / image_source.name).as_posix()
+        (DIST_WONDER_IMAGE_ROOT / f"{image_id}{WEB_IMAGE_EXTENSION}").as_posix()
         if image_source is not None
         else ""
     )
