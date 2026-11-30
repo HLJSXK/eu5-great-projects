@@ -86,3 +86,7 @@ generate_dds_icon.local.json
 
 # Local-only promotional videos and render workspaces (not tracked in Git or COS)
 /promo_videos/
+
+# Public runtime DDS bundles distributed via GitHub Releases (see data/runtime_assets_manifest.json)
+/src/main_menu/gfx/interface/icons/towards_victory/wonders/
+/src/main_menu/gfx/interface/icons/buildings/

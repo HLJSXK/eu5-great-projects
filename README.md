@@ -10,6 +10,7 @@ Place this repository beside `eu5-modding-base`, then use the direct EU5 Python:
 ```powershell
 python scripts/bootstrap_base.py
 python -m pip install -r requirements.txt
+python scripts/runtime_assets.py fetch
 python scripts/build.py --check
 python -m great_projects_editor_web --check
 python -m pytest -q

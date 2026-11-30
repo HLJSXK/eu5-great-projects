@@ -73,3 +73,36 @@ C:\Users\Hades\anaconda3\envs\eu5\python.exe scripts/sync_cos_assets.py pull --s
 ## Local Promotional Videos
 
 All promotional video inputs, render caches, and outputs live under the standalone gitignored directory `promo_videos/` (for example `promo_videos/2026-11_update/`), completely separated from `assets/` and `docs/`. Reusable rendering scripts remain in `scripts/video/`.
+
+## Public Runtime DDS Assets (GitHub Releases)
+
+Heavy runtime `.dds` graphics needed to run and package the mod (wonder art and building icons, ~348 MB unpacked) are distributed publicly via **GitHub Releases** instead of Git history, tracked by [`data/runtime_assets_manifest.json`](../../data/runtime_assets_manifest.json) and managed by [`scripts/runtime_assets.py`](../../scripts/runtime_assets.py) (Python standard library only, zero extra dependencies).
+
+### For contributors (fetching runtime graphics)
+
+```powershell
+# Download and verify all packs from GitHub Releases
+python scripts/runtime_assets.py fetch
+
+# Or reuse an existing local mod / Steam Workshop checkout (offline)
+python scripts/runtime_assets.py fetch --from-workshop "C:\Path\To\Workshop\Mod"
+
+# Verify local files match the manifest
+python scripts/runtime_assets.py verify
+```
+
+`scripts/build.py` automatically runs `runtime_assets.py verify` before packaging or deploying.
+
+### For maintainers (packing and publishing updated `.dds` packs)
+
+```powershell
+# Pack updated runtime DDS directories and update data/runtime_assets_manifest.json
+C:\Users\Hades\anaconda3\envs\eu5\python.exe scripts/runtime_assets.py pack --tag runtime-assets-YYYYMMDD --write-manifest
+
+# Optional: update only building icons without re-uploading wonder art
+C:\Users\Hades\anaconda3\envs\eu5\python.exe scripts/runtime_assets.py pack --tag runtime-assets-YYYYMMDD --pack building_icons --write-manifest
+
+# Upload the generated zips from build/release_assets/ in GitHub Releases Web UI,
+# or publish via GitHub REST API (reads GITHUB_TOKEN from OS user env / HKCU\Environment):
+C:\Users\Hades\anaconda3\envs\eu5\python.exe scripts/runtime_assets.py publish
+```

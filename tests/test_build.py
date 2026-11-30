@@ -116,3 +116,23 @@ def test_robocopy_failure_is_propagated(workspace, monkeypatch):
 
     assert build.main() == 8
     assert len([command for command in calls if command[0] == 'robocopy']) == 1
+
+
+def test_build_verifies_runtime_assets_before_packaging_when_manifest_present(workspace, monkeypatch):
+    root, mods, calls = workspace
+    manifest = root / 'data' / 'runtime_assets_manifest.json'
+    manifest.parent.mkdir(parents=True)
+    manifest.write_text('{}', encoding='utf-8')
+
+    def run(command, **kwargs):
+        calls.append(command)
+        if Path(command[1]).name == 'runtime_assets.py':
+            return SimpleNamespace(returncode=2)
+        return SimpleNamespace(returncode=0)
+
+    monkeypatch.setattr(build.subprocess, 'run', run)
+
+    assert build.main() == 2
+    assert any(Path(command[1]).name == 'runtime_assets.py' and command[2] == 'verify' for command in calls)
+    assert not (root / 'build').exists()
+    assert not any(command[0] == 'robocopy' for command in calls)

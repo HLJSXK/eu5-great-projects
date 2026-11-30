@@ -49,6 +49,11 @@ def main():
             return result.returncode
     if args.check:
         return 0
+    manifest = ROOT / 'data' / 'runtime_assets_manifest.json'
+    if manifest.is_file():
+        result = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'runtime_assets.py'), 'verify'], cwd=ROOT)
+        if result.returncode:
+            return result.returncode
     for name, source in PACKAGES.items():
         package = ROOT / 'build' / name
         if package.resolve() != package or package.is_symlink():

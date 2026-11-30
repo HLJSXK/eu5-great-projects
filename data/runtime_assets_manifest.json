@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "repo": "HLJSXK/eu5-great-projects",
+  "packs": {
+    "wonder_art": {
+      "target_dir": "src/main_menu/gfx/interface/icons/towards_victory/wonders",
+      "release_tag": "runtime-assets-20261130",
+      "asset_name": "great-projects-wonder-art-runtime-assets-20261130.zip",
+      "url": "https://github.com/HLJSXK/eu5-great-projects/releases/download/runtime-assets-20261130/great-projects-wonder-art-runtime-assets-20261130.zip",
+      "sha256": "8cd5e8139b53760576886233486cb4d768f973fd793ab19068720b9bf8df2889",
+      "archive_bytes": 277170383,
+      "file_count": 407,
+      "unpacked_bytes": 358713088,
+      "content_sha256": "63e281a387a8dbac85a6c43c07080e124d1e4db891479c506f3b6f238731a9c5",
+      "description": "Runtime DDS wonder illustrations and icons."
+    },
+    "building_icons": {
+      "target_dir": "src/main_menu/gfx/interface/icons/buildings",
+      "release_tag": "runtime-assets-20261130",
+      "asset_name": "great-projects-building-icons-runtime-assets-20261130.zip",
+      "url": "https://github.com/HLJSXK/eu5-great-projects/releases/download/runtime-assets-20261130/great-projects-building-icons-runtime-assets-20261130.zip",
+      "sha256": "743f00666047c0d22a7c8f889808155c1c63a453949bff9065128af5b2727bb6",
+      "archive_bytes": 2708535,
+      "file_count": 305,
+      "unpacked_bytes": 6705120,
+      "content_sha256": "f06e76aa8a8d7a9dc81b7d88c6dbb902d99688125854a4c7202b6e5bb836c51c",
+      "description": "Runtime DDS building icons for Great Projects modules."
+    }
+  }
+}
